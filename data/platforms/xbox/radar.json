@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-11-28T16:23:15.095Z",
+  "checkedAt": "2026-11-29T16:28:07.892Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 2907,
+    "count": 2915,
     "views": {
       "deals": {
-        "expected": 2459,
-        "observed": 2459,
-        "count": 2459,
+        "expected": 2467,
+        "observed": 2467,
+        "count": 2467,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-11-28T16:23:15.095Z",
+      "observedAt": "2026-11-29T16:28:07.892Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-11-28T16:23:15.095Z",
+      "observedAt": "2026-11-29T16:28:07.892Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-11-28T16:23:15.095Z",
+      "observedAt": "2026-11-29T16:28:07.892Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -800,6 +800,176 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
+    },
+    {
+      "key": "xbox:product:c4k5hb6wrw0c",
+      "id": "c4k5hb6wrw0c",
+      "title": "ACA NEOGEO AERO FIGHTERS 3",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-aero-fighters-3/c4k5hb6wrw0c",
+      "cover": "https://store-images.s-microsoft.com/image/apps.62261.66705921078739656.5320dbf9-97c7-41cb-b8c8-af52470af9d1.64c02005-6fcc-466d-bee5-270a53aa6d15?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:btfctsr9tng1",
+      "id": "btfctsr9tng1",
+      "title": "ACA NEOGEO ALPHA MISSION II",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-alpha-mission-ii/btfctsr9tng1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25143.70828259783434170.531c36d6-394f-4f5a-b7f3-2c8ff9957d0c.feb32468-9a1f-4615-ab93-132506c0a5d3?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bnzjh9c1msx6",
+      "id": "bnzjh9c1msx6",
+      "title": "ACA NEOGEO FATAL FURY",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-fatal-fury/bnzjh9c1msx6",
+      "cover": "https://store-images.s-microsoft.com/image/apps.22778.67692425609363553.d51e9261-a5bf-4156-b401-3e594ee18e00.398e1baf-b8dd-42ea-93ea-19b047c38216?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Kampfspiele",
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bwjjp75ml9tw",
+      "id": "bwjjp75ml9tw",
+      "title": "ACA NEOGEO KING OF THE MONSTERS 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-king-of-the-monsters-2/bwjjp75ml9tw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.7792.71559774698378122.979e79d1-deaf-4347-9323-290ad9c4c81c.d22f23d3-0bc9-4c95-bdf2-e752669c994a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Action & Abenteuer",
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bvq96m2lffnn",
+      "id": "bvq96m2lffnn",
+      "title": "ACA NEOGEO PUZZLED",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-puzzled/bvq96m2lffnn",
+      "cover": "https://store-images.s-microsoft.com/image/apps.18773.71047174578144191.9c77ac50-e888-4e4b-a75c-89cc4675f1f1.d56d185c-c332-41e2-8973-fe9c4ea1abcb?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Klassiker",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bwkh7fs0163x",
+      "id": "bwkh7fs0163x",
+      "title": "ACA NEOGEO SAMURAI SHODOWN V SPECIAL",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-samurai-shodown-v-special/bwkh7fs0163x",
+      "cover": "https://store-images.s-microsoft.com/image/apps.61152.71540979335901601.05e18f0d-4535-47a6-b6c3-4a2d5da9f6c4.ee5d69ec-4019-4cc3-bf8e-00ba78c53413?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Kampfspiele",
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bvvv56fv1phr",
+      "id": "bvvv56fv1phr",
+      "title": "ACA NEOGEO SENGOKU 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-sengoku-2/bvvv56fv1phr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28475.71172892920774978.08c71dab-7754-45bb-affa-c546e2960d9c.f5579f55-12f2-4a15-a47e-406836268e91?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Action & Abenteuer",
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c364149th5h6",
+      "id": "c364149th5h6",
+      "title": "ACA NEOGEO SHOCK TROOPERS 2nd Squad",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-shock-troopers-2nd-squad/c364149th5h6",
+      "cover": "https://store-images.s-microsoft.com/image/apps.38470.65899740081359155.aafa667b-22bc-4b7d-87e3-516f3e718226.f62432d1-28cc-4ab2-a628-eac9a41c7179?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Action & Abenteuer",
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:btmgb93wp7qs",
+      "id": "btmgb93wp7qs",
+      "title": "ACA NEOGEO THE KING OF FIGHTERS '95",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-the-king-of-fighters-95/btmgb93wp7qs",
+      "cover": "https://store-images.s-microsoft.com/image/apps.10591.70426955018326999.dee3a466-920c-4da9-bd40-83ad14abf201.16d2af6c-b0ff-42d8-98fb-45d441d52952?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Kampfspiele",
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c3xl1172vt6j",
+      "id": "c3xl1172vt6j",
+      "title": "ACA NEOGEO THE SUPER SPY",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aca-neogeo-the-super-spy/c3xl1172vt6j",
+      "cover": "https://store-images.s-microsoft.com/image/apps.4665.66860231720086719.74a84a19-4b77-4c07-b2f5-3aebc214dd91.35c7e380-2f69-485b-a7aa-903c458b62ef?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 349,
+      "regularPriceMinor": 699,
+      "genres": [
+        "Action & Abenteuer",
+        "Klassiker"
+      ],
+      "services": []
     },
     {
       "key": "xbox:product:9nt1n9zvhxjk",
@@ -30834,40 +31004,6 @@
       "regularPriceMinor": 3999,
       "genres": [
         "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9n0b3mqf2ht1",
-      "id": "9n0b3mqf2ht1",
-      "title": "One Button Games 5-in-1 vol. 10",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/one-button-games-5-in-1-vol-10/9n0b3mqf2ht1",
-      "cover": "https://store-images.s-microsoft.com/image/apps.4363.13924220856782988.48714877-5afd-4283-bab4-5d33ced9b12a.ef71f6c8-7823-431a-868e-0e192d9fb08b?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 399,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Action & Abenteuer",
-        "Familie & Kinder"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nd2v37t63p7",
-      "id": "9nd2v37t63p7",
-      "title": "One Button Games 5-in-1 vol. 10 (Xbox One)",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/one-button-games-5-in-1-vol-10-xbox-one/9nd2v37t63p7",
-      "cover": "https://store-images.s-microsoft.com/image/apps.4363.13552046222312238.93bc04f7-c02c-4333-8c2c-5cb9e64af1f2.fcb96a91-3b5d-4de4-bf38-b4d5bef46ee1?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 399,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Action & Abenteuer",
-        "Familie & Kinder"
       ],
       "services": []
     },
