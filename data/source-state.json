@@ -1,8 +1,18 @@
 {
-  "checkedAt": "2026-11-29T16:18:43.479Z",
+  "checkedAt": "2026-11-30T20:17:53.347Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
+      {
+        "title": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen",
+        "link": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/",
+        "pubDate": "Mon, 30 Nov 2026 16:00:00 +0000"
+      },
+      {
+        "title": "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.",
+        "link": "https://blog.de.playstation.com/2026/11/30/where-winds-meet-jiangnan-erweiterung-erscheint-am-25-12/",
+        "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000"
+      },
       {
         "title": "Infinity Nikki: Update 3.0 „Of Yesterday and Tomorrow“ für PS5",
         "link": "https://blog.de.playstation.com/2026/11/27/infinity-nikki-update-3-0-of-yesterday-and-tomorrow-fuer-ps5/",
@@ -42,23 +52,26 @@
         "title": "QSSR kommt zu Marvel’s Spider-Man 2, Control Resonant & mehr Spielen",
         "link": "https://blog.de.playstation.com/2026/11/13/qssr-kommt-zu-marvels-spider-man-2-control-resonant-mehr-spielen/",
         "pubDate": "Fri, 13 Nov 2026 19:03:59 +0000"
-      },
-      {
-        "title": "God of War Sons of Sparta: PS4-Version ab 16. November",
-        "link": "https://blog.de.playstation.com/2026/11/13/god-of-war-sons-of-sparta-ps4-version-ab-16-november/",
-        "pubDate": "Fri, 13 Nov 2026 17:34:47 +0000"
-      },
-      {
-        "title": "Escape Academy 2: Back 2 School: Der Escape Room wird zur offenen Campus-Welt",
-        "link": "https://blog.de.playstation.com/2026/11/13/escape-academy-2-back-2-school-der-escape-room-wird-zur-offenen-campus-welt/",
-        "pubDate": "Fri, 13 Nov 2026 13:53:03 +0000"
       }
     ],
-    "newPosts": []
+    "newPosts": [
+      {
+        "title": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen",
+        "link": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/",
+        "pubDate": "Mon, 30 Nov 2026 16:00:00 +0000",
+        "category": "news"
+      },
+      {
+        "title": "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.",
+        "link": "https://blog.de.playstation.com/2026/11/30/where-winds-meet-jiangnan-erweiterung-erscheint-am-25-12/",
+        "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+        "category": "release"
+      }
+    ]
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 207125,
+    "bytes": 203683,
     "schedule": [
       {
         "date": "03.09.",
@@ -109,7 +122,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 185223,
+    "bytes": 181732,
     "updated": true,
     "parsed": {
       "games": [
@@ -138,7 +151,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2026-11-29T16:19:35.620Z",
+      "checkedAt": "2026-11-30T20:18:26.135Z",
       "parsed": 5,
       "accepted": [
         "Dead Island 2",
@@ -158,7 +171,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de-de/games/ea-sports-fc/ea-play",
-    "bytes": 245153,
+    "bytes": 245030,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -171,7 +184,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173378,
+    "bytes": 173372,
     "updated": true,
     "parsed": {
       "price": "7,99 €",
@@ -218,11 +231,13 @@
         "prices": [
           "19,99 €",
           "49,99 €",
+          "34,99 €",
           "99,99 €",
-          "5 €"
+          "39,99 €"
         ],
         "discounts": [
-          "-60 %"
+          "-60 %",
+          "-65 %"
         ]
       }
     }

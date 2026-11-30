@@ -1,23 +1,23 @@
 {
-  "date": "29.11.2026",
-  "edition": "AUSGABE #068",
-  "newHeadline": "RADAR-CHECK AKTUELL",
-  "newCount": "29.11 · LIVE",
+  "date": "30.11.2026",
+  "edition": "AUSGABE #069",
+  "newHeadline": "2 NEUE PLAYSTATION-MELDUNGEN",
+  "newCount": "30.11 · LIVE",
   "leadTitle": "Infinity Nikki: Update 3.0 „Of Yesterday and Tomorrow“ für PS5",
   "leadDate": "27.11.2026",
   "leadMeta": "Erkundet in Infinity Nikki Version 3.0 zwei neue Städte, entdeckt neue Fähigkeiten und Kampfsysteme und feiert Nikkis Geburtstag.",
   "leadPrice": null,
   "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/c72a6b0791e1a99d02c47c3e934c2ac099ea79e6.jpg",
-  "secondary1Title": "PlayStation Plus: Monatliche Spiele für Dezember 2026",
-  "secondary1Date": "25.11.2026",
-  "secondary1Meta": "Entdeckt die PlayStation Plus-Spiele für November: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 und Amnesia: The Bunker.",
+  "secondary1Title": "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.",
+  "secondary1Date": "30.11.2026",
+  "secondary1Meta": "Erfahrt, wie Jiangnan die Wuxia-Open-World von Where Winds Meet mit einer lebendigen Wassermetropole neu erfindet.",
   "secondary1Price": null,
-  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/19520f94bfd21727446bcf5bf12928d25070e65e.jpg",
-  "secondary2Title": "Hounded angekündigt: Das Hunde-Abenteuer kommt 2027 auf PS5",
-  "secondary2Date": "17.11.2026",
-  "secondary2Meta": "Begleitet Duke, den Border Collie aus Hounded, und erfahrt, wie Imprnt Studios die perfekte Hundefigur erschaffen hat.",
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/348672edd882dc8bd80e592b6b589cbe401878e3.jpg",
+  "secondary2Title": "PlayStation Plus: Monatliche Spiele für Dezember 2026",
+  "secondary2Date": "25.11.2026",
+  "secondary2Meta": "Entdeckt die PlayStation Plus-Spiele für November: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 und Amnesia: The Bunker.",
   "secondary2Price": null,
-  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/adb5c2c64b172c47840d21215960cdceb7c689d9.jpg",
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/19520f94bfd21727446bcf5bf12928d25070e65e.jpg",
   "psplusLabel": "NOVEMBER 2026",
   "psplusTitle": "November-Spiele sind live",
   "psplusText": "Verfügbar bis 30.11.",
@@ -72,6 +72,7 @@
   ],
   "releases": [],
   "quickItems": [
+    "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen",
     "Dezember-Spiele sind live"
   ],
   "leavingTitle": "Aktuelle Store-Aktion endet bald",
@@ -90,28 +91,47 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 29.11.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 30.11.2026 · 9/9 Quellen · 1 Warnung(en)",
   "sourceAlerts": [
+    {
+      "title": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen",
+      "url": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/",
+      "source": "PlayStation Blog DE",
+      "category": "news"
+    },
     {
       "title": "Infinity Nikki: Update 3.0 „Of Yesterday and Tomorrow“ für PS5",
       "url": "https://blog.de.playstation.com/2026/11/27/infinity-nikki-update-3-0-of-yesterday-and-tomorrow-fuer-ps5/",
       "type": "editorial"
     },
     {
-      "title": "PlayStation Plus: Monatliche Spiele für Dezember 2026",
-      "url": "https://blog.de.playstation.com/2026/11/25/playstation-plus-monatliche-spiele-fuer-dezember-2026/",
+      "title": "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.",
+      "url": "https://blog.de.playstation.com/2026/11/30/where-winds-meet-jiangnan-erweiterung-erscheint-am-25-12/",
       "type": "editorial"
     },
     {
-      "title": "Hounded angekündigt: Das Hunde-Abenteuer kommt 2027 auf PS5",
-      "url": "https://blog.de.playstation.com/2026/11/17/hounded-angekuendigt-das-hunde-abenteuer-kommt-2027-auf-ps5/",
+      "title": "PlayStation Plus: Monatliche Spiele für Dezember 2026",
+      "url": "https://blog.de.playstation.com/2026/11/25/playstation-plus-monatliche-spiele-fuer-dezember-2026/",
       "type": "editorial"
     }
   ],
-  "editorial": [],
+  "editorial": [
+    {
+      "title": "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.",
+      "url": "https://blog.de.playstation.com/2026/11/30/where-winds-meet-jiangnan-erweiterung-erscheint-am-25-12/",
+      "category": "release",
+      "score": 100
+    },
+    {
+      "title": "Das große PlayStation-Weihnachtsgewinnspiel 2026: Täglich mitmachen & gewinnen",
+      "url": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/",
+      "category": "news",
+      "score": 50
+    }
+  ],
   "health": {
     "status": "warning",
-    "checkedAt": "2026-11-29T16:19:42.724Z",
+    "checkedAt": "2026-11-30T20:18:34.439Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -125,10 +145,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "stale",
-    "lastSuccessfulCheck": "2026-11-29T16:18:43.479Z"
+    "lastSuccessfulCheck": "2026-11-30T20:17:53.347Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-11-29T16:19:42.724Z",
+    "checkedAt": "2026-11-30T20:18:34.439Z",
     "errors": [
       "PS+ Katalog: letzter vollständiger Quellencheck ist älter als 48 Stunden"
     ],
@@ -173,8 +193,8 @@
   },
   "gameDetails": {
     "Infinity Nikki: Update 3.0 „Of Yesterday and Tomorrow“ für PS5": {},
+    "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.": {},
     "PlayStation Plus: Monatliche Spiele für Dezember 2026": {},
-    "Hounded angekündigt: Das Hunde-Abenteuer kommt 2027 auf PS5": {},
     "Dead Island 2": {
       "psPlusStatus": "NOVEMBER 2026 · Verfügbar bis 30.11.",
       "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
@@ -260,7 +280,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-11-29T16:19:24.495Z",
+    "checkedAt": "2026-11-30T20:18:21.073Z",
     "titles": 10,
     "fetched": 4,
     "enriched": 7,
@@ -317,7 +337,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-11-29T16:18:57.898Z",
+    "checkedAt": "2026-11-30T20:18:06.942Z",
     "month": "November",
     "year": 2026,
     "notes": [],
@@ -331,7 +351,7 @@
     }
   },
   "storeDiscovery": {
-    "checkedAt": "2026-11-29T16:18:57.966Z",
+    "checkedAt": "2026-11-30T20:18:07.009Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": true,
     "staticLinks": 1,
@@ -344,7 +364,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-11-29T16:19:35.205Z",
+    "checkedAt": "2026-11-30T20:18:25.381Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -355,8 +375,8 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-11-29T16:18:53.441Z",
-    "date": "29.11.2026",
+    "checkedAt": "2026-11-30T20:18:02.117Z",
+    "date": "30.11.2026",
     "maxAgeDays": 21,
     "selected": [
       {
@@ -366,24 +386,24 @@
         "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/c72a6b0791e1a99d02c47c3e934c2ac099ea79e6.jpg"
       },
       {
+        "title": "Where Winds Meet: Jiangnan-Erweiterung erscheint am 25.12.",
+        "date": "30.11.2026",
+        "url": "https://blog.de.playstation.com/2026/11/30/where-winds-meet-jiangnan-erweiterung-erscheint-am-25-12/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/348672edd882dc8bd80e592b6b589cbe401878e3.jpg"
+      },
+      {
         "title": "PlayStation Plus: Monatliche Spiele für Dezember 2026",
         "date": "25.11.2026",
         "url": "https://blog.de.playstation.com/2026/11/25/playstation-plus-monatliche-spiele-fuer-dezember-2026/",
         "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/19520f94bfd21727446bcf5bf12928d25070e65e.jpg"
-      },
-      {
-        "title": "Hounded angekündigt: Das Hunde-Abenteuer kommt 2027 auf PS5",
-        "date": "17.11.2026",
-        "url": "https://blog.de.playstation.com/2026/11/17/hounded-angekuendigt-das-hunde-abenteuer-kommt-2027-auf-ps5/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/11/adb5c2c64b172c47840d21215960cdceb7c689d9.jpg"
       }
     ]
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-11-29T16:19:35.620Z",
-    "berlinDate": "2026-11-29",
-    "newPostsToday": 0,
+    "checkedAt": "2026-11-30T20:18:26.135Z",
+    "berlinDate": "2026-11-30",
+    "newPostsToday": 2,
     "staleRelativeCopyFixed": 0,
     "errors": [],
     "warnings": [
