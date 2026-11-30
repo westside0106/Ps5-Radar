@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-11-29T16:28:07.892Z",
+  "checkedAt": "2026-11-30T20:26:13.353Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 2915,
+    "count": 2909,
     "views": {
       "deals": {
-        "expected": 2467,
-        "observed": 2467,
-        "count": 2467,
+        "expected": 2461,
+        "observed": 2461,
+        "count": 2461,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-11-29T16:28:07.892Z",
+      "observedAt": "2026-11-30T20:26:13.353Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-11-29T16:28:07.892Z",
+      "observedAt": "2026-11-30T20:26:13.353Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-11-29T16:28:07.892Z",
+      "observedAt": "2026-11-30T20:26:13.353Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -15455,24 +15455,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9nh2f5624069",
-      "id": "9nh2f5624069",
-      "title": "Energy Lab",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/energy-lab/9nh2f5624069",
-      "cover": "https://store-images.s-microsoft.com/image/apps.12903.13634016426989018.c4fd46c5-76cb-406e-afab-31cb593b325d.407e18e2-6c00-4477-91b1-e7b102f5dee8?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 124,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer",
-        "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nhkl695m9f2",
       "id": "9nhkl695m9f2",
       "title": "Enlisted",
@@ -16587,6 +16569,22 @@
       ],
       "priceMinor": 999,
       "regularPriceMinor": 3999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n3wqjc7x7c8",
+      "id": "9n3wqjc7x7c8",
+      "title": "FATAL FURY: City of the Wolves – Revenge Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fatal-fury-city-of-the-wolves-revenge-edition/9n3wqjc7x7c8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64841.13998843565412217.79b82f37-552b-4191-be08-95f48c42fd98.167ac562-c72f-46a4-b197-f4cc7a318b4c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2999,
+      "regularPriceMinor": 4999,
       "genres": [
         "Kampfspiele"
       ],
@@ -17948,6 +17946,40 @@
       ]
     },
     {
+      "key": "xbox:product:9n1jbh05j0vm",
+      "id": "9n1jbh05j0vm",
+      "title": "Freestyle-Fußball 2 Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/freestyle-fussball-2-deluxe-edition/9n1jbh05j0vm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.17116.13905124502288072.304b2432-0584-4b89-a459-c3786a73da5f.459e6581-fefc-4b6d-ac95-9336054adf9e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3599,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p1s3psqn6mp",
+      "id": "9p1s3psqn6mp",
+      "title": "Freestyle-Fußball 2 Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/freestyle-fussball-2-ultimate-edition/9p1s3psqn6mp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.38684.14501404459562368.60340f00-923e-4497-9cb7-ca9ace7abf06.33229e88-da3f-4664-af37-76d04138190f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 6299,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nwm90g10dsz",
       "id": "9nwm90g10dsz",
       "title": "Freshly Frosted",
@@ -18516,25 +18548,6 @@
       "regularPriceMinor": 949,
       "genres": [
         "Klassiker"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9n6jglr8c846",
-      "id": "9n6jglr8c846",
-      "title": "Gas Ratio",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/gas-ratio/9n6jglr8c846",
-      "cover": "https://store-images.s-microsoft.com/image/apps.60535.14013086980031617.c9b169d6-721a-4d41-aa30-ed6fa2dc2bcf.12d93fa8-879c-440a-992f-e65991090904?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 249,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Familie & Kinder",
-        "Klassiker",
-        "Rennen & Fliegen",
-        "Sport"
       ],
       "services": []
     },
@@ -23551,23 +23564,6 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
-    },
-    {
-      "key": "xbox:product:9np1dk14f46f",
-      "id": "9np1dk14f46f",
-      "title": "Kattish",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/kattish/9np1dk14f46f",
-      "cover": "https://store-images.s-microsoft.com/image/apps.59957.13727693980302382.b57abda6-8bb5-4ff1-b00e-cd647427c564.8dc1dde0-bd5b-4cd1-b635-998b79766821?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 174,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Platformer",
-        "Rätsel & Wissen"
-      ],
-      "services": []
     },
     {
       "key": "xbox:product:9ns2ptv2wzgg",
@@ -31793,23 +31789,6 @@
       ]
     },
     {
-      "key": "xbox:product:9nj9df509ztm",
-      "id": "9nj9df509ztm",
-      "title": "Pandaty",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/pandaty/9nj9df509ztm",
-      "cover": "https://store-images.s-microsoft.com/image/apps.27583.13684524755857578.788b2bf1-3bf2-49f5-abaf-2d8339c1f895.1068e886-7367-4b11-9be1-da059831880c?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 199,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9n673zl1tcs7",
       "id": "9n673zl1tcs7",
       "title": "Paradise Killer",
@@ -33793,23 +33772,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9pm17jwxrz9p",
-      "id": "9pm17jwxrz9p",
-      "title": "Quack Jump",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/quack-jump/9pm17jwxrz9p",
-      "cover": "https://store-images.s-microsoft.com/image/apps.24650.14302888681707992.1b8295a6-cb38-4e1b-b469-806b1b18ea6a.cb70967c-f125-4223-90f8-26c169fa8c4b?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 199,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9p1z43krnqd4",
       "id": "9p1z43krnqd4",
       "title": "Quake",
@@ -34249,24 +34211,6 @@
       "genres": [
         "Familie & Kinder",
         "Platformer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nlplv98mjs8",
-      "id": "9nlplv98mjs8",
-      "title": "Rattyvity Lab",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/rattyvity-lab/9nlplv98mjs8",
-      "cover": "https://store-images.s-microsoft.com/image/apps.43441.13707856966462343.7e360b92-9fcc-42c1-90f7-0c1132bcfdc0.e3c85953-4bd4-4700-8a0b-9a92ed0697a4?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 149,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Andere",
-        "Platformer",
-        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -36592,6 +36536,22 @@
       "genres": [
         "Klassiker",
         "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nldlx8l7j99",
+      "id": "9nldlx8l7j99",
+      "title": "SAMURAI SHODOWN (Standard Ver.)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/samurai-shodown-standard-ver/9nldlx8l7j99",
+      "cover": "https://store-images.s-microsoft.com/image/apps.8113.13709121872458968.deb46de7-0b2b-44a9-8c96-dfe1c1ae6b2f.5523dcc8-2df5-4cec-af29-bfe664823c55?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Kampfspiele"
       ],
       "services": []
     },
@@ -43438,6 +43398,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9mwggzq70pp2",
+      "id": "9mwggzq70pp2",
+      "title": "THE KING OF FIGHTERS XV Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-king-of-fighters-xv-deluxe-edition/9mwggzq70pp2",
+      "cover": "https://store-images.s-microsoft.com/image/apps.14509.13844402797701979.31ea0284-df29-4636-b7f2-49cd111abd0e.4ee0f862-5f06-4c77-bb2f-9f73a73ce04c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p4f9qsk611n",
       "id": "9p4f9qsk611n",
       "title": "THE KING OF FIGHTERS XV Standard Edition",
@@ -47511,23 +47487,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9mvdt93xf4m2",
-      "id": "9mvdt93xf4m2",
-      "title": "Vigour",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/vigour/9mvdt93xf4m2",
-      "cover": "https://store-images.s-microsoft.com/image/apps.21528.13794493400996323.83c7009e-e1dc-46e6-9bf5-ed864e436c9d.70108439-bd86-4159-9676-fabf1b966a4a?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 174,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Platformer",
-        "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nl4m2bbvx7h",
       "id": "9nl4m2bbvx7h",
       "title": "Vikings Pinball + Little Legs + Risky Roads (Bundle)",
@@ -48503,61 +48462,6 @@
       "genres": [
         "Action & Abenteuer",
         "Andere",
-        "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nz3srv04m90",
-      "id": "9nz3srv04m90",
-      "title": "Weakfish Indie Xbox Bundle",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/weakfish-indie-xbox-bundle/9nz3srv04m90",
-      "cover": "https://store-images.s-microsoft.com/image/apps.65183.14483753286187101.6efcd21d-92d6-4790-b728-86f6331d4326.b4850967-3bb0-44ce-95e3-4ddf69c09566?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1599,
-      "regularPriceMinor": 3999,
-      "genres": [
-        "Action & Abenteuer",
-        "Kampfspiele",
-        "Platformer",
-        "Rätsel & Wissen",
-        "Shooter",
-        "Simulation"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9ntk8cl8dk06",
-      "id": "9ntk8cl8dk06",
-      "title": "Weakfish Platformer Bundle",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/weakfish-platformer-bundle/9ntk8cl8dk06",
-      "cover": "https://store-images.s-microsoft.com/image/apps.20255.14412887972259853.366d8942-27de-404b-8c57-374feefa9a3c.07202e01-9252-4719-875a-6f919c8ea770?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1459,
-      "regularPriceMinor": 3649,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer",
-        "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nqlk0rxllxf",
-      "id": "9nqlk0rxllxf",
-      "title": "Webgeon Speedrun Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/webgeon-speedrun-edition/9nqlk0rxllxf",
-      "cover": "https://store-images.s-microsoft.com/image/apps.31153.13767404422375946.1ab1685d-cd68-4176-a907-d3f29a871d0c.0ad0c630-51b7-4baf-892c-00fb381370e0?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 199,
-      "regularPriceMinor": 499,
-      "genres": [
         "Rätsel & Wissen"
       ],
       "services": []
@@ -49773,25 +49677,6 @@
       "regularPriceMinor": 999,
       "genres": [
         "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9p6vm3tm22zj",
-      "id": "9p6vm3tm22zj",
-      "title": "Yello Adventures",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/yello-adventures/9p6vm3tm22zj",
-      "cover": "https://store-images.s-microsoft.com/image/apps.8966.14612446684827609.9e025164-b003-4fbe-a9bd-5d3fe936d5d6.6f18b642-e214-4bb0-9e0b-85a34bcb3ef2?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 239,
-      "regularPriceMinor": 599,
-      "genres": [
-        "Action & Abenteuer",
-        "Kampfspiele",
-        "Platformer",
-        "Shooter"
       ],
       "services": []
     },
