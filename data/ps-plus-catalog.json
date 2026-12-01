@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-15T11:31:32.945Z",
+  "checkedAt": "2026-12-01T21:58:14.912Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,23 +9,23 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-11-15T11:31:32.945Z"
+      "checkedAt": "2026-12-01T21:58:14.912Z"
     },
     "extra": {
       "complete": true,
-      "expected": 463,
-      "count": 443,
+      "expected": 462,
+      "count": 442,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-11-15T11:31:32.945Z"
+      "checkedAt": "2026-12-01T21:58:14.912Z"
     },
     "classics": {
       "complete": true,
-      "expected": 171,
-      "count": 171,
+      "expected": 173,
+      "count": 173,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-11-15T11:31:32.945Z"
+      "checkedAt": "2026-12-01T21:58:14.912Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-11-15T11:31:32.945Z"
+      "checkedAt": "2026-12-01T21:58:14.912Z"
     }
   },
   "games": [
@@ -2129,33 +2129,6 @@
       "imageSource": "PlayStation"
     },
     {
-      "id": "concept:10008264",
-      "title": "Cricket 24",
-      "storeUrl": "https://store.playstation.com/de-de/concept/10008264",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0813/81ab4b5e5fc8aeba84d3ce3fb7aeede9f00bbab93d9c9c60.png",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "genres": [
-        "Sportspiele"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2023-10-05",
-      "description": "Cricket 24 is the culmination of a decade of Cricket video game development and includes teams from every corner of the globe.",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop"
-      ],
-      "perspective": "First-Person",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
       "id": "concept:10004424",
       "title": "Crime Boss: Rockay City",
       "storeUrl": "https://store.playstation.com/de-de/concept/10004424",
@@ -2338,7 +2311,7 @@
       "id": "concept:227319",
       "title": "Dead by Daylight PS4® & PS5®",
       "storeUrl": "https://store.playstation.com/de-de/concept/227319",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2118/4448362515c1c03644cae01d08e4784b30224f81e6c25514.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/858895e6d994bd1ea0b70e4782258ea548eb9b8710b25e73.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -2884,34 +2857,6 @@
         "Koop"
       ],
       "perspective": "First-Person",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:201415",
-      "title": "Earth Defense Force 4.1: The Shadow of New Despair",
-      "storeUrl": "https://store.playstation.com/de-de/concept/201415",
-      "image": "https://image.api.playstation.com/cdn/EP4293/CUSA03467_00/82YhyWqff24ZsBKCnWwcQCNmrBBiqBYx.png",
-      "platforms": [
-        "PS4"
-      ],
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2015-04-02",
-      "description": "This updated version of Earth Defense Force 2025 marks the series first current-gen appearance. It sports improved performance, new content amounting to more than 50 percent of the original, two-player local co-op, and four player online co-op.\n\nThe game is also being ported to PC\n\n\"It's a fight for the future of the planet between the Ravagers, a merciless swarm of alien invaders, and the Earth Defense Force (EDF) in this third-person shooter.\n\nAs an EDF soldier you will go head to head in fierce combat against th",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop",
-        "Splitscreen"
-      ],
-      "perspective": "Third-Person",
       "metadataSource": "IGDB",
       "imageSource": "PlayStation"
     },
@@ -4106,25 +4051,6 @@
       "imageSource": "PlayStation"
     },
     {
-      "id": "concept:201930",
-      "title": "Grand Theft Auto V (PS4™ & PS5™)",
-      "storeUrl": "https://store.playstation.com/de-de/concept/201930",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202203/1409/oltI7Zc96usbdvhVVXcV1EAi.png",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "imageSource": "PlayStation"
-    },
-    {
       "id": "concept:221698",
       "title": "Gravity Rush™ 2",
       "storeUrl": "https://store.playstation.com/de-de/concept/221698",
@@ -4422,33 +4348,6 @@
         "Solo"
       ],
       "perspective": "Isometrisch",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:231863",
-      "title": "Hotshot Racing",
-      "storeUrl": "https://store.playstation.com/de-de/concept/231863",
-      "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/1116/8oLdhsOuqG5AYSiT3bxQ4bpk.png",
-      "platforms": [
-        "PS4"
-      ],
-      "genres": [
-        "Rennspiele"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2020-09-10",
-      "description": "Hotshot Racing is a blisteringly fast arcade-style racing game fusing drift handling, razor-sharp retro visuals and an incredible sense of speed to create an exhilarating driving experience.",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop",
-        "Splitscreen"
-      ],
-      "perspective": "First-Person",
       "metadataSource": "IGDB",
       "imageSource": "PlayStation"
     },
@@ -5622,32 +5521,6 @@
         "Koop"
       ],
       "perspective": "Isometrisch",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:217487",
-      "title": "Monster Boy and the Cursed Kingdom",
-      "storeUrl": "https://store.playstation.com/de-de/concept/217487",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202108/3113/Y912qTmnEDRKRRFeU5YBjQqv.png",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2018-12-04",
-      "description": "A legendary game series returns with an all-new adventure! Monster Boy is a colourful side-scrolling action adventure created in cooperation with Ryuichi Nishizawa, the creator of the Wonder Boy Monster World series (Trademark of SEGA Corporation Japan).\n\nMonster Boy is being created to bring back the enjoyment of classic games that shine by simplicity. Pure, exciting gameplay; upbeat music and smooth graphics. You'll need to overcome huge bosses, find hidden passages, discover powerful equipment and use all your w",
-      "modes": [
-        "Solo"
-      ],
-      "perspective": "Seitenansicht",
       "metadataSource": "IGDB",
       "imageSource": "PlayStation"
     },
@@ -7034,33 +6907,6 @@
       "imageSource": "PlayStation"
     },
     {
-      "id": "concept:209441",
-      "title": "Red Dead Redemption 2",
-      "storeUrl": "https://store.playstation.com/de-de/concept/209441",
-      "image": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png",
-      "platforms": [
-        "PS4"
-      ],
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2018-10-26",
-      "description": "Red Dead Redemption 2 is the epic tale of outlaw Arthur Morgan and the infamous Van der Linde gang, on the run across America at the dawn of the modern age.",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop"
-      ],
-      "perspective": "First-Person",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
       "id": "concept:235235",
       "title": "Resident Evil Village PS4 & PS5",
       "storeUrl": "https://store.playstation.com/de-de/concept/235235",
@@ -8398,31 +8244,6 @@
       "imageSource": "PlayStation"
     },
     {
-      "id": "concept:10007988",
-      "title": "Thank Goodness You're Here!",
-      "storeUrl": "https://store.playstation.com/de-de/concept/10007988",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1718/da9d5ae60787d113afe56a44c1a13c03a89e628d60ab7e2e.png",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "genres": [
-        "Action"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2024-08-01",
-      "description": "Thank Goodness You're Here! is an absurd comedy slapformer set in the bizarre Northern English town of Barnsworth. As a traveling salesman, take the time to see the sights and meet the locals, who are very eager to give you a series of increasingly odd jobs…",
-      "modes": [
-        "Solo"
-      ],
-      "perspective": "Isometrisch",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
       "id": "concept:10008245",
       "title": "The Casting of Frank Stone™",
       "storeUrl": "https://store.playstation.com/de-de/concept/10008245",
@@ -8452,7 +8273,7 @@
       "id": "concept:10002313",
       "title": "The Crew Motorfest Cross-Gen Bundle",
       "storeUrl": "https://store.playstation.com/de-de/concept/10002313",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2315/607d9ed1ac762c9de33ef73fd09b3431d0b96ef4985ac2fb.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2217/aff7ae0da202d816a5761fd4ce865085320052f46223c770.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -8953,24 +8774,6 @@
       ],
       "perspective": "Third-Person",
       "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:10004172",
-      "title": "The Talos Principle 2",
-      "storeUrl": "https://store.playstation.com/de-de/concept/10004172",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2421/14712498105d05ea2d9ad3cd4d66f55a83b66e9ce3b84bc2.png",
-      "platforms": [
-        "PS5"
-      ],
-      "genres": [
-        "Adventure",
-        "Puzzle"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
       "imageSource": "PlayStation"
     },
     {
@@ -10575,34 +10378,6 @@
       "modes": [
         "Solo",
         "Mehrspieler"
-      ],
-      "perspective": "Isometrisch",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:235411",
-      "title": "Yet Another Zombie Defense HD",
-      "storeUrl": "https://store.playstation.com/de-de/concept/235411",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1914/WLJycKW8kM0r1Tvlkmev0LIr.png",
-      "platforms": [
-        "PS4"
-      ],
-      "genres": [
-        "Action",
-        "Shooter",
-        "Strategiespiele"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2017-08-25",
-      "description": "Build your base by day. Defend it by night. Stay alive as long as you can.\n\nYet Another Zombie Defense HD is an unusual mix of dual-stick zombie shooter and tower defense genres. The player is free to choose from nine unique weapons and mount them onto auto turrets or set up defensive barricades to stay alive as long as he can. There are also power-ups to collect, different zombie types to shoot at and cooperative mode.",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop"
       ],
       "perspective": "Isometrisch",
       "metadataSource": "IGDB",
@@ -14573,7 +14348,7 @@
       "id": "concept:10016190",
       "title": "BALL x PIT",
       "storeUrl": "https://store.playstation.com/de-de/concept/10016190",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0616/83415751927d95046612da39ab5f997a0416087b402220fc.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1322/ed38f43e59207b000be12dd171ef864936a85d323b736a8a.png",
       "platforms": [
         "PS5"
       ],
@@ -15254,10 +15029,329 @@
       ],
       "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
       "imageSource": "PlayStation"
+    },
+    {
+      "id": "concept:10007896",
+      "title": "Atomfall PS4™ & PS5™",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007896",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/b2ee4642335bdc52702636666f5dd4af74a50ea71987f7c9.png",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10013889",
+      "title": "Cricket 26 - The Official Game of the Ashes",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10013889",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/eade5a7a3e4292d77b5c60771f68c45870f8b6c33058c74b.png",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Sportspiele"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10001538",
+      "title": "DEATH STRANDING 2: ON THE BEACH",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10001538",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2711/cbc6c3135660ec68eacc766959a766b36d7ce3fa6010ca88.png",
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10010018",
+      "title": "DRAGON QUEST III HD-2D Remake",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10010018",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/2d8a60c46eb99acc83c22ebd4024acec0beee526c5acb0cf.png",
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Rollenspiel (RPG)"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10011083",
+      "title": "FREEDOM WARS Remastered PS4 & PS5",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10011083",
+      "image": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "services": [
+        "premium"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10001996",
+      "title": "Hell Let Loose",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10001996",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10011704",
+      "title": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10011704",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10016581",
+      "title": "MotoGP™26",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10016581",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/bb1ac61cfe78e0f00e4ee4b3112050f93d6978a150c59cda.png",
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Rennspiele",
+        "Sportspiele"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10013858",
+      "title": "Soul Reaver 2",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10013858",
+      "image": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "services": [
+        "premium"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10007968",
+      "title": "Trepang2",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007968",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/1c5dddf0d4c21ee17b1595b02d4aaf03840a2df70ef80f63.png",
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
     }
   ],
   "errors": [],
   "changes": [
+    {
+      "id": "concept:10007896",
+      "title": "Atomfall PS4™ & PS5™",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007896"
+    },
+    {
+      "id": "concept:10013889",
+      "title": "Cricket 26 - The Official Game of the Ashes",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10013889"
+    },
+    {
+      "id": "concept:10001538",
+      "title": "DEATH STRANDING 2: ON THE BEACH",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10001538"
+    },
+    {
+      "id": "concept:10010018",
+      "title": "DRAGON QUEST III HD-2D Remake",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10010018"
+    },
+    {
+      "id": "concept:10001996",
+      "title": "Hell Let Loose",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10001996"
+    },
+    {
+      "id": "concept:10011704",
+      "title": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10011704"
+    },
+    {
+      "id": "concept:10016581",
+      "title": "MotoGP™26",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10016581"
+    },
+    {
+      "id": "concept:10007968",
+      "title": "Trepang2",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007968"
+    },
+    {
+      "id": "concept:10008264",
+      "title": "Cricket 24",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10008264"
+    },
+    {
+      "id": "concept:201415",
+      "title": "Earth Defense Force 4.1: The Shadow of New Despair",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/201415"
+    },
+    {
+      "id": "concept:201930",
+      "title": "Grand Theft Auto V (PS4™ & PS5™)",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/201930"
+    },
+    {
+      "id": "concept:231863",
+      "title": "Hotshot Racing",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/231863"
+    },
+    {
+      "id": "concept:217487",
+      "title": "Monster Boy and the Cursed Kingdom",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/217487"
+    },
+    {
+      "id": "concept:209441",
+      "title": "Red Dead Redemption 2",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/209441"
+    },
+    {
+      "id": "concept:10007988",
+      "title": "Thank Goodness You're Here!",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007988"
+    },
+    {
+      "id": "concept:10004172",
+      "title": "The Talos Principle 2",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10004172"
+    },
+    {
+      "id": "concept:235411",
+      "title": "Yet Another Zombie Defense HD",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/235411"
+    },
+    {
+      "id": "concept:10011083",
+      "title": "FREEDOM WARS Remastered PS4 & PS5",
+      "service": "premium",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10011083"
+    },
+    {
+      "id": "concept:10013858",
+      "title": "Soul Reaver 2",
+      "service": "premium",
+      "kind": "added",
+      "date": "2026-12-01T21:58:14.912Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10013858"
+    },
     {
       "id": "concept:10014519",
       "title": "Football Manager 26 Console",
@@ -15579,5 +15673,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-11-15T11:31:32.945Z"
+  "lastAttemptAt": "2026-12-01T21:58:14.912Z"
 }
