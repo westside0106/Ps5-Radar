@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-02T04:36:37.493Z",
+  "checkedAt": "2026-12-03T09:13:15.451Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 2931,
+    "count": 3129,
     "views": {
       "deals": {
-        "expected": 2488,
-        "observed": 2488,
-        "count": 2488,
+        "expected": 2691,
+        "observed": 2691,
+        "count": 2691,
         "complete": true,
         "attempts": 1
       },
@@ -57,7 +57,7 @@
       "gamepass-premium: keine bestaetigte Quelle (Durchlauf 1: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten)",
       "gamepass-ultimate: 690/691 eindeutig belegt, Durchlauf 1: 690/691 eindeutige IDs; Durchlauf 2: 690/691 eindeutige IDs",
       "ea-play: keine bestaetigte Quelle (Durchlauf 1: ea-play: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: ea-play: keine bestaetigte Anzahl und keine Filterkarten)",
-      "ubisoft-plus: 113/117 eindeutig belegt, Durchlauf 1: 113/117 eindeutige IDs; Durchlauf 2: 113/117 eindeutige IDs",
+      "ubisoft-plus: 113/117 eindeutig belegt, Durchlauf 1: 112/117 eindeutige IDs; Durchlauf 2: 113/117 eindeutige IDs",
       "gamepass-essential: 0/? Karten gesehen",
       "gamepass-premium: 0/? Karten gesehen",
       "gamepass-ultimate: 690/691 Karten gesehen",
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-02T04:36:37.493Z",
+      "observedAt": "2026-12-03T09:13:15.451Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-02T04:36:37.493Z",
+      "observedAt": "2026-12-03T09:13:15.451Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-02T04:36:37.493Z",
+      "observedAt": "2026-12-03T09:13:15.451Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -200,6 +200,22 @@
         "Action & Abenteuer",
         "Kampfspiele",
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bz7fpsgccmqq",
+      "id": "bz7fpsgccmqq",
+      "title": "11-11 Memories Retold",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/11-11-memories-retold/bz7fpsgccmqq",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39056.64083869744936553.529dda0c-b0ba-4fa7-91ca-90ce4d67084a.16f614fa-7c93-487b-a4ab-99d4aa068634?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 374,
+      "regularPriceMinor": 2498,
+      "genres": [
+        "Action & Abenteuer"
       ],
       "services": []
     },
@@ -682,6 +698,23 @@
       ],
       "priceMinor": 599,
       "regularPriceMinor": 1499,
+      "genres": [
+        "Familie & Kinder",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p0w15k4k75s",
+      "id": "9p0w15k4k75s",
+      "title": "A Little to the Left: Extra Tidy Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/a-little-to-the-left-extra-tidy-bundle/9p0w15k4k75s",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6025.14519209116471109.104550ad-b5b1-4ee3-baae-cb2dbdc66797.c7b4d05c-2ed3-4ce5-a8ab-25252f12d319?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1324,
+      "regularPriceMinor": 2649,
       "genres": [
         "Familie & Kinder",
         "Rätsel & Wissen"
@@ -3502,6 +3535,40 @@
       "services": []
     },
     {
+      "key": "xbox:product:9p2w6z00qf2j",
+      "id": "9p2w6z00qf2j",
+      "title": "Asterix & Obelix Slap Them All!",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/asterix-obelix-slap-them-all/9p2w6z00qf2j",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28733.14550052086114551.45a26c20-57fd-4c37-a075-de49d254df42.3ab81f7e-2bfc-4f27-b872-98b6b2d2e036?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 624,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n1c1w3913lg",
+      "id": "9n1c1w3913lg",
+      "title": "Asterix & Obelix Slap Them All! 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/asterix-obelix-slap-them-all-2/9n1c1w3913lg",
+      "cover": "https://store-images.s-microsoft.com/image/apps.55767.13903989777015545.4b69a38d-8e49-4d73-89fa-16666085ddbe.f15d392e-dfa9-4ecf-be69-b9fee69fa687?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Familie & Kinder",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nm8jc2znkmt",
       "id": "9nm8jc2znkmt",
       "title": "Asterix & Obelix XXL Collection",
@@ -3899,6 +3966,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pkp2jgv2bmq",
+      "id": "9pkp2jgv2bmq",
+      "title": "Aufwertung auf die Diablo® Prime Evil",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aufwertung-auf-die-diablo-prime-evil/9pkp2jgv2bmq",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56971.14258943365610287.b50e6025-56f6-4a69-b183-1ae6f568504a.794edbe8-71ae-433f-b9e5-035d82f1d8d0?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1649,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nw593xdjvlv",
+      "id": "9nw593xdjvlv",
+      "title": "Autopsy Simulator",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/autopsy-simulator/9nw593xdjvlv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.2996.14455939516066041.336fcb75-4708-4de1-bbd9-c59e75447431.9079bd64-9b66-43d4-ba63-0ba2a7e11ac0?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1249,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ph2332vrwsf",
       "id": "9ph2332vrwsf",
       "title": "Avatar Legends: The Fighting Game",
@@ -3967,6 +4066,23 @@
         "ubisoft-plus:ubisoft-plus",
         "xbox-game-pass:ultimate"
       ]
+    },
+    {
+      "key": "xbox:product:bz5rjlm8nw91",
+      "id": "bz5rjlm8nw91",
+      "title": "Aven Colony",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/aven-colony/bz5rjlm8nw91",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23811.64042020561191836.37ba2d98-cabc-45d6-b8ce-17f2a9f1143e.406e2a94-eaf6-4419-b25e-71b7e2b1fea9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
     },
     {
       "key": "xbox:product:9nf0l9tvbj7d",
@@ -5284,9 +5400,9 @@
     {
       "key": "xbox:product:9p44xkc3s56v",
       "id": "9p44xkc3s56v",
-      "title": "Bendy and the Dark Revival",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/bendy-and-the-dark-revival/9p44xkc3s56v",
-      "cover": "https://store-images.s-microsoft.com/image/apps.33570.14600103712942549.98abcb9e-71f2-4865-8704-bc48189c18a2.53f708d0-6a6b-4cba-863d-dcb2a8a30231?q=90&w=177&h=177",
+      "title": "Bendy and the Dark Revival (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bendy-and-the-dark-revival-xbox-one/9p44xkc3s56v",
+      "cover": "https://store-images.s-microsoft.com/image/apps.33570.14401402472050836.cc0bee27-0cfc-4b26-b9c7-52b72175dab9.9f4667ad-8e05-4fa3-8827-52c19bbec8cc?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
@@ -5301,8 +5417,8 @@
     {
       "key": "xbox:product:btq96qtq58f3",
       "id": "btq96qtq58f3",
-      "title": "Bendy and the Ink Machine",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/bendy-and-the-ink-machine/btq96qtq58f3",
+      "title": "Bendy and the Ink Machine (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bendy-and-the-ink-machine-xbox-one/btq96qtq58f3",
       "cover": "https://store-images.s-microsoft.com/image/apps.42185.70445825559254438.46e1cbdf-bb49-4337-8fdf-dfcc5e0b4d80.6a77c967-a854-4be3-b075-b5b65335ecb3?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
@@ -5736,6 +5852,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pp4m7v5rbr9",
+      "id": "9pp4m7v5rbr9",
+      "title": "Blasphemous + Blasphemous 2 Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/blasphemous-blasphemous-2-bundle/9pp4m7v5rbr9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.50848.14335824663265180.5753c354-2c90-483e-b78f-ad366dfbbb15.cbfdb47a-df45-4e54-b734-e6d75ac490bf?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 4499,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nxbh70b3cvp",
       "id": "9nxbh70b3cvp",
       "title": "Blasphemous 2",
@@ -5850,6 +5983,23 @@
       "priceMinor": 999,
       "regularPriceMinor": 4999,
       "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nzvgksvxm8g",
+      "id": "9nzvgksvxm8g",
+      "title": "BLEACH Rebirth of Souls Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bleach-rebirth-of-souls-deluxe-edition/9nzvgksvxm8g",
+      "cover": "https://store-images.s-microsoft.com/image/apps.45137.14473318631490989.399b158f-dc1c-4a9b-a039-dff05d40e2db.8dd90ea3-fa3d-4931-a7d9-c601a833e364?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2849,
+      "regularPriceMinor": 9499,
+      "genres": [
+        "Action & Abenteuer",
         "Kampfspiele"
       ],
       "services": []
@@ -6548,6 +6698,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pmqmgq5l7qq",
+      "id": "9pmqmgq5l7qq",
+      "title": "Bravery and Greed",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bravery-and-greed/9pmqmgq5l7qq",
+      "cover": "https://store-images.s-microsoft.com/image/apps.11180.14293282150730785.a3eb927e-6692-438a-92a3-4ac0de1f405e.38b67239-b962-4501-acea-8f3a95d11143?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:c3b1v55cdl0c",
       "id": "c3b1v55cdl0c",
       "title": "Brawlhalla",
@@ -6648,6 +6816,59 @@
         "Familie & Kinder",
         "Simulation",
         "Werkzeuge"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n6v0zcg8xh3",
+      "id": "9n6v0zcg8xh3",
+      "title": "Bright Memory",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bright-memory/9n6v0zcg8xh3",
+      "cover": "https://store-images.s-microsoft.com/image/apps.32215.14011532625829842.8b68c2ee-279b-4725-9152-fae086765f98.6bb14fe7-fdc7-43c0-b2ba-be0e3be7a6a7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 519,
+      "regularPriceMinor": 799,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nbczcxn2nfq",
+      "id": "9nbczcxn2nfq",
+      "title": "Bright Memory: Infinite Platinum Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bright-memory-infinite-platinum-edition/9nbczcxn2nfq",
+      "cover": "https://store-images.s-microsoft.com/image/apps.8899.13515341356644027.353ed217-faff-427d-8774-414a7c82c73b.c8d09a03-91b0-4a5e-9da2-66e802ef42ae?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p5d9kz17gs5",
+      "id": "9p5d9kz17gs5",
+      "title": "British Empire Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/british-empire-edition/9p5d9kz17gs5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.47556.14571154718297058.42ef6f4a-e524-4076-afe3-4888329e65b4.f9bb2670-56cd-40c9-aa5a-d253eed88b86?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2999,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter",
+        "Simulation",
+        "Strategiespiele"
       ],
       "services": []
     },
@@ -6856,19 +7077,18 @@
       "services": []
     },
     {
-      "key": "xbox:product:9nrss2ggf0p4",
-      "id": "9nrss2ggf0p4",
-      "title": "Bungle Brawl: Couch Co-op Party",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/bungle-brawl-couch-co-op-party/9nrss2ggf0p4",
-      "cover": "https://store-images.s-microsoft.com/image/apps.1690.14381071360479829.5faac351-473d-4efa-9747-25bccb04fb7b.ed1e9faa-89dc-44a5-a373-a2fc2713e948?q=90&w=177&h=177",
+      "key": "xbox:product:bpfdtjthj8g8",
+      "id": "bpfdtjthj8g8",
+      "title": "Bulletstorm: Full Clip Edition Duke Nukem Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/bulletstorm-full-clip-edition-duke-nukem-bundle/bpfdtjthj8g8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.709.68474794929505275.c7e45959-7019-4c3c-b8c3-84e6f89b6106.7d10cc30-5a94-4f3e-9c0d-79c72eef7ddb?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 959,
-      "regularPriceMinor": 1199,
+      "priceMinor": 809,
+      "regularPriceMinor": 4049,
       "genres": [
-        "Familie & Kinder",
-        "Kampfspiele"
+        "Shooter"
       ],
       "services": []
     },
@@ -7935,6 +8155,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nq94sn0cbmf",
+      "id": "9nq94sn0cbmf",
+      "title": "CAPTAIN TSUBASA 2: WORLD FIGHTERS - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/captain-tsubasa-2-world-fighters-deluxe-edition/9nq94sn0cbmf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.5356.13777733810891120.327b97b5-090b-41b5-a610-1a03f38235c6.626ec8fc-542b-4981-ace2-cda0466b58d9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 6749,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nbsh4bq40b5",
       "id": "9nbsh4bq40b5",
       "title": "CAPTAIN TSUBASA 2: WORLD FIGHTERS - Ultimate Edition",
@@ -8874,6 +9110,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nd965rbppp5",
+      "id": "9nd965rbppp5",
+      "title": "Classified: France '44 - Overlord Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/classified-france-44-overlord-edition/9nd965rbppp5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.36691.13547957827447616.f79a9423-3370-4709-b4c1-2e8372d382ce.af456811-32e2-4e48-96ef-da4bf3a2ff8e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n3tvb2gx7ct",
       "id": "9n3tvb2gx7ct",
       "title": "Clive Barker’s Hellraiser: Revival - Deluxe Edition",
@@ -9076,6 +9330,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pf609v03nsx",
+      "id": "9pf609v03nsx",
+      "title": "CODE VEIN Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/code-vein-deluxe-edition/9pf609v03nsx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.4892.14206724900036035.1306b2a1-5af2-49e3-9cf5-e8504c3daf83.8b135a15-771f-4efc-9d69-ed57f3e453e2?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1349,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n851q7sdgqw",
       "id": "9n851q7sdgqw",
       "title": "CODE VEIN II",
@@ -9086,6 +9356,40 @@
       ],
       "priceMinor": 3499,
       "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nzq71p90kkd",
+      "id": "9nzq71p90kkd",
+      "title": "Code Vein II Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/code-vein-ii-deluxe-edition/9nzq71p90kkd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.20532.14471641988050713.0e279913-062a-43e6-86c9-b5831401540c.d9794500-2492-4918-89b4-074f0019950b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 4499,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mt0b79bftwt",
+      "id": "9mt0b79bftwt",
+      "title": "CODE VEIN II Ultimate Upgrade Pack",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/code-vein-ii-ultimate-upgrade-pack/9mt0b79bftwt",
+      "cover": "https://store-images.s-microsoft.com/image/apps.54094.13822689293503256.9c75b7c0-b664-4e32-8413-b5d4a4afe066.4f0b0aa6-a181-4402-b1c7-40f98cad4ade?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1049,
+      "regularPriceMinor": 1499,
       "genres": [
         "Action & Abenteuer",
         "Rollenspiele"
@@ -9222,6 +9526,22 @@
       ],
       "priceMinor": 539,
       "regularPriceMinor": 1799,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9ppb9pwxgm33",
+      "id": "9ppb9pwxgm33",
+      "title": "Comic Book Legends",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/comic-book-legends/9ppb9pwxgm33",
+      "cover": "https://store-images.s-microsoft.com/image/apps.35382.14332405781767614.5dbd7e5e-5d1b-47cd-8725-67844e7bd507.a349be0a-9e31-4541-b2f0-7cef244e1e37?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 3999,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -9423,6 +9743,22 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
+    },
+    {
+      "key": "xbox:product:9n0h799q8q1v",
+      "id": "9n0h799q8q1v",
+      "title": "CONSCRIPT",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/conscript/9n0h799q8q1v",
+      "cover": "https://store-images.s-microsoft.com/image/apps.11135.13921136372397111.3869b6aa-2859-4440-8c3f-d4ae7262f1d1.24f4f90a-7d97-43b7-a01a-0c90a44e3ac2?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 725,
+      "regularPriceMinor": 2199,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
     },
     {
       "key": "xbox:product:9n3t6nbt00zb",
@@ -11447,6 +11783,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9mxn312hmkk5",
+      "id": "9mxn312hmkk5",
+      "title": "Dead Cells: DLC Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dead-cells-dlc-bundle/9mxn312hmkk5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41642.13891413256580216.e8d57145-b063-4083-9283-fb07240b4c7e.809d7c83-d544-48d7-ae1e-81bccf3aaca6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nmlz4w589l1",
       "id": "9nmlz4w589l1",
       "title": "Dead Cells: Medley of Pain Bundle",
@@ -11472,8 +11825,8 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 4999,
-      "regularPriceMinor": null,
+      "priceMinor": 499,
+      "regularPriceMinor": 4999,
       "genres": [
         "Action & Abenteuer",
         "Rollenspiele"
@@ -11989,6 +12342,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nnbpbm2f60w",
+      "id": "9nnbpbm2f60w",
+      "title": "DEEEER Simulator: Dein durchschnittliches alltägliches Hirschspiel",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/deeeer-simulator-dein-durchschnittliches-alltagliches-hirschspiel/9nnbpbm2f60w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.38917.13741589124987756.7ce40278-4e54-4838-8822-3f597ec873af.cea3e300-6115-4b9a-b1e8-20db029b012f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ppf72zh6rp8",
       "id": "9ppf72zh6rp8",
       "title": "Deep Dish Dungeon",
@@ -12277,9 +12646,13 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 2999,
-      "regularPriceMinor": null,
-      "genres": [],
+      "priceMinor": 1649,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rennen & Fliegen",
+        "Sport"
+      ],
       "services": [
         "xbox-game-pass:ultimate"
       ]
@@ -12335,6 +12708,23 @@
         "Andere",
         "Simulation",
         "Werkzeuge"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mw6d4w5xrmr",
+      "id": "9mw6d4w5xrmr",
+      "title": "Detective Bundle - 4 in 1",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/detective-bundle-4-in-1/9mw6d4w5xrmr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23681.13845280934885210.51a831a6-aedc-4e66-96cc-7b420fb9b8e2.ce54536e-86e3-40cf-bbcc-526dea2f68a6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3599,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -12420,6 +12810,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nqsx9d0hprk",
+      "id": "9nqsx9d0hprk",
+      "title": "Diablo II: Resurrected – Infernal Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/diablo-ii-resurrected-infernal-edition/9nqsx9d0hprk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.20767.13762945046819896.a6fd9d59-7e4a-4d04-9ffd-42dcbbe9a791.e9c9e376-4bde-4551-8002-977f752655a3?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2599,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bz84xlqbrhtg",
+      "id": "bz84xlqbrhtg",
+      "title": "Diablo III: Eternal Collection",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/diablo-iii-eternal-collection/bz84xlqbrhtg",
+      "cover": "https://store-images.s-microsoft.com/image/apps.62277.64140138686919815.d9e5eb6a-300a-42c9-ad36-95f5a7005152.d8c5241a-b674-488a-8d5e-1b2c0723ce6d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2309,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:c2r5r5p2df3c",
       "id": "c2r5r5p2df3c",
       "title": "Diablo III: Reaper of Souls – Ultimate Evil Edition",
@@ -12499,6 +12921,22 @@
       "regularPriceMinor": 6999,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n9lj3n3trzx",
+      "id": "9n9lj3n3trzx",
+      "title": "Diablo® Prime Evil Collection",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/diablo-prime-evil-collection/9n9lj3n3trzx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.59246.14287183849730954.47ea2d49-41a9-4a9a-856c-f350e282810a.921cb83a-d444-4d4d-b814-3691c75ebb60?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1979,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -12715,6 +13153,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9p8rndkk0vpk",
+      "id": "9p8rndkk0vpk",
+      "title": "Digimon Story Time Stranger Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/digimon-story-time-stranger-deluxe-edition/9p8rndkk0vpk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.8990.14086941723311032.4fe87657-b5d8-421b-8d87-8031c4572e48.9e7b776d-b56e-4198-8f4f-2d699776419f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 4999,
+      "regularPriceMinor": 9999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pc2jhhbrkn5",
       "id": "9pc2jhhbrkn5",
       "title": "Digimon Story Time Stranger Ultimate Edition",
@@ -12727,6 +13181,23 @@
       "regularPriceMinor": 11999,
       "genres": [
         "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bwphj8lr0mg6",
+      "id": "bwphj8lr0mg6",
+      "title": "Digimon Survive",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/digimon-survive/bwphj8lr0mg6",
+      "cover": "https://store-images.s-microsoft.com/image/apps.271.71602860351685569.ef51c390-74ad-4b04-b61b-9bfe949a6658.fc2bc0b5-0114-4b09-b8e4-1125b3d3c01d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Andere",
+        "Simulation"
       ],
       "services": []
     },
@@ -13167,6 +13638,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n5bffn3v0k9",
+      "id": "9n5bffn3v0k9",
+      "title": "Dolphin Spirit: Ocean Mission",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dolphin-spirit-ocean-mission/9n5bffn3v0k9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.1947.13970761301132224.e21d6ba6-0475-444e-aa8d-5fe41b0c559b.81b0800a-867a-454e-9bdf-197c04d15ef1?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 449,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Bildung"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p8xkv2d5dz5",
       "id": "9p8xkv2d5dz5",
       "title": "Dome Keeper",
@@ -13357,6 +13845,22 @@
       ]
     },
     {
+      "key": "xbox:product:9p0c7t3k4gnd",
+      "id": "9p0c7t3k4gnd",
+      "title": "DOOM Eternal: \"The Ancient Gods\"-Erweiterungspaket",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/doom-eternal-the-ancient-gods-erweiterungspaket/9p0c7t3k4gnd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.47436.14463384356800651.4d1962a2-4e49-47f0-83d3-6601998caa6b.8446434d-9674-4bf7-8641-f0b82efeee15?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ph9x0760b0t",
       "id": "9ph9x0760b0t",
       "title": "DOOM: The Dark Ages",
@@ -13524,6 +14028,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:c1lt7s106kzh",
+      "id": "c1lt7s106kzh",
+      "title": "DRAGON BALL FighterZ - FighterZ Edition (Xbox Series X|S & Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-ball-fighterz-fighterz-edition-xbox-series-xs-xbox-one/c1lt7s106kzh",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23697.13959988950768998.3a7b3b1b-2009-46df-a497-3345c8e1737f.510d3e75-75f2-4338-a46e-96fe3b9148f0?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 9999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p6hkh56d3dh",
       "id": "9p6hkh56d3dh",
       "title": "DRAGON BALL FighterZ (Xbox Series X|S & Xbox One)",
@@ -13540,6 +14060,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:bq023h8gxz3t",
+      "id": "bq023h8gxz3t",
+      "title": "DRAGON BALL XENOVERSE",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-ball-xenoverse/bq023h8gxz3t",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28205.68292053622539968.8ab068ca-8912-4f3d-98de-e2a724080d13.04bbd81c-c7d5-4f42-a7dd-3c469923e4aa?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bx03760d0qgn",
       "id": "bx03760d0qgn",
       "title": "DRAGON BALL XENOVERSE 2",
@@ -13550,6 +14087,22 @@
       ],
       "priceMinor": 499,
       "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c4vhlvcm017t",
+      "id": "c4vhlvcm017t",
+      "title": "DRAGON BALL XENOVERSE 2 - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-ball-xenoverse-2-deluxe-edition/c4vhlvcm017t",
+      "cover": "https://store-images.s-microsoft.com/image/apps.17996.67436861878584280.4769056d-3614-4af0-912a-ea87e9f4ba5d.5cc75e7c-bddb-4219-9395-cfad7e8580ed?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 3999,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -13589,6 +14142,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n6x1dlpb20p",
+      "id": "9n6x1dlpb20p",
+      "title": "DRAGON BALL Z: KAKAROT DAIMA EDITION",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-ball-z-kakarot-daima-edition/9n6x1dlpb20p",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23995.14010245287952954.c032cb0d-51b3-4267-96c1-d6615ed48cea.7c1de53b-fbd2-416c-9289-5993b8ec1aca?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2499,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n7xmjjhnfc3",
       "id": "9n7xmjjhnfc3",
       "title": "DRAGON BALL: Sparking! ZERO",
@@ -13619,6 +14189,40 @@
       "genres": [
         "Action & Abenteuer",
         "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p9swhzfs0qm",
+      "id": "9p9swhzfs0qm",
+      "title": "DRAGON BALL: Sparking! ZERO Super Limit-Breaking NEO Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-ball-sparking-zero-super-limit-breaking-neo-edition/9p9swhzfs0qm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56521.14132039642696752.d2c7bc30-bd5a-44cd-83cb-8d74a8324db4.ae978be6-9fb0-44f3-a643-84fb4e01732c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5199,
+      "regularPriceMinor": 7999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nw5bhkz45cl",
+      "id": "9nw5bhkz45cl",
+      "title": "DRAGON BALL: THE BREAKERS",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-ball-the-breakers/9nw5bhkz45cl",
+      "cover": "https://store-images.s-microsoft.com/image/apps.448.14455840424057127.bfc23d34-2b0a-4689-8b22-6fd5cfe3103e.3a102ba1-f846-4568-8bac-c37f87032a15?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Andere"
       ],
       "services": []
     },
@@ -14179,6 +14783,42 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pgnsrp4rc8d",
+      "id": "9pgnsrp4rc8d",
+      "title": "Dune: Awakening - Inhalte der Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dune-awakening-inhalte-der-deluxe-edition/9pgnsrp4rc8d",
+      "cover": "https://store-images.s-microsoft.com/image/apps.13663.14181719556531127.4e8f5c9e-b9a0-4021-a40b-acad4303b8d5.7ed94606-02fb-48be-b193-1514263cf1b7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nn7jgnb86nv",
+      "id": "9nn7jgnb86nv",
+      "title": "Dune: Awakening - Inhalte der Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dune-awakening-inhalte-der-ultimate-edition/9nn7jgnb86nv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.48975.13747752637482637.f075706f-a47f-4c91-9cd7-4446e4d0b2e8.b5e13124-ff0f-407e-b821-43a1d07791a3?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9mzgwxbp42nf",
       "id": "9mzgwxbp42nf",
       "title": "Dune: Awakening - Ultimate Edition",
@@ -14560,6 +15200,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nwb32qgrkk5",
+      "id": "9nwb32qgrkk5",
+      "title": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ea-sports-fc-27-ultimate-edition-xbox-one-xbox-series-xs/9nwb32qgrkk5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.44784.14448633702013384.32369c1a-e716-4041-a6df-8abed96e8fa2.fbd81da9-20d7-447d-b1a2-3466ac81b5f3?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5499,
+      "regularPriceMinor": 10999,
+      "genres": [
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nsdm7mbgg8l",
       "id": "9nsdm7mbgg8l",
       "title": "EA SPORTS™ College Football 25",
@@ -14608,6 +15265,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9ppsvxc8ns3d",
+      "id": "9ppsvxc8ns3d",
+      "title": "EA SPORTS™ College Football 27 Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ea-sports-college-football-27-deluxe-edition/9ppsvxc8ns3d",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30616.14322570189395489.453dcdae-5185-4458-b860-29a73c549cd5.24d0f462-4b3e-4e96-8fbc-96b57a60f656?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5499,
+      "regularPriceMinor": 10999,
+      "genres": [
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nsrpc2sqw5q",
       "id": "9nsrpc2sqw5q",
       "title": "EA SPORTS™ Kickoff-Bundle (Madden NFL 27 & College Football 27)",
@@ -14650,6 +15323,38 @@
       ],
       "priceMinor": 3999,
       "regularPriceMinor": 7999,
+      "genres": [
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nfjrh7wm33m",
+      "id": "9nfjrh7wm33m",
+      "title": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ea-sports-madden-nfl-27-deluxe-edition/9nfjrh7wm33m",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51960.13598035819403926.ae06353b-c35b-43c7-b0fd-898a369c15da.b8c3d5ad-4c0b-4b14-924b-19b9a052fd01?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5499,
+      "regularPriceMinor": 10999,
+      "genres": [
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n9cwnn02c0w",
+      "id": "9n9cwnn02c0w",
+      "title": "EA SPORTS™ MVP-Bundle (Madden NFL 27 Deluxe Edition & College Football 27 Deluxe Edition)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ea-sports-mvp-bundle-madden-nfl-27-deluxe-edition-college-football-27-deluxe-edition/9n9cwnn02c0w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.36509.13534787040266960.7703e162-e4b5-4b6b-99a6-67c422f0d808.869cde5a-cf53-4669-b073-402bb4fa2197?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 9599,
+      "regularPriceMinor": 15999,
       "genres": [
         "Sport"
       ],
@@ -14820,6 +15525,40 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nxmshv9k0h3",
+      "id": "9nxmshv9k0h3",
+      "title": "Echoes of Aincrad - Ultimate Upgrade Pack",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/echoes-of-aincrad-ultimate-upgrade-pack/9nxmshv9k0h3",
+      "cover": "https://store-images.s-microsoft.com/image/apps.49220.14492704071821226.fb33d1e0-8743-4b3b-afc1-08d843e539cd.b10f0a29-d594-4c71-ba73-c0820d4dd4e9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2249,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n76l41r53r7",
+      "id": "9n76l41r53r7",
+      "title": "Echoes of Aincrad Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/echoes-of-aincrad-deluxe-edition/9n76l41r53r7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57131.14070292237911690.ae880c48-17cf-4096-809d-b8bdbf206ad3.a8d8071e-aa3b-4abd-8811-b0a7d9eddded?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 6029,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nvv6x9lk06q",
       "id": "9nvv6x9lk06q",
       "title": "Echoes of Aincrad Ultimate Edition",
@@ -14832,6 +15571,24 @@
       "regularPriceMinor": 10999,
       "genres": [
         "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pjw26lzsh39",
+      "id": "9pjw26lzsh39",
+      "title": "Echoes of the End: Enhanced Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/echoes-of-the-end-enhanced-edition/9pjw26lzsh39",
+      "cover": "https://store-images.s-microsoft.com/image/apps.43945.14279059463506440.196d09a7-c2d2-4a39-8429-8795e7ceb78e.1ac4a001-4c88-4a37-b527-09aa1b89a50c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele",
         "Rollenspiele"
       ],
       "services": []
@@ -16225,6 +16982,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pm79ph5sx7n",
+      "id": "9pm79ph5sx7n",
+      "title": "FATAL FRAME II: Crimson Butterfly REMAKE",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fatal-frame-ii-crimson-butterfly-remake/9pm79ph5sx7n",
+      "cover": "https://store-images.s-microsoft.com/image/apps.48838.14298631055729057.1017aff4-853a-423b-82c6-0755ffbff453.8d2b4381-442c-4cb7-9150-4eaf54e7d586?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p3cf7l2t4pm",
+      "id": "9p3cf7l2t4pm",
+      "title": "FATAL FRAME II: Crimson Butterfly REMAKE Digital Deluxe-Upgrade",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fatal-frame-ii-crimson-butterfly-remake-digital-deluxe-upgrade/9p3cf7l2t4pm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.55311.14540556242597398.601d6815-2b13-49b4-a800-2ad5195f5b34.5f982385-9535-4c5e-9879-bd5f3e89d353?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1019,
+      "regularPriceMinor": 1699,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n3wqjc7x7c8",
       "id": "9n3wqjc7x7c8",
       "title": "FATAL FURY: City of the Wolves – Revenge Edition",
@@ -17218,6 +18007,23 @@
       ]
     },
     {
+      "key": "xbox:product:9pmj7pf599tn",
+      "id": "9pmj7pf599tn",
+      "title": "For The Warp: Void Echoes",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/for-the-warp-void-echoes/9pmj7pf599tn",
+      "cover": "https://store-images.s-microsoft.com/image/apps.50093.14297476134082857.69bad469-9a64-42ba-9036-afb8e0eec06c.077df7c4-f6a9-4c5a-ab69-53313f3bcadb?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1619,
+      "regularPriceMinor": 1799,
+      "genres": [
+        "Karte & Brett",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nkjrjs4q9v3",
       "id": "9nkjrjs4q9v3",
       "title": "FORENSIC - M.E. Protocol",
@@ -17880,6 +18686,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nm5w016s01v",
+      "id": "9nm5w016s01v",
+      "title": "Frostpunk 2: Deluxe Edition Upgrade",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/frostpunk-2-deluxe-edition-upgrade/9nm5w016s01v",
+      "cover": "https://store-images.s-microsoft.com/image/apps.5900.13667173350302590.870c5a9c-0253-48ae-9198-afb895687e0c.7d5cef91-a7dc-4797-be61-ea2991252485?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nm48q1qzknk",
       "id": "9nm48q1qzknk",
       "title": "Fruit Adventure Returns",
@@ -18040,6 +18862,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nd4b02x528t",
+      "id": "9nd4b02x528t",
+      "title": "Funko Fusion - Fantastik Plastik Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/funko-fusion-fantastik-plastik-bundle/9nd4b02x528t",
+      "cover": "https://store-images.s-microsoft.com/image/apps.52338.13551359947493006.8a2c181d-6be1-4c33-876b-6c0b08c2f91b.1d5a0f9a-fcea-4ee9-99d1-c8d98123d58c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 164,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p6jpvccb15m",
+      "id": "9p6jpvccb15m",
+      "title": "Funko Fusion - Jurassic World Rebirth DLC Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/funko-fusion-jurassic-world-rebirth-dlc-bundle/9p6jpvccb15m",
+      "cover": "https://store-images.s-microsoft.com/image/apps.48034.14623415355354442.daa3a045-8667-4404-9425-30b0b56e679a.200a1a6f-4692-4add-a872-cbc9b24b439c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 263,
+      "regularPriceMinor": 799,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pg2cfjh643m",
       "id": "9pg2cfjh643m",
       "title": "Funko Fusion - Mega Man Pack Bundle",
@@ -18050,6 +18904,22 @@
       ],
       "priceMinor": 599,
       "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9ntrxqvzz8bf",
+      "id": "9ntrxqvzz8bf",
+      "title": "Funko Fusion - Wicked Movie DLC Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/funko-fusion-wicked-movie-dlc-bundle/9ntrxqvzz8bf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.11718.14408333921781350.59fb588b-fc7e-45c3-9ae1-7489fae74b4e.031a6f8c-0c4d-4523-b392-db3108da3666?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 395,
+      "regularPriceMinor": 1199,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -18185,6 +19055,25 @@
       ],
       "priceMinor": 2249,
       "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter",
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n4mgb01j32p",
+      "id": "9n4mgb01j32p",
+      "title": "Gallipoli - Expeditions Pass",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gallipoli-expeditions-pass/9n4mgb01j32p",
+      "cover": "https://store-images.s-microsoft.com/image/apps.65313.13984485888965002.be483d13-3200-4e46-aa35-1804a0e02d15.ae4b87dd-9e61-461c-b356-4e7ae0546f1c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 4499,
+      "regularPriceMinor": 5999,
       "genres": [
         "Action & Abenteuer",
         "Shooter",
@@ -18656,6 +19545,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pj6046zv4pw",
+      "id": "9pj6046zv4pw",
+      "title": "Genesis Alpha One Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/genesis-alpha-one-deluxe-edition/9pj6046zv4pw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.15980.14222206140258182.53546d29-8a48-4481-9cfe-6315287ba7da.63b1c214-11e2-4ad6-9e7f-500925bbbafb?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 659,
+      "regularPriceMinor": 3299,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9phk9d8clqcg",
       "id": "9phk9d8clqcg",
       "title": "Genesis Noir",
@@ -18719,6 +19624,22 @@
       ],
       "priceMinor": 399,
       "regularPriceMinor": 999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bt0mdt228wrp",
+      "id": "bt0mdt228wrp",
+      "title": "Get Even",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/get-even/bt0mdt228wrp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.21715.70023333692849652.c376eb14-0375-471c-8aad-934fbddf38a8.3853f72b-98fc-4d92-9ae3-d3296744704b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 449,
+      "regularPriceMinor": 2999,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -18845,6 +19766,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9ncww7dfhhjm",
+      "id": "9ncww7dfhhjm",
+      "title": "Giraffe and Annika（ジラフとアンニカ）",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/giraffe-and-annika/9ncww7dfhhjm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.8565.13555370510253088.3ddfa6d3-e804-4394-ac6a-eaf32a22d2fd.212796d7-d298-40be-9c91-6806aaffa128?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9msn6mxzsvjw",
       "id": "9msn6mxzsvjw",
       "title": "Gloomhaven Gold Edition",
@@ -18892,6 +19829,23 @@
       "genres": [
         "Familie & Kinder",
         "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n56ngklg0nw",
+      "id": "9n56ngklg0nw",
+      "title": "GNOSIA",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gnosia/9n56ngklg0nw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.32127.13968834039529700.867829ff-4eb0-4491-bd52-0ec0e12fa193.8514e64c-3f4d-4688-aa37-eb5c594419c7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1749,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -19065,6 +20019,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pkbbtwkg85h",
+      "id": "9pkbbtwkg85h",
+      "title": "Gods Will Fall",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gods-will-fall/9pkbbtwkg85h",
+      "cover": "https://store-images.s-microsoft.com/image/apps.1718.14270033127007010.6d5f6034-0e7c-46cb-9972-960d76400a32.45f8b524-1fe3-4a9d-998a-f355099c2771?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 224,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nhnt5q1fbmp",
       "id": "9nhnt5q1fbmp",
       "title": "Gods Will Fall - Valiant Edition",
@@ -19095,6 +20065,23 @@
         "Action & Abenteuer",
         "Rollenspiele",
         "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nx3g3z38cv2",
+      "id": "9nx3g3z38cv2",
+      "title": "Going Under",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/going-under/9nx3g3z38cv2",
+      "cover": "https://store-images.s-microsoft.com/image/apps.62313.14437459340601773.3d3dec2e-e846-4684-b044-1b3f72b7aa81.661b152d-717f-4340-bce2-fe70c0300084?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Andere"
       ],
       "services": []
     },
@@ -19528,6 +20515,38 @@
         "Action & Abenteuer",
         "Familie & Kinder",
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:btdh0ljrwnwc",
+      "id": "btdh0ljrwnwc",
+      "title": "Gravel",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gravel/btdh0ljrwnwc",
+      "cover": "https://store-images.s-microsoft.com/image/apps.29008.70845836418201978.880fea77-3891-4db7-a69c-ded1d48c0178.c0bd240e-2b24-423f-8822-954c9f8e5097?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rennen & Fliegen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bzd47s8qdnj1",
+      "id": "bzd47s8qdnj1",
+      "title": "Gravel Special Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gravel-special-edition/bzd47s8qdnj1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57696.63635526325393878.0bc09482-05ad-4dd6-a200-ae8e5544d76b.571e02be-39c1-48d5-b97c-3c761b1aa467?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Rennen & Fliegen"
       ],
       "services": []
     },
@@ -20558,6 +21577,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nzv7v5g699w",
+      "id": "9nzv7v5g699w",
+      "title": "Hazelight Collection Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/hazelight-collection-bundle/9nzv7v5g699w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.45167.14473190625420218.d6e6d35b-6c08-4c47-b533-572543b8a96f.769ec082-6161-42ee-9d83-3a574015668a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 6999,
+      "regularPriceMinor": 9999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ngrwj03gr1n",
       "id": "9ngrwj03gr1n",
       "title": "Headbangers: Rhythm Royale",
@@ -20587,6 +21623,23 @@
       "genres": [
         "Action & Abenteuer",
         "Simulation"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p9sf1vcfpbd",
+      "id": "9p9sf1vcfpbd",
+      "title": "Heart of Darkness Collection",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/heart-of-darkness-collection/9p9sf1vcfpbd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63952.14132389368451635.7b407b16-de0a-44e1-9642-9cfe39eea120.c6e746f2-f9b0-4154-a300-20c03575658e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1349,
+      "regularPriceMinor": 4499,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
       ],
       "services": []
     },
@@ -20761,6 +21814,22 @@
       ],
       "priceMinor": 1249,
       "regularPriceMinor": 4999,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nfm4gfbfh8l",
+      "id": "9nfm4gfbfh8l",
+      "title": "Hell Let Loose - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/hell-let-loose-deluxe-edition/9nfm4gfbfh8l",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6736.13596826061048113.dc7d8fcc-5e5b-464b-8413-09684860fddd.c06c95e5-ff46-4d52-b522-c9be29fc67ae?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 5999,
       "genres": [
         "Shooter"
       ],
@@ -21419,6 +22488,22 @@
       ]
     },
     {
+      "key": "xbox:product:brglm9v090gw",
+      "id": "brglm9v090gw",
+      "title": "Homefront®: The Revolution",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/homefront-the-revolution/brglm9v090gw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.49312.69732997117712144.0795226a-3fb5-4525-b2fd-0097e167cba8.8f51d2bd-0045-4c37-8647-ac053b17a050?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bq1q84v1sxcc",
       "id": "bq1q84v1sxcc",
       "title": "Homefront®: The Revolution 'Freedom Fighter' Bundle",
@@ -21860,6 +22945,23 @@
       ],
       "priceMinor": 2999,
       "regularPriceMinor": 5999,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n4pdf6566kb",
+      "id": "9n4pdf6566kb",
+      "title": "HUMANKIND™ – Upgrade-Paket, Standard zur Heritage Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/humankind-upgrade-paket-standard-zur-heritage-edition/9n4pdf6566kb",
+      "cover": "https://store-images.s-microsoft.com/image/apps.43136.13979161830605991.748d943c-249f-4437-9884-77515b379893.b703ff03-75c0-4213-a7b2-1f7ed4dcec66?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 824,
+      "regularPriceMinor": 1099,
       "genres": [
         "Simulation",
         "Strategiespiele"
@@ -22687,6 +23789,22 @@
       ]
     },
     {
+      "key": "xbox:product:9pkxgrws6fdd",
+      "id": "9pkxgrws6fdd",
+      "title": "Iron Harvest Complete Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/iron-harvest-complete-edition/9pkxgrws6fdd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.2083.14258445416527295.906a599c-0059-4542-ae74-06d604822d11.8f4e85d7-af52-4ca3-88f6-578a67135512?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9mtf8w0fvhd3",
       "id": "9mtf8w0fvhd3",
       "title": "Iron Meat",
@@ -22700,6 +23818,60 @@
       "genres": [
         "Action & Abenteuer",
         "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p27kz01hlw0",
+      "id": "9p27kz01hlw0",
+      "title": "ISLANDERS: New Shores - Island Hopping Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/islanders-new-shores-island-hopping-bundle/9p27kz01hlw0",
+      "cover": "https://store-images.s-microsoft.com/image/apps.8385.14563002133565229.bcd56846-065d-4371-9064-566f87c1c753.e850b688-67e5-45ef-94f4-973e1a9dea64?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 741,
+      "regularPriceMinor": 1349,
+      "genres": [
+        "Familie & Kinder",
+        "Rätsel & Wissen",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nskndt2h6q1",
+      "id": "9nskndt2h6q1",
+      "title": "ISLANDERS: New Shores - The Full Archipelago Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/islanders-new-shores-the-full-archipelago-bundle/9nskndt2h6q1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64102.14366405650662354.7bce37f8-9f55-4093-926a-fd99a0e0f35d.11dbcf72-5e3a-4582-acec-9ace67e2f617?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Familie & Kinder",
+        "Rätsel & Wissen",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pnf79bzk7xv",
+      "id": "9pnf79bzk7xv",
+      "title": "ISLANDERS: New Shores - The Scenic Builders Pack",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/islanders-new-shores-the-scenic-builders-pack/9pnf79bzk7xv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.20908.14349795441661985.dc18f912-0ae0-4c03-a461-e2ca7fbc193f.bd9d2acc-1d6b-4e23-af00-21c615dec25a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Familie & Kinder",
+        "Rätsel & Wissen",
+        "Strategiespiele"
       ],
       "services": []
     },
@@ -22962,6 +24134,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9p9pjhjnd42c",
+      "id": "9p9pjhjnd42c",
+      "title": "JoJo's Bizarre Adventure: All-Star Battle R Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/jojos-bizarre-adventure-all-star-battle-r-ultimate-edition/9p9pjhjnd42c",
+      "cover": "https://store-images.s-microsoft.com/image/apps.59249.14138748892529808.f4bf7c32-70ea-4bfd-9d1b-9069ab5501d0.604c08b7-2ef0-4e08-885c-87bab58bd80f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2124,
+      "regularPriceMinor": 8499,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nxtls86cvtq",
       "id": "9nxtls86cvtq",
       "title": "Jotunnslayer: Hordes of Hel",
@@ -23028,6 +24216,22 @@
       "regularPriceMinor": 5999,
       "genres": [
         "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9njx2bm97r9x",
+      "id": "9njx2bm97r9x",
+      "title": "Jujutsu Kaisen Cursed Clash Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/jujutsu-kaisen-cursed-clash-ultimate-edition/9njx2bm97r9x",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41652.13672587571487897.c6f5fc86-4467-4f73-9507-ef3e974d8c03.fe892c25-0623-4706-863f-26d21cf75a4c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2499,
+      "regularPriceMinor": 9999,
+      "genres": [
         "Kampfspiele"
       ],
       "services": []
@@ -23195,6 +24399,23 @@
       ],
       "priceMinor": 4499,
       "regularPriceMinor": 7499,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p9c0gxq9pm5",
+      "id": "9p9c0gxq9pm5",
+      "title": "Jurassic World Evolution: Erweiterungssammlung",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/jurassic-world-evolution-erweiterungssammlung/9p9c0gxq9pm5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.40480.14141194660987596.a02c9262-2a05-4526-af7b-1e0e0dd6a346.15a59046-a3c7-4308-9a4d-60e33b49edbf?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 3999,
       "genres": [
         "Simulation",
         "Strategiespiele"
@@ -24128,6 +25349,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pmwdkrkh7gs",
+      "id": "9pmwdkrkh7gs",
+      "title": "Klonoa Phantasy Reverie Series",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/klonoa-phantasy-reverie-series/9pmwdkrkh7gs",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41518.14285411835787959.d16e93cb-bd53-4faf-9c56-39dec7013b4d.fd845fa0-2e32-4a59-97ee-ba870085d57b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1249,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n7fcqxsnwc5",
+      "id": "9n7fcqxsnwc5",
+      "title": "Klonoa Phantasy Reverie Series: Special Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/klonoa-phantasy-reverie-series-special-bundle/9n7fcqxsnwc5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39987.14065803436132348.44eb9afc-a404-40e4-9f27-daa1f97bd42c.4865f294-fc2d-41d8-b314-66c5b22cd940?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:c1b2wh2w401h",
       "id": "c1b2wh2w401h",
       "title": "Knee Deep",
@@ -24174,6 +25427,22 @@
       "regularPriceMinor": 1499,
       "genres": [
         "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mtjc6fz0047",
+      "id": "9mtjc6fz0047",
+      "title": "Koh-Lanta",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/koh-lanta/9mtjc6fz0047",
+      "cover": "https://store-images.s-microsoft.com/image/apps.65436.13807496323961288.754db577-ed09-40c8-8ded-02e8378a35a2.6a85f82c-2b4a-4de3-910b-d4ba06629975?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 374,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Andere"
       ],
       "services": []
     },
@@ -24391,6 +25660,38 @@
       ]
     },
     {
+      "key": "xbox:product:bx7xfz51xtw8",
+      "id": "bx7xfz51xtw8",
+      "title": "Lara Croft and the Guardian of Light",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/lara-croft-and-the-guardian-of-light/bx7xfz51xtw8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.17528.63534390885266689.ca30eabf-228a-44d6-850d-48cfca22564f.c1cb17a1-416e-441d-8ced-a350afb29dcb?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 449,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c3553mb4p5tt",
+      "id": "c3553mb4p5tt",
+      "title": "Lara Croft and the Temple of Osiris",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/lara-croft-and-the-temple-of-osiris/c3553mb4p5tt",
+      "cover": "https://store-images.s-microsoft.com/image/apps.60218.66406861093311956.a8c8f515-daa8-479b-af0e-06d27ad9565d.51a0883c-17b3-434f-ab27-e66acc5ef646?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nf1lkj2prxh",
       "id": "9nf1lkj2prxh",
       "title": "Lara Returns to the castle",
@@ -24564,6 +25865,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nh1wtx8vxcc",
+      "id": "9nh1wtx8vxcc",
+      "title": "Legacy of Kain: Defiance Remastered",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/legacy-of-kain-defiance-remastered/9nh1wtx8vxcc",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51968.13634660409849810.5cd44004-769f-41a2-9e3c-395e855fcfbe.19c63db5-1f47-47a5-9234-054dd44f02d7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9mv5gh8gqm8l",
       "id": "9mv5gh8gqm8l",
       "title": "Legacy of Kain: Defiance Remastered - Deluxe Edition",
@@ -24577,6 +25895,23 @@
       "genres": [
         "Action & Abenteuer",
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pjvw1g3g7k3",
+      "id": "9pjvw1g3g7k3",
+      "title": "Legal Dungeon",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/legal-dungeon/9pjvw1g3g7k3",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28631.14278933128614714.0c09a58d-4194-4ae8-88a1-8de688b20eaf.d9459c4e-270a-4057-ac0a-2a373a11937c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -25521,6 +26856,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:c2mtg1sb3s11",
+      "id": "c2mtg1sb3s11",
+      "title": "Little Nightmares Complete Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/little-nightmares-complete-edition/c2mtg1sb3s11",
+      "cover": "https://store-images.s-microsoft.com/image/apps.9725.65516361464340384.2b1af344-4937-4a1f-af6f-8e009cbf5afa.62356adb-3135-4948-9bec-be05e895ae87?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 2998,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n8q6drtg22h",
       "id": "9n8q6drtg22h",
       "title": "Little Nightmares Enhanced Edition",
@@ -25540,6 +26891,40 @@
       ]
     },
     {
+      "key": "xbox:product:9p8dxv2jd3h7",
+      "id": "9p8dxv2jd3h7",
+      "title": "Little Nightmares Enhanced Edition Complete Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/little-nightmares-enhanced-edition-complete-edition/9p8dxv2jd3h7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.59324.14093629229536850.eb26b2e3-e3d8-45c6-86ba-9dd68bc393f2.1e2cdf53-ca28-4011-8346-61fbd1f28715?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c1h74n0tr8kt",
+      "id": "c1h74n0tr8kt",
+      "title": "Little Nightmares II Enhanced Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/little-nightmares-ii-enhanced-edition/c1h74n0tr8kt",
+      "cover": "https://store-images.s-microsoft.com/image/apps.31716.64860558234786024.c6d17f3a-2d73-46e6-8a1e-c828e528d51f.15e3df91-43f0-4055-8d0c-fcd4ef265c93?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 989,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9mvbj3nx67ds",
       "id": "9mvbj3nx67ds",
       "title": "Little Nightmares III",
@@ -25550,6 +26935,23 @@
       ],
       "priceMinor": 1999,
       "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nxsmch8rp60",
+      "id": "9nxsmch8rp60",
+      "title": "Little Nightmares III Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/little-nightmares-iii-deluxe-edition/9nxsmch8rp60",
+      "cover": "https://store-images.s-microsoft.com/image/apps.2359.14494209081290583.d93028a0-4500-4b22-80a8-80e91b13bcbc.6fc76290-bb2b-48db-81aa-ca51476d4e97?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3599,
+      "regularPriceMinor": 5999,
       "genres": [
         "Action & Abenteuer",
         "Platformer"
@@ -26077,6 +27479,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9mvsq629t2s8",
+      "id": "9mvsq629t2s8",
+      "title": "Luma Island",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/luma-island/9mvsq629t2s8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.59921.13857298238869519.be64044e-3963-4fcf-a65c-83c61efb7f01.410c9388-9a58-47bb-b522-165d16cb7c96?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Familie & Kinder",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p7jpdbrqtmz",
       "id": "9p7jpdbrqtmz",
       "title": "Lumberjack's Dynasty",
@@ -26487,6 +27907,40 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pdk46p3ptqm",
+      "id": "9pdk46p3ptqm",
+      "title": "Mandragora: Whispers of the Witch Tree",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mandragora-whispers-of-the-witch-tree/9pdk46p3ptqm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.47197.14148736722037780.fa5625bc-fa28-4fba-9b00-11d41e8e4051.bb0152f2-7289-4b21-ae47-42035d9b86c4?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1599,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nm91c6wj2sc",
+      "id": "9nm91c6wj2sc",
+      "title": "Mandragora: Whispers of the Witch Tree - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mandragora-whispers-of-the-witch-tree-deluxe-edition/9nm91c6wj2sc",
+      "cover": "https://store-images.s-microsoft.com/image/apps.44503.13691790285495028.593abb33-8110-408c-b955-7eaefd26a385.1b9d109b-c46d-44ce-b9d0-2061faa64bfe?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2099,
+      "regularPriceMinor": 5249,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nn8r15lfdgc",
       "id": "9nn8r15lfdgc",
       "title": "Maneater Apex Edition",
@@ -26555,6 +28009,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nvfccc73jc1",
+      "id": "9nvfccc73jc1",
+      "title": "Marfusha",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/marfusha/9nvfccc73jc1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.24065.14395798234525732.dc8204eb-65eb-45f0-9bf1-5c8faf5aaf2c.055dd1b0-4217-4942-9dd6-7dc08197ba9f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 719,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nvtr0zvldgm",
       "id": "9nvtr0zvldgm",
       "title": "Mars Horizon",
@@ -26599,6 +28069,23 @@
       "priceMinor": 2249,
       "regularPriceMinor": 2999,
       "genres": [
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pgt86pvpmtk",
+      "id": "9pgt86pvpmtk",
+      "title": "Marsupilami: Hoobadventure",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/marsupilami-hoobadventure/9pgt86pvpmtk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.22172.14248963820083524.6c3f1e4b-848c-4706-9028-c466feefef98.e3e716b2-66a0-4e25-bdec-dd4dba42fc6c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Familie & Kinder",
         "Platformer"
       ],
       "services": []
@@ -27484,6 +28971,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:c3bvg9lggv75",
+      "id": "c3bvg9lggv75",
+      "title": "METRO Exodus Gold Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/metro-exodus-gold-edition/c3bvg9lggv75",
+      "cover": "https://store-images.s-microsoft.com/image/apps.52891.65947022139350472.152efdf1-19be-49a8-a386-bbb716d9a6df.4091f546-9aa5-4874-8700-b0a59594f8f7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 399,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nm5w1tdnqz3",
       "id": "9nm5w1tdnqz3",
       "title": "METRO Last Light Redux",
@@ -27729,6 +29232,24 @@
         "Action & Abenteuer",
         "Andere",
         "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p3w7qmhr450",
+      "id": "9p3w7qmhr450",
+      "title": "Mighty Goose",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mighty-goose/9p3w7qmhr450",
+      "cover": "https://store-images.s-microsoft.com/image/apps.46588.14534578155452057.bdca336f-84fe-4e63-90ee-b457f0186833.30779d91-0425-4418-b2d7-cc36e4e88fda?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer",
+        "Shooter"
       ],
       "services": []
     },
@@ -28111,6 +29632,27 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pn8n0xzmlzg",
+      "id": "9pn8n0xzmlzg",
+      "title": "Mombo Combo Legacy",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mombo-combo-legacy/9pn8n0xzmlzg",
+      "cover": "https://store-images.s-microsoft.com/image/apps.65495.14348469442662291.ad998717-8f4f-4bdc-a37b-b62ea85a12cf.02522230-9ef8-4d74-8b4f-213f0d3a25b5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 1749,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele",
+        "Klassiker",
+        "Platformer",
+        "Rätsel & Wissen",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9mtq845r8gq7",
       "id": "9mtq845r8gq7",
       "title": "Momento",
@@ -28124,6 +29666,40 @@
       "genres": [
         "Familie & Kinder",
         "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9ntn26mgx0mk",
+      "id": "9ntn26mgx0mk",
+      "title": "Momodora: Moonlit Farewell",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/momodora-moonlit-farewell/9ntn26mgx0mk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64961.14415279785864972.abf86db8-d6c1-43b9-ba8c-eef36af80b1d.c1eca6eb-8b94-4354-ac61-385c11b5c882?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1154,
+      "regularPriceMinor": 1649,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bpkqz245cq2h",
+      "id": "bpkqz245cq2h",
+      "title": "Momodora: Reverie Under the Moonlight",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/momodora-reverie-under-the-moonlight/bpkqz245cq2h",
+      "cover": "https://store-images.s-microsoft.com/image/apps.34148.68604690007879420.0cec7f2c-014c-4b2f-85f6-13c5f20220cb.d2484943-9050-43c8-a71a-d409044d3a8c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
       ],
       "services": []
     },
@@ -28225,6 +29801,60 @@
       "regularPriceMinor": 2999,
       "genres": [
         "Karte & Brett"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c22kc9h7npt6",
+      "id": "c22kc9h7npt6",
+      "title": "Monster Energy Supercross - The Official Videogame 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/monster-energy-supercross-the-official-videogame-2/c22kc9h7npt6",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23615.65781720668223775.ebb3a491-5eba-4c81-9803-deb4a941f7d3.eecf8fc5-2839-47f3-b603-cfd1490a4ee5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nz34j10b02x",
+      "id": "9nz34j10b02x",
+      "title": "Monster Energy Supercross - The Official Videogame 6",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/monster-energy-supercross-the-official-videogame-6/9nz34j10b02x",
+      "cover": "https://store-images.s-microsoft.com/image/apps.20093.14483990192041615.73d99d76-e4ee-4618-bd74-d187b0f65f92.09c7ce58-1b39-4a34-bf63-e397adcdfc33?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bpxwdv0bs5w0",
+      "id": "bpxwdv0bs5w0",
+      "title": "Monster Energy Supercross 2 - Special Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/monster-energy-supercross-2-special-edition/bpxwdv0bs5w0",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57937.68240149665594745.5f12a429-ae31-4a68-a5f2-b655c2326d49.09c71b29-e9ce-46cf-8948-bd3618ccbacb?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 399,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
       ],
       "services": []
     },
@@ -28904,6 +30534,114 @@
       "services": []
     },
     {
+      "key": "xbox:product:c3vcwtxhwn1z",
+      "id": "c3vcwtxhwn1z",
+      "title": "MotoGP™19",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/motogp19/c3vcwtxhwn1z",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57876.66833476618151428.4dbeee38-53a8-44e2-9539-3a3f17f08883.695ebd57-385c-4c51-ba13-4dfdec6afa57?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nqzf3s02fgf",
+      "id": "9nqzf3s02fgf",
+      "title": "MotoGP™21",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/motogp21/9nqzf3s02fgf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.47897.13764773769897970.2f249121-9aed-4ba7-8c0b-ef3c02b2ba66.24fca5db-c1cd-4f5b-b090-fe66f8c7978a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 374,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p886vg62rt0",
+      "id": "9p886vg62rt0",
+      "title": "MotoGP™21 - Xbox Series X|S",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/motogp21-xbox-series-xs/9p886vg62rt0",
+      "cover": "https://store-images.s-microsoft.com/image/apps.19628.14092611258734013.b76901cf-ccb9-4efa-b71a-6c179bb00b08.5f5bf520-629e-4192-b1c4-ee844c212a99?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 374,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n9hf2kbsv2d",
+      "id": "9n9hf2kbsv2d",
+      "title": "MotoGP™23",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/motogp23/9n9hf2kbsv2d",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56286.13536948730467095.198f0391-41b8-4dba-a0c9-ddfb988d2c03.c7a9e948-25d2-4c49-8deb-e7abda79c3cf?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p0hqq15qst3",
+      "id": "9p0hqq15qst3",
+      "title": "MotoGP™25 - Xbox One",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/motogp25-xbox-one/9p0hqq15qst3",
+      "cover": "https://store-images.s-microsoft.com/image/apps.42194.14531044349101622.1af2abb3-f8e4-4168-8708-9eeda4ad1e98.05adc483-2dda-4fe8-8977-849b22146a06?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pmxcjgsqbl8",
+      "id": "9pmxcjgsqbl8",
+      "title": "MotoGP™25 - Xbox Series X|S",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/motogp25-xbox-series-xs/9pmxcjgsqbl8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.42194.14531044349101622.1af2abb3-f8e4-4168-8708-9eeda4ad1e98.05adc483-2dda-4fe8-8977-849b22146a06?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pf55pjgrrbw",
       "id": "9pf55pjgrrbw",
       "title": "MotoGP™26",
@@ -29007,6 +30745,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n5xwxrjrlcn",
+      "id": "9n5xwxrjrlcn",
+      "title": "Moving Out + Moving Out 2 Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/moving-out-moving-out-2-bundle/9n5xwxrjrlcn",
+      "cover": "https://store-images.s-microsoft.com/image/apps.43189.14029071813349225.53a5801e-c198-4339-856b-0f178a4a20db.9042e320-3779-4cd8-9bbb-5abd05133e4e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 4499,
+      "genres": [
+        "Familie & Kinder",
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p88k6nqw12h",
       "id": "9p88k6nqw12h",
       "title": "Moving Out 2",
@@ -29037,6 +30793,22 @@
       "genres": [
         "Familie & Kinder",
         "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nq99c9hjlsv",
+      "id": "9nq99c9hjlsv",
+      "title": "Mr. DRILLER DrillLand",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mr-driller-drillland/9nq99c9hjlsv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.12670.13777977912180645.7255e6f9-a729-44a9-b643-36754510de2d.eb9890ba-5b98-4973-9f55-c3eeae38faca?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -29072,6 +30844,22 @@
         "Rennen & Fliegen",
         "Simulation",
         "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bs3x8kwg86lz",
+      "id": "bs3x8kwg86lz",
+      "title": "Mugsters",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mugsters/bs3x8kwg86lz",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28972.69493706219663798.9f69a11c-eaf7-44bd-8f83-bba3a3c4eefc.526ae64c-379a-49c9-b30e-aa40dabe729d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 99,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -29162,6 +30950,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9p9nvpf9km3p",
+      "id": "9p9nvpf9km3p",
+      "title": "MXGP 2020 - The Official Motocross Videogame",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mxgp-2020-the-official-motocross-videogame/9p9nvpf9km3p",
+      "cover": "https://store-images.s-microsoft.com/image/apps.22639.14139422610311684.202ecf40-0050-4223-b6c1-25cefd25e4c8.8eca57b3-0824-4d06-b308-30cea19c958a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n9r8tx1v7rl",
       "id": "9n9r8tx1v7rl",
       "title": "MXGP 2021 - The Official Motocross Videogame",
@@ -29214,6 +31020,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:btdhx5z7gl0w",
+      "id": "btdhx5z7gl0w",
+      "title": "MXGP3",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/mxgp3/btdhx5z7gl0w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.31187.70844923013716068.d173ceea-646d-4e80-be80-a4eb8e589d00.2b97ae51-4d53-414d-bfa1-914bbfdfb588?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p183cw04582",
       "id": "9p183cw04582",
       "title": "MY HERO ACADEMIA: All’s Justice",
@@ -29224,6 +31048,23 @@
       ],
       "priceMinor": 4199,
       "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nvkxbkk08j9",
+      "id": "9nvkxbkk08j9",
+      "title": "MY HERO ACADEMIA: All’s Justice - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/my-hero-academia-alls-justice-deluxe-edition/9nvkxbkk08j9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.54328.14397268332869918.cabd33e0-e193-439a-b51c-90d1f158d2bf.b09db10e-76fc-4c06-9311-688f4cb21979?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 4499,
+      "regularPriceMinor": 8999,
       "genres": [
         "Action & Abenteuer",
         "Kampfspiele"
@@ -29248,6 +31089,39 @@
       "services": []
     },
     {
+      "key": "xbox:product:bvff56s7pxfj",
+      "id": "bvff56s7pxfj",
+      "title": "MY HERO ONE’S JUSTICE",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/my-hero-ones-justice/bvff56s7pxfj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63700.71437196957989673.cc1c1b44-63e3-4ad6-afff-deb89934ff71.b51cb762-16e3-4081-9a4a-8210deb7cadb?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n87dv1csmxk",
+      "id": "9n87dv1csmxk",
+      "title": "MY HERO ONE'S JUSTICE 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/my-hero-ones-justice-2/9n87dv1csmxk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23191.14054775776641554.a776c9ef-e2e4-4fea-8638-dde53ba66236.9ff1d482-6713-47c2-b652-4a3ed825aa05?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pgzx4d9nfhz",
       "id": "9pgzx4d9nfhz",
       "title": "MY HERO ONE'S JUSTICE 2 Deluxe Edition",
@@ -29258,6 +31132,23 @@
       ],
       "priceMinor": 1499,
       "regularPriceMinor": 5999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nt70hh77rlp",
+      "id": "9nt70hh77rlp",
+      "title": "MY HERO ONE'S JUSTICE 2 Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/my-hero-ones-justice-2-ultimate-edition/9nt70hh77rlp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.17437.14423744359396290.eafcc2b1-5a5f-4555-9313-516a716acb05.f5dbdbc6-974a-4d55-81ef-4d922925d1fc?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1999,
+      "regularPriceMinor": 7999,
       "genres": [
         "Action & Abenteuer",
         "Kampfspiele"
@@ -29455,6 +31346,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pgvx5zpfphr",
+      "id": "9pgvx5zpfphr",
+      "title": "NAMCO MUSEUM ARCHIVES Volume 1",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/namco-museum-archives-volume-1/9pgvx5zpfphr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.55563.14247836486542034.cc582fc9-7689-433d-ae53-1bbcfae5a271.7fac8369-7b1d-4fa8-8aa5-be9d0e614e0a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nql4th4b3dd",
+      "id": "9nql4th4b3dd",
+      "title": "NAMCO MUSEUM ARCHIVES Volume 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/namco-museum-archives-volume-2/9nql4th4b3dd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.16490.13767705261374519.2ee48282-c59d-4f66-92e6-c890d97ccfd7.33015110-8dc5-4f8f-a260-220f479979f5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Klassiker"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p8sqqj5t94b",
       "id": "9p8sqqj5t94b",
       "title": "NARAKA: BLADEPOINT",
@@ -29488,6 +31411,55 @@
       "services": []
     },
     {
+      "key": "xbox:product:bz4g0hjxtw09",
+      "id": "bz4g0hjxtw09",
+      "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-shippuden-ultimate-ninja-storm-2/bz4g0hjxtw09",
+      "cover": "https://store-images.s-microsoft.com/image/apps.9671.64067754524243018.d7bc0a66-f726-4579-8fca-b263995efc44.3a213997-260e-499f-bfbd-4f6334a5bc24?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bzvk6gf5mgxs",
+      "id": "bzvk6gf5mgxs",
+      "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-shippuden-ultimate-ninja-storm-3-full-burst/bzvk6gf5mgxs",
+      "cover": "https://store-images.s-microsoft.com/image/apps.21733.64477055799772119.7f616c5d-1c64-4b76-87ed-8cabaf8911d1.2f01a305-433f-404c-a05c-987177d6eb4a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c1kx6knb7xmm",
+      "id": "c1kx6knb7xmm",
+      "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-shippuden-ultimate-ninja-storm-4/c1kx6knb7xmm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.7732.64948385422045442.fc5518ac-d506-4b26-8e08-6bb267328027.18ae0b5c-942a-441d-8c71-752b4e909173?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bv7g9f275f94",
       "id": "bv7g9f275f94",
       "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Legacy",
@@ -29505,6 +31477,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:bnvmw9kwtjh0",
+      "id": "bnvmw9kwtjh0",
+      "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Trilogy",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-shippuden-ultimate-ninja-storm-trilogy/bnvmw9kwtjh0",
+      "cover": "https://store-images.s-microsoft.com/image/apps.44336.67608231327735149.580cd5a5-bd90-4a2e-a3cc-61b89be5868a.b5eb8c80-bed4-4b13-a3ca-daa745adb441?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 3998,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:brx56lqjmz4g",
       "id": "brx56lqjmz4g",
       "title": "NARUTO TO BORUTO: SHINOBI STRIKER",
@@ -29515,6 +31503,22 @@
       ],
       "priceMinor": 499,
       "regularPriceMinor": 1999,
+      "genres": [
+        "Multi-Player Online Battle Arena"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c25hzbhk5298",
+      "id": "c25hzbhk5298",
+      "title": "NARUTO TO BORUTO: SHINOBI STRIKER Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-to-boruto-shinobi-striker-deluxe-edition/c25hzbhk5298",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41270.65798081228614849.ce3797c7-9228-498b-a396-452608092c70.c072c3df-979e-46b8-a3d9-5fa87bbf5fda?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 3999,
       "genres": [
         "Multi-Player Online Battle Arena"
       ],
@@ -29554,6 +31558,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pbb7wkgg8hn",
+      "id": "9pbb7wkgg8hn",
+      "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-x-boruto-ultimate-ninja-storm-connections-deluxe-edition/9pbb7wkgg8hn",
+      "cover": "https://store-images.s-microsoft.com/image/apps.60748.14122313530559969.1c8ba0cd-d8f8-4de0-bdfc-cf828fada43e.06b68ddb-e84a-4ebf-9722-d6cd0194fb34?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2549,
+      "regularPriceMinor": 8499,
+      "genres": [
+        "Action & Abenteuer",
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n0vpsqmg5qc",
       "id": "9n0vpsqmg5qc",
       "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS Ultimate Edition",
@@ -29567,6 +31588,22 @@
       "genres": [
         "Action & Abenteuer",
         "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bq2m15pmblkd",
+      "id": "bq2m15pmblkd",
+      "title": "NARUTO: Ultimate Ninja Storm",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/naruto-ultimate-ninja-storm/bq2m15pmblkd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.37209.68307864442603829.676cbe70-1643-4bcc-a72b-f8ed4e2d4cc2.5fd11a9b-e0e6-4740-a6e4-398f61d6092f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
       ],
       "services": []
     },
@@ -30216,6 +32253,22 @@
       ]
     },
     {
+      "key": "xbox:product:9mwwh8wk2g98",
+      "id": "9mwwh8wk2g98",
+      "title": "NHL 27 Deluxe Edition XBOX Series X|S",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/nhl-27-deluxe-edition-xbox-series-xs/9mwwh8wk2g98",
+      "cover": "https://store-images.s-microsoft.com/image/apps.36973.13835900118445321.6e4a5616-c065-4713-89cd-d1ed289282e0.4abc3d0b-c43a-4509-85c2-352d6488212c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5499,
+      "regularPriceMinor": 10999,
+      "genres": [
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pk85wvfh32q",
       "id": "9pk85wvfh32q",
       "title": "NHL 27 Standard Edition XBOX Series X|S",
@@ -30274,9 +32327,11 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 4999,
-      "regularPriceMinor": null,
-      "genres": [],
+      "priceMinor": 999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Rollenspiele"
+      ],
       "services": [
         "xbox-game-pass:ultimate"
       ]
@@ -30290,9 +32345,11 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 8999,
-      "regularPriceMinor": null,
-      "genres": [],
+      "priceMinor": 1349,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Rollenspiele"
+      ],
       "services": [
         "xbox-game-pass:ultimate"
       ]
@@ -30713,6 +32770,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pjxgvsh37f4",
+      "id": "9pjxgvsh37f4",
+      "title": "Nobody Wants to Die",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/nobody-wants-to-die/9pjxgvsh37f4",
+      "cover": "https://store-images.s-microsoft.com/image/apps.43430.14273384573622937.609bf4e7-1ecf-4497-b108-bd3fb2bbc814.f2dc7ae5-b028-481a-9a7b-0cbf010abbc8?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nstlxg2rrgk",
       "id": "9nstlxg2rrgk",
       "title": "Novadrome™",
@@ -31034,6 +33107,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pkpsn24zr1j",
+      "id": "9pkpsn24zr1j",
+      "title": "Once Upon a Katamari - Royal Sound Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/once-upon-a-katamari-royal-sound-edition/9pkpsn24zr1j",
+      "cover": "https://store-images.s-microsoft.com/image/apps.16600.14262856645225157.7c69903e-6867-49b5-8f8c-5fdf0ab8d10e.a0cd914f-480b-4a20-b2d4-f6af5d9d9b0e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5599,
+      "regularPriceMinor": 7999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nw6s8xkrvbn",
       "id": "9nw6s8xkrvbn",
       "title": "One Card One Shot - Mafia",
@@ -31090,6 +33179,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:bt3rwjd102lx",
+      "id": "bt3rwjd102lx",
+      "title": "ONE PIECE BURNING BLOOD",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/one-piece-burning-blood/bt3rwjd102lx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.3556.70665335367412279.4973c7f1-f592-4ae5-aee3-d8119cb0b1d0.4d5c5495-026d-44e5-90ab-3067d18e7d1b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 6998,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pnd6xztczwt",
       "id": "9pnd6xztczwt",
       "title": "ONE PIECE ODYSSEY",
@@ -31106,6 +33211,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:bp95h7bn67d4",
+      "id": "bp95h7bn67d4",
+      "title": "ONE PIECE World Seeker",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/one-piece-world-seeker/bp95h7bn67d4",
+      "cover": "https://store-images.s-microsoft.com/image/apps.22791.68417643288595839.fb540a6c-b47d-41aa-b827-6c0a02fb35c6.1a05bb09-7462-456d-89d0-a83a33103223?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 6998,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9ngdz4x41wfx",
+      "id": "9ngdz4x41wfx",
+      "title": "ONE PIECE: PIRATE WARRIORS 4 Ultimate Edition (Xbox Series X|S & Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/one-piece-pirate-warriors-4-ultimate-edition-xbox-series-xs-xbox-one/9ngdz4x41wfx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.10044.13606659478403613.20b6bb38-7156-49f5-9e30-02f6a1951a76.41eadea7-d73a-4087-9b89-30f7ceef9339?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1799,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n52s03drf2v",
       "id": "9n52s03drf2v",
       "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS",
@@ -31116,6 +33253,22 @@
       ],
       "priceMinor": 699,
       "regularPriceMinor": 6999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p1d9fhsk2p7",
+      "id": "9p1d9fhsk2p7",
+      "title": "ONE PUNCH MAN: A HERO NOBODY KNOWS Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/one-punch-man-a-hero-nobody-knows-deluxe-edition/9p1d9fhsk2p7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39543.14513309999538618.b3f1d213-e939-4931-bea5-bbc35597c0ca.3f49d761-3297-4975-9753-cc420ed839c2?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 849,
+      "regularPriceMinor": 8499,
       "genres": [
         "Kampfspiele"
       ],
@@ -31168,6 +33321,22 @@
       "regularPriceMinor": 2999,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pmzx4hd5dck",
+      "id": "9pmzx4hd5dck",
+      "title": "Orangeblood (オレンジブラッド)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/orangeblood/9pmzx4hd5dck",
+      "cover": "https://store-images.s-microsoft.com/image/apps.52821.14288157417398436.e4e30b3a-b388-437e-81c0-019665348d74.18160409-c365-415e-b91f-cc24dcd8fd2b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 599,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -31610,6 +33779,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:c30kbqjp0rh4",
+      "id": "c30kbqjp0rh4",
+      "title": "PAC-MAN 256",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pac-man-256/c30kbqjp0rh4",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56739.66290642380092949.30c5b532-8916-4756-8bb0-03dbc18928d4.ba4ce430-4d06-4738-8eed-d1d76d5779f1?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p6w2q41bb8v",
       "id": "9p6w2q41bb8v",
       "title": "PAC-MAN MUSEUM+",
@@ -31641,6 +33826,39 @@
       "genres": [
         "Action & Abenteuer",
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n6r5c9b73jf",
+      "id": "9n6r5c9b73jf",
+      "title": "PAC-MAN WORLD 2 Re-PAC Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pac-man-world-2-re-pac-deluxe-edition/9n6r5c9b73jf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.52080.14008696551134950.a2542526-40f2-460f-b493-481ced480306.bc9b4390-f807-44fc-a2bb-0782c5866247?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2749,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p8xpnnn3vpl",
+      "id": "9p8xpnnn3vpl",
+      "title": "PAC-MAN WORLD Re-PAC",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pac-man-world-re-pac/9p8xpnnn3vpl",
+      "cover": "https://store-images.s-microsoft.com/image/apps.58456.14079235357724415.071469b2-2c68-4b5d-8059-157d9b41dc8f.0f4f363e-e7b0-481e-ab19-ff98ed8e8e5c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer"
       ],
       "services": []
     },
@@ -31830,6 +34048,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n3z1dsx9kp7",
+      "id": "9n3z1dsx9kp7",
+      "title": "Park Beyond Complete Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/park-beyond-complete-edition/9n3z1dsx9kp7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.49321.13997890089393886.6912694a-2460-460f-8558-53dcc8c6a1b6.127a0c15-f0e7-40b2-8566-f330cd93c65f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 7499,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nv849pxzm1s",
       "id": "9nv849pxzm1s",
       "title": "Parkasaurus: Dinoluxe Edition",
@@ -31860,6 +34095,23 @@
       "regularPriceMinor": 1499,
       "genres": [
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bphqqn22gb7l",
+      "id": "bphqqn22gb7l",
+      "title": "Pathfinder: Kingmaker - Definitive Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pathfinder-kingmaker-definitive-edition/bphqqn22gb7l",
+      "cover": "https://store-images.s-microsoft.com/image/apps.58101.68573826335534875.b1ff69dd-c187-4887-8be5-65fc732add51.4b5149ba-945f-48f4-bcec-735f031ac54b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -32757,9 +35009,12 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 1999,
-      "regularPriceMinor": null,
-      "genres": [],
+      "priceMinor": 1299,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
       "services": [
         "xbox-game-pass:ultimate"
       ]
@@ -33143,6 +35398,23 @@
       "regularPriceMinor": 2999,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pk2mbgd3r1p",
+      "id": "9pk2mbgd3r1p",
+      "title": "Potion Permit: Complete DLC Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/potion-permit-complete-dlc-bundle/9pk2mbgd3r1p",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39353.14275438883385360.4051206a-824e-482a-ac60-2a402ec19852.64ee7b59-6721-4b10-955c-40d9e093405f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -33576,6 +35848,38 @@
       "services": []
     },
     {
+      "key": "xbox:product:9ngc0fv2r2m1",
+      "id": "9ngc0fv2r2m1",
+      "title": "PROJECT ZERO: Die Maske der Mondfinsternis",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/project-zero-die-maske-der-mondfinsternis/9ngc0fv2r2m1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.19179.13648416103394124.5ba2c550-a65a-4378-82f7-74c79d6163b5.fac5cdd7-bb7b-4c7b-b2cb-2e9c2b9a4554?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pb9tl3m9t48",
+      "id": "9pb9tl3m9t48",
+      "title": "PROJECT ZERO: PRIESTERIN DES SCHWARZEN WASSERS",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/project-zero-priesterin-des-schwarzen-wassers/9pb9tl3m9t48",
+      "cover": "https://store-images.s-microsoft.com/image/apps.54191.14122583010235403.624b8b24-1c0c-4a0a-a802-b66f85ba42f7.4b1138e7-cb8d-4104-a914-3479bdef7572?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2338,
+      "regularPriceMinor": 3897,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p6gcj303k9b",
       "id": "9p6gcj303k9b",
       "title": "Promise Mascot Agency",
@@ -33831,6 +36135,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:c1f2q3kcxpbt",
+      "id": "c1f2q3kcxpbt",
+      "title": "RAD",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/rad/c1f2q3kcxpbt",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63396.64828056132794350.e69c1112-a66c-4987-85df-ca499d5d5ac7.8259ef21-8bff-40b5-b48c-1a43c60d7a63?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bx7lxxj4964v",
       "id": "bx7lxxj4964v",
       "title": "Radiant Silvergun",
@@ -34000,6 +36320,22 @@
       "genres": [
         "Simulation",
         "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pk1flw92xmw",
+      "id": "9pk1flw92xmw",
+      "title": "Railway Islands - Reloaded",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/railway-islands-reloaded/9pk1flw92xmw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.11422.14275877480594050.61982391-f86d-4486-921d-924a7e176df9.fd0b559a-2218-4549-84f7-c5a3f2e57b57?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 335,
+      "regularPriceMinor": 419,
+      "genres": [
+        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -34786,6 +37122,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nkbt9gm697f",
+      "id": "9nkbt9gm697f",
+      "title": "REPLICA（レプリカ）",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/replica/9nkbt9gm697f",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56716.13663937149586404.089819f0-f1db-404d-833e-8126f50a0e26.a28e4fe4-63ad-4acd-839f-bc68960380fd?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 249,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Action & Abenteuer",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nnzj389gsw2",
       "id": "9nnzj389gsw2",
       "title": "RESEARCH and DESTROY",
@@ -35149,6 +37502,42 @@
       "regularPriceMinor": 2999,
       "genres": [
         "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nrdg9q1v2xm",
+      "id": "9nrdg9q1v2xm",
+      "title": "RIDE 5",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ride-5/9nrdg9q1v2xm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25318.14389468363602500.845d0fc2-3356-43e9-9ab7-cb1c1d4a0f5a.a3ff2a88-6789-4976-ba23-933a09173d19?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1199,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nlhnrbrrnwd",
+      "id": "9nlhnrbrrnwd",
+      "title": "RIDE 5 - Special Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ride-5-special-edition/9nlhnrbrrnwd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.58219.13711682157774681.fedc5de0-4f88-4666-864d-892a6b98c4ff.a576bca7-3086-4ef6-a6b3-5594b181f50b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1799,
+      "regularPriceMinor": 8999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
       ],
       "services": []
     },
@@ -35833,6 +38222,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pjv2xchzh31",
+      "id": "9pjv2xchzh31",
+      "title": "RollerCoaster Tycoon 3 Complete Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/rollercoaster-tycoon-3-complete-edition/9pjv2xchzh31",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57677.14279391693832280.c07ee4b8-be42-4156-8713-61a2af3bb41e.762d15f6-3924-471e-8322-56d44bd9db0b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Klassiker",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n46fxwkhz24",
       "id": "9n46fxwkhz24",
       "title": "RollerCoaster Tycoon Adventures Deluxe",
@@ -35850,6 +38256,25 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n327jwc981b",
+      "id": "9n327jwc981b",
+      "title": "RollerCoaster Tycoon Classic",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/rollercoaster-tycoon-classic/9n327jwc981b",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25166.13945136218269751.2d623925-b0d2-4d14-9a87-7579e1f52318.769feb76-4f3e-4b6b-a6f4-d2ddfb37ff68?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Familie & Kinder",
+        "Klassiker",
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pltzhf1j8bm",
       "id": "9pltzhf1j8bm",
       "title": "Rollerdrome",
@@ -35863,6 +38288,23 @@
       "genres": [
         "Shooter",
         "Sport"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bqzhckxxzj0g",
+      "id": "bqzhckxxzj0g",
+      "title": "ROMANCE OF THE THREE KINGDOMS XIII: Fame and Strategy Expansion Pack Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/romance-of-the-three-kingdoms-xiii-fame-and-strategy-expansion-pack-bundle/bqzhckxxzj0g",
+      "cover": "https://store-images.s-microsoft.com/image/apps.18291.68834317124454785.33ae0630-a132-4a24-8a49-7f8e4f964d0f.31acaf14-f7f9-44fe-b1a5-1c18928f3a94?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2799,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
       ],
       "services": []
     },
@@ -36310,6 +38752,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n0m09ftlzpf",
+      "id": "9n0m09ftlzpf",
+      "title": "Rusted Moss",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/rusted-moss/9n0m09ftlzpf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.58403.13923062925558640.d3f1eb39-af6c-4791-9f4d-eeb6bf695de3.fd40ffb6-86e3-4e4e-863b-0d9757431764?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1267,
+      "regularPriceMinor": 1950,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9njx2p43tzt0",
       "id": "9njx2p43tzt0",
       "title": "Ruvato: Original Complex",
@@ -36669,6 +39129,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pl1q6pbv0pd",
+      "id": "9pl1q6pbv0pd",
+      "title": "SAND LAND Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sand-land-deluxe-edition/9pl1q6pbv0pd",
+      "cover": "https://store-images.s-microsoft.com/image/apps.45297.14251642860098901.11a74196-4286-49fb-9133-315863323449.7212f272-610f-446c-bf46-275bd242887d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3999,
+      "regularPriceMinor": 7999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p7ljw72mkxv",
       "id": "9p7ljw72mkxv",
       "title": "Sapu",
@@ -36717,6 +39194,24 @@
       "genres": [
         "Action & Abenteuer",
         "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mvqtdv4dmjj",
+      "id": "9mvqtdv4dmjj",
+      "title": "SBK™22",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sbk22/9mvqtdv4dmjj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.37156.13853968978087611.a8fc706a-d951-4034-890b-77124fd91dd4.5134aa14-6f33-490d-a7a3-39302c49179c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Rennen & Fliegen",
+        "Simulation",
+        "Sport"
       ],
       "services": []
     },
@@ -36771,6 +39266,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pmx9nhwxz4l",
+      "id": "9pmx9nhwxz4l",
+      "title": "SCARLET NEXUS Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/scarlet-nexus-deluxe-edition/9pmx9nhwxz4l",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51742.14284922533013129.e7805892-97c8-47da-a1e6-04049dfea398.20151219-c209-4cd2-a9b9-24b328abc8f6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1199,
+      "regularPriceMinor": 7999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pplhqhr43d2",
       "id": "9pplhqhr43d2",
       "title": "Scarlet Wolf (Xbox Series X|S)",
@@ -36802,6 +39314,24 @@
       "genres": [
         "Action & Abenteuer",
         "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nqgjpmt1p5j",
+      "id": "9nqgjpmt1p5j",
+      "title": "SCHiM",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/schim/9nqgjpmt1p5j",
+      "cover": "https://store-images.s-microsoft.com/image/apps.43086.13774261748304133.8cb39b6b-8dc1-4be0-bd37-e534d5aa1e29.ff1c32f0-c2ce-4e5a-9fd0-ea6109bf3e0b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Action & Abenteuer",
+        "Familie & Kinder",
+        "Platformer"
       ],
       "services": []
     },
@@ -37025,6 +39555,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nv9nn0s24rc",
+      "id": "9nv9nn0s24rc",
+      "title": "SD GUNDAM BATTLE ALLIANCE Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sd-gundam-battle-alliance-deluxe-edition/9nv9nn0s24rc",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39527.14402308359587930.43919028-47d4-4c1f-8756-e1edbeed9515.8d6afbda-5609-4040-9d3c-6c472b91d2f8?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2124,
+      "regularPriceMinor": 8499,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:c4060p46hh4d",
       "id": "c4060p46hh4d",
       "title": "Sea of Solitude",
@@ -37136,6 +39682,22 @@
       "genres": [
         "Action & Abenteuer",
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:br5bk5pnzkvh",
+      "id": "br5bk5pnzkvh",
+      "title": "Sébastien Loeb Rally EVO",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sebastien-loeb-rally-evo/br5bk5pnzkvh",
+      "cover": "https://store-images.s-microsoft.com/image/apps.47104.68934950184453040.9cc8e990-71a2-49b5-9681-0a91f8e9a1a3.aa422fe8-969c-4ebe-abff-ca26d0193df5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 199,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rennen & Fliegen"
       ],
       "services": []
     },
@@ -37356,6 +39918,23 @@
       ],
       "priceMinor": 1499,
       "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nwbg0p7nc60",
+      "id": "9nwbg0p7nc60",
+      "title": "Shadow Labyrinth - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/shadow-labyrinth-deluxe-edition/9nwbg0p7nc60",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39894.14448187400202487.ae7dc3b4-ddbc-44ae-82a3-79f56dad1e3f.fb27341d-e89d-4036-948f-83d68ee47172?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1999,
+      "regularPriceMinor": 3999,
       "genres": [
         "Action & Abenteuer",
         "Platformer"
@@ -38442,6 +41021,22 @@
       ]
     },
     {
+      "key": "xbox:product:9nzmh87hhd8b",
+      "id": "9nzmh87hhd8b",
+      "title": "Snezhinka",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/snezhinka/9nzmh87hhd8b",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6750.14477553757705125.8d796a72-f60a-4c06-bd3d-6db740e269dc.d0e75799-5c1b-4525-95dd-a841bcffd733?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 839,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bz5vlvx84stw",
       "id": "bz5vlvx84stw",
       "title": "Sniper Elite 4",
@@ -39036,6 +41631,22 @@
       ],
       "priceMinor": 1049,
       "regularPriceMinor": 6998,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:br0pf83jqv5r",
+      "id": "br0pf83jqv5r",
+      "title": "SOULCALIBUR VI Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/soulcalibur-vi-deluxe-edition/br0pf83jqv5r",
+      "cover": "https://store-images.s-microsoft.com/image/apps.31690.68885463224232674.41f4744c-f7a8-4aa8-b2c2-a6081561b226.6f59ba7d-5517-4cf1-af65-bbe87706d203?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 9999,
       "genres": [
         "Kampfspiele"
       ],
@@ -40267,6 +42878,40 @@
       ]
     },
     {
+      "key": "xbox:product:9ntk9d44zzqw",
+      "id": "9ntk9d44zzqw",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/starship-troopers-extermination/9ntk9d44zzqw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.833.14412898956100892.143c6558-55bc-42b1-ab2f-86987adea262.f67a048f-a940-48a9-b99b-8e7edbd463f8?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1224,
+      "regularPriceMinor": 3499,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nzcfnr85h9d",
+      "id": "9nzcfnr85h9d",
+      "title": "Starship Troopers: Extermination - Galactic Victory Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/starship-troopers-extermination-galactic-victory-edition/9nzcfnr85h9d",
+      "cover": "https://store-images.s-microsoft.com/image/apps.32990.14478438189903145.74e1952f-8fce-47d9-9aa9-e2af3f78af89.16b38073-430f-4663-a968-4e00964a1f6e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n90tmjfh89s",
       "id": "9n90tmjfh89s",
       "title": "Starward Rogue: Complete Edition",
@@ -40800,6 +43445,42 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nc2fhfsf78n",
+      "id": "9nc2fhfsf78n",
+      "title": "Sugar Box (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sugar-box-xbox-one/9nc2fhfsf78n",
+      "cover": "https://store-images.s-microsoft.com/image/apps.89.13576745062449855.44db313c-97e0-4919-8498-7a6bcb102ae6.e85c8504-15d5-4cd9-a3db-2a2ecfec4c1b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Andere",
+        "Familie & Kinder",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mxb1nt37tb1",
+      "id": "9mxb1nt37tb1",
+      "title": "Sugar Box (Xbox Series)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sugar-box-xbox-series/9mxb1nt37tb1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.89.13893605587692942.91f2fd02-7fda-4ca8-b86a-8abb7a553570.9065c686-32f7-4767-9d9b-d8d957e46773?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Andere",
+        "Familie & Kinder",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n4vwn33jq96",
       "id": "9n4vwn33jq96",
       "title": "Sugardew Island",
@@ -41276,6 +43957,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pb6012n895n",
+      "id": "9pb6012n895n",
+      "title": "Surviving Franchise Bundle",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/surviving-franchise-bundle/9pb6012n895n",
+      "cover": "https://store-images.s-microsoft.com/image/apps.50885.14129542858015273.7e9713eb-872a-453e-904f-cf900266ed93.10e2871f-6155-4508-b7cc-0754778fb1d3?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1374,
+      "regularPriceMinor": 5499,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ns8192kzvt3",
       "id": "9ns8192kzvt3",
       "title": "Surviving Mars: Relaunched",
@@ -41392,6 +44090,71 @@
         "xbox-series"
       ],
       "priceMinor": 1999,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nq0b2pwqf70",
+      "id": "9nq0b2pwqf70",
+      "title": "SWORD ART ONLINE Alicization Lycoris Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sword-art-online-alicization-lycoris-deluxe-edition/9nq0b2pwqf70",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51301.13779091029954049.af8b7618-d52b-4a22-8a6a-45ae6f31a341.f7212917-80cc-40e5-bb22-7b9565d936de?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pmg57510khw",
+      "id": "9pmg57510khw",
+      "title": "SWORD ART ONLINE Fractured Daydream Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sword-art-online-fractured-daydream-deluxe-edition/9pmg57510khw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63421.14294445693934390.d61b9772-bdeb-4ca5-97d8-2bd5ab9eefaf.2d798268-4721-410e-bf11-3bd74e7d2411?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2124,
+      "regularPriceMinor": 8499,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nxf20v1tkgk",
+      "id": "9nxf20v1tkgk",
+      "title": "SWORD ART ONLINE Last Recollection Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sword-art-online-last-recollection-deluxe-edition/9nxf20v1tkgk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.18203.14426696229725798.275f902e-f99b-47cb-b8f0-9554a60b8ab6.aa870463-c230-4bdf-b403-42d3c1489025?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1699,
+      "regularPriceMinor": 8499,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bpbm245rv0n9",
+      "id": "bpbm245rv0n9",
+      "title": "SWORD ART ONLINE: FATAL BULLET Complete Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sword-art-online-fatal-bullet-complete-edition/bpbm245rv0n9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23411.68463793972336390.1fc064fe-8039-4c58-a49c-cccfe46be8bf.bf7e249d-5a8d-4709-99cc-8fffcfc210b6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
       "regularPriceMinor": 3999,
       "genres": [
         "Rollenspiele"
@@ -41555,6 +44318,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pm5ht99j3r2",
+      "id": "9pm5ht99j3r2",
+      "title": "SYNDUALITY Echo of Ada Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/synduality-echo-of-ada-deluxe-edition/9pm5ht99j3r2",
+      "cover": "https://store-images.s-microsoft.com/image/apps.26657.14299773808862871.4f08a884-913a-4f6d-ac47-d49855ee35b7.d17b0263-a0b9-4aee-abac-57aa12c6a037?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Multi-Player Online Battle Arena",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p9z33c67wwb",
       "id": "9p9z33c67wwb",
       "title": "SYNDUALITY Echo of Ada Ultimate Edition",
@@ -41638,6 +44419,23 @@
       ],
       "priceMinor": 1999,
       "regularPriceMinor": 4999,
+      "genres": [
+        "Familie & Kinder",
+        "Musik"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9plp8pwnhm3b",
+      "id": "9plp8pwnhm3b",
+      "title": "Taiko no Tatsujin: Rhythm Festival The Setlist Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/taiko-no-tatsujin-rhythm-festival-the-setlist-edition/9plp8pwnhm3b",
+      "cover": "https://store-images.s-microsoft.com/image/apps.61374.14313513934333503.6270122b-57dc-4ebd-beef-33301c2574f1.95de9cee-7ca9-48a9-a42c-f0dec7355c2d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2799,
+      "regularPriceMinor": 7999,
       "genres": [
         "Familie & Kinder",
         "Musik"
@@ -41779,6 +44577,22 @@
       "regularPriceMinor": 1999,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n66rl1hfd5g",
+      "id": "9n66rl1hfd5g",
+      "title": "Tales of ARISE - Beyond the Dawn Premium Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tales-of-arise-beyond-the-dawn-premium-edition/9n66rl1hfd5g",
+      "cover": "https://store-images.s-microsoft.com/image/apps.37752.14217748988843334.0d3da8af-abf7-4c13-b59d-9e3c49a383b5.b5b1d0db-d4eb-4bb0-8b04-402f0094df06?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 4199,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -42175,6 +44989,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:brjgprmbv1nt",
+      "id": "brjgprmbv1nt",
+      "title": "TEKKEN 7",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tekken-7/brjgprmbv1nt",
+      "cover": "https://store-images.s-microsoft.com/image/apps.31561.69766501749678274.825421a3-6e90-4af8-a717-6375f4b1f802.af0f71d9-cc35-43a2-a82a-6317ec9c2437?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pbzlmjz5mmw",
       "id": "9pbzlmjz5mmw",
       "title": "TEKKEN 7 - Originals Edition",
@@ -42201,6 +45031,38 @@
       ],
       "priceMinor": 2399,
       "regularPriceMinor": 3999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pmzmqttml5t",
+      "id": "9pmzmqttml5t",
+      "title": "TEKKEN 8 - Advanced Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tekken-8-advanced-edition/9pmzmqttml5t",
+      "cover": "https://store-images.s-microsoft.com/image/apps.12074.14288683369933352.8a4e1620-c796-4872-9ec1-010750e15cfa.c25a05d2-b96d-4d27-90d2-cc0bb1b33772?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2749,
+      "regularPriceMinor": 4999,
+      "genres": [
+        "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mxsppsp8w65",
+      "id": "9mxsppsp8w65",
+      "title": "TEKKEN 8 - Season 2 Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tekken-8-season-2-deluxe-edition/9mxsppsp8w65",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25898.13888380064067858.bce25fd2-74b4-4fe5-99ec-4322e85ed894.38323a31-94d1-40fc-aaaf-064f4f14f21d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5999,
+      "regularPriceMinor": 7999,
       "genres": [
         "Kampfspiele"
       ],
@@ -42447,6 +45309,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pcz7r12wndl",
+      "id": "9pcz7r12wndl",
+      "title": "Test Drive Unlimited Solar Crown",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/test-drive-unlimited-solar-crown/9pcz7r12wndl",
+      "cover": "https://store-images.s-microsoft.com/image/apps.37087.14164901592099797.4a52cd06-f4a6-41d8-b3b9-a86fca245785.51a0d03d-944d-4ffc-9caf-315afc0b9142?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1199,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Andere",
+        "Rennen & Fliegen",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nw4f1gcbt6p",
       "id": "9nw4f1gcbt6p",
       "title": "Test Drive Unlimited Solar Crown – Silver Sharp Edition",
@@ -42493,6 +45373,23 @@
       "regularPriceMinor": 479,
       "genres": [
         "Karte & Brett"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mtzq6s6d4cj",
+      "id": "9mtzq6s6d4cj",
+      "title": "That Time I Got Reincarnated as a Slime ISEKAI Chronicles Digital Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/that-time-i-got-reincarnated-as-a-slime-isekai-chronicles-digital-deluxe-edition/9mtzq6s6d4cj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25482.13798691975745165.c7ed5f93-8bd5-407b-a4ce-468dd83b4090.e291737d-e59f-4b5e-b377-f9d7cc2a4e9e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -42689,6 +45586,23 @@
       "genres": [
         "Action & Abenteuer",
         "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nm4s7p1mpkp",
+      "id": "9nm4s7p1mpkp",
+      "title": "The Bluecoats: North & South",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-bluecoats-north-south/9nm4s7p1mpkp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.2542.13698935154379672.9605ceef-396a-4da4-817c-1a71f9c93c44.afef0e9d-0a09-4fe9-8c3c-98b5ceeee2c7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 399,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Shooter",
+        "Strategiespiele"
       ],
       "services": []
     },
@@ -42977,6 +45891,54 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pjvg73jw2v2",
+      "id": "9pjvg73jw2v2",
+      "title": "The Dark Pictures Anthology: House of Ashes",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-dark-pictures-anthology-house-of-ashes/9pjvg73jw2v2",
+      "cover": "https://store-images.s-microsoft.com/image/apps.11862.14279213429417081.37b86e7e-9b94-45bf-8446-a166879ebde7.12d7a032-b6af-4588-8dbe-ef6dc91e07d2?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 989,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nj5k5f4tls6",
+      "id": "9nj5k5f4tls6",
+      "title": "The Dark Pictures Anthology: Little Hope",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-dark-pictures-anthology-little-hope/9nj5k5f4tls6",
+      "cover": "https://store-images.s-microsoft.com/image/apps.12215.13682714888089681.d9ded2cb-1dbd-4a2a-bcc5-dfdd6b968041.77f631e2-4b90-4eca-a3b4-5d9a226c62b6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bzz0q9zmm7gx",
+      "id": "bzz0q9zmm7gx",
+      "title": "The Dark Pictures Anthology: Man Of Medan",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-dark-pictures-anthology-man-of-medan/bzz0q9zmm7gx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.26042.64499457304317555.08810181-58f1-41db-bb16-7a232d5444bc.cb82cfc8-75b7-422c-9e0b-93df20fafb7f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 999,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n4vn4ttzw9l",
       "id": "9n4vn4ttzw9l",
       "title": "The Dark Pictures Anthology: Season One",
@@ -42987,6 +45949,23 @@
       ],
       "priceMinor": 3999,
       "regularPriceMinor": 9999,
+      "genres": [
+        "Action & Abenteuer",
+        "Andere"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p7kk8sn99vb",
+      "id": "9p7kk8sn99vb",
+      "title": "The Dark Pictures Anthology: The Devil in Me",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-dark-pictures-anthology-the-devil-in-me/9p7kk8sn99vb",
+      "cover": "https://store-images.s-microsoft.com/image/apps.18732.14106128550577109.a9cfdab5-c1a1-4815-9b47-6f3d6627243d.cf36ea4f-827d-4e16-bbc5-3f1149094086?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1599,
+      "regularPriceMinor": 3999,
       "genres": [
         "Action & Abenteuer",
         "Andere"
@@ -43277,6 +46256,39 @@
       "services": []
     },
     {
+      "key": "xbox:product:bqkstgwvcvtj",
+      "id": "bqkstgwvcvtj",
+      "title": "The Escapists & The Escapists: The Walking Dead",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-escapists-the-escapists-the-walking-dead/bqkstgwvcvtj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41242.69205077065978537.dcc2b902-2aa1-45c1-aca9-7803912c781d.5b2e2a3f-8ce9-496f-be38-e558583b23ea?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pfwx62gkt42",
+      "id": "9pfwx62gkt42",
+      "title": "The Escapists + The Escapists 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-escapists-the-escapists-2/9pfwx62gkt42",
+      "cover": "https://store-images.s-microsoft.com/image/apps.3980.14196803826037521.dc4af45f-535a-4239-b031-e62aad50ea9a.8d85c208-f981-4d02-8a65-058ffb6bc4d1?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 3499,
+      "genres": [
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bs8xgcll3vqz",
       "id": "bs8xgcll3vqz",
       "title": "The Escapists 2",
@@ -43302,7 +46314,7 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 2239,
+      "priceMinor": 559,
       "regularPriceMinor": 2799,
       "genres": [
         "Simulation",
@@ -43347,6 +46359,23 @@
       ]
     },
     {
+      "key": "xbox:product:9mwlqqk52cpp",
+      "id": "9mwlqqk52cpp",
+      "title": "The Exit 8",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-exit-8/9mwlqqk52cpp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.16326.13836901359206320.6089c56f-6cad-47f1-8f0b-b41f435efc8f.55977d12-958b-404d-a0eb-5f1df95ad807?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 279,
+      "regularPriceMinor": 399,
+      "genres": [
+        "Andere",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9mwg1nj92q94",
       "id": "9mwg1nj92q94",
       "title": "The Expanse: A Telltale Series - Deluxe Edition",
@@ -43359,25 +46388,6 @@
       "regularPriceMinor": 2999,
       "genres": [
         "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pnzp52c1896",
-      "id": "9pnzp52c1896",
-      "title": "The Falconeer: Revolution Remaster",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-falconeer-revolution-remaster/9pnzp52c1896",
-      "cover": "https://store-images.s-microsoft.com/image/apps.56702.14334632148628411.13123618-2be1-46e3-a225-b6db457d8a66.bf650f6a-6e6e-467e-902f-bb64a55cfa69?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1799,
-      "regularPriceMinor": 1999,
-      "genres": [
-        "Action & Abenteuer",
-        "Rennen & Fliegen",
-        "Rollenspiele",
-        "Shooter"
       ],
       "services": []
     },
@@ -43514,6 +46524,23 @@
       "genres": [
         "Action & Abenteuer",
         "Andere",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9msp68027100",
+      "id": "9msp68027100",
+      "title": "The Good Life",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-good-life/9msp68027100",
+      "cover": "https://store-images.s-microsoft.com/image/apps.31059.13823973898092683.aa67f480-4425-4a8e-8e7e-65563ed501e9.210b5ecb-5e26-4433-9307-ed391a065ee1?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1399,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Action & Abenteuer",
         "Rollenspiele"
       ],
       "services": []
@@ -43708,6 +46735,23 @@
       "regularPriceMinor": 3999,
       "genres": [
         "Kampfspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n4tdtc6k4qg",
+      "id": "9n4tdtc6k4qg",
+      "title": "The Knight Witch",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-knight-witch/9n4tdtc6k4qg",
+      "cover": "https://store-images.s-microsoft.com/image/apps.35220.13980581771776653.729a5d50-a1bc-4a97-9457-e42f0ff82206.9b724d28-18bf-4396-9d35-3b2bb2383b69?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -44364,6 +47408,23 @@
       ]
     },
     {
+      "key": "xbox:product:9ph7z0r3zf7q",
+      "id": "9ph7z0r3zf7q",
+      "title": "The Sealed Ampoule",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-sealed-ampoule/9ph7z0r3zf7q",
+      "cover": "https://store-images.s-microsoft.com/image/apps.42350.14240635727405667.c0b5212a-8cfd-430c-8b07-a57b4e28c225.585cd4b7-37b9-4cce-b5f2-f90135bf81c8?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Rollenspiele",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pnrljndpp4g",
       "id": "9pnrljndpp4g",
       "title": "The Séance of Blake Manor",
@@ -44513,6 +47574,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pjg3chp6ln9",
+      "id": "9pjg3chp6ln9",
+      "title": "The Star Named EOS",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-star-named-eos/9pjg3chp6ln9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41632.14217228948103758.e058bc54-cebc-41bc-a835-6e92bbe245c0.713b6343-8c95-4483-89de-ab8fe92187f5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1049,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Familie & Kinder",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n49zfrzr0bs",
       "id": "9n49zfrzr0bs",
       "title": "The Stone of Madness Special Edition",
@@ -44561,6 +47639,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n7n7xg4zjfl",
+      "id": "9n7n7xg4zjfl",
+      "title": "The Survivalists",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-survivalists/9n7n7xg4zjfl",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51949.14061638986601751.164ef4f1-c50a-4721-8b51-9035a801aa2f.791f2f1b-7fc5-4832-abd5-660a64178799?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pbzc221bjx1",
       "id": "9pbzc221bjx1",
       "title": "The Survivalists - Complete Edition",
@@ -44571,6 +47665,22 @@
       ],
       "priceMinor": 1499,
       "regularPriceMinor": 2999,
+      "genres": [
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p9468vx76gj",
+      "id": "9p9468vx76gj",
+      "title": "The Survivalists - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-survivalists-deluxe-edition/9p9468vx76gj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.48242.14075566549839347.7e6e58fa-ea31-4dc1-bf44-19bd24cbfe73.be9ac180-bb13-43a7-8fc3-f15a82cb1040?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 539,
+      "regularPriceMinor": 2699,
       "genres": [
         "Strategiespiele"
       ],
@@ -45139,6 +48249,22 @@
       "genres": [
         "Andere",
         "Simulation"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pnct4qn38nn",
+      "id": "9pnct4qn38nn",
+      "title": "Thrilling Stories Collection",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/thrilling-stories-collection/9pnct4qn38nn",
+      "cover": "https://store-images.s-microsoft.com/image/apps.15987.14346697336452499.3ec88e6b-581b-42cd-98e4-17f40f41623d.12aa72b8-da1b-45aa-8d4d-bbe4fb3c1a71?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1199,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Action & Abenteuer"
       ],
       "services": []
     },
@@ -45823,6 +48949,40 @@
       ]
     },
     {
+      "key": "xbox:product:bvmfbcfll6qp",
+      "id": "bvmfbcfll6qp",
+      "title": "Tomb Raider Underworld",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tomb-raider-underworld/bvmfbcfll6qp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.5763.71033148530857238.4596a0a8-00fe-4f5d-9a67-11b37c7d6940.4abdbf13-587c-4123-967a-a89ace0bb089?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bzj13k1jkglp",
+      "id": "bzj13k1jkglp",
+      "title": "Tomb Raider: Anniv.",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tomb-raider-anniv/bzj13k1jkglp",
+      "cover": "https://store-images.s-microsoft.com/image/apps.33010.63703957641232998.177fdfdc-28b2-4e28-b9e3-f1f92be54d20.08f278c1-60f3-4b5d-92d5-c8483ff4669a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pg7mtr0mvp9",
       "id": "9pg7mtr0mvp9",
       "title": "Tomb Raider: Definitive Survivor Trilogy",
@@ -45831,10 +48991,28 @@
       "targets": [
         "xbox-series"
       ],
-      "priceMinor": 999,
+      "priceMinor": 499,
       "regularPriceMinor": 4999,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:c0gg86060vf8",
+      "id": "c0gg86060vf8",
+      "title": "Tomb Raider:Legend",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tomb-raiderlegend/c0gg86060vf8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.18774.64265361305508273.98e0a12c-63db-4e48-94c8-7a1cfe9cf737.46979012-cb60-49f4-adcf-b4143be89f5f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 499,
+      "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer",
+        "Simulation",
+        "Strategiespiele"
       ],
       "services": []
     },
@@ -46113,6 +49291,43 @@
       ]
     },
     {
+      "key": "xbox:product:9nzg72sh3h4w",
+      "id": "9nzg72sh3h4w",
+      "title": "Totally Reliable Delivery Service",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/totally-reliable-delivery-service/9nzg72sh3h4w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.57565.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.392440ba-2841-42da-9eae-3624c032300b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 149,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Action & Abenteuer",
+        "Andere",
+        "Familie & Kinder",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nsrsrtw5dbw",
+      "id": "9nsrsrtw5dbw",
+      "title": "Totally Reliable Delivery Service Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/totally-reliable-delivery-service-deluxe-edition/9nsrsrtw5dbw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.59260.14286085105788233.0006af61-f14b-4a7e-a8aa-571ac0d89c51.756ce150-69e4-45ca-9b9d-7e49988acd6e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1566,
+      "regularPriceMinor": 2849,
+      "genres": [
+        "Action & Abenteuer",
+        "Andere",
+        "Familie & Kinder"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nsq5r004hdw",
       "id": "9nsq5r004hdw",
       "title": "Totally Spies! - Cyber Mission",
@@ -46157,6 +49372,22 @@
       ],
       "priceMinor": 1499,
       "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mx7wmf0g5jk",
+      "id": "9mx7wmf0g5jk",
+      "title": "Towa and the Guardians of the Sacred Tree Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/towa-and-the-guardians-of-the-sacred-tree-deluxe-edition/9mx7wmf0g5jk",
+      "cover": "https://store-images.s-microsoft.com/image/apps.14391.14007109960123559.9aa65b31-552a-4229-b97d-11abaa199c35.7c49266d-7936-4e2a-b195-a240e272b3e0?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1999,
+      "regularPriceMinor": 3999,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -46344,6 +49575,23 @@
       ],
       "priceMinor": 5999,
       "regularPriceMinor": 7999,
+      "genres": [
+        "Andere",
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pg6tw46qtzn",
+      "id": "9pg6tw46qtzn",
+      "title": "Train Sim World® 7: Standard Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/train-sim-world-7-standard-edition/9pg6tw46qtzn",
+      "cover": "https://store-images.s-microsoft.com/image/apps.7133.14190707718688425.c1135e99-4a46-40e4-826e-739ca9a66825.150b6bc0-9e3e-449f-b321-37e56f22079f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3499,
+      "regularPriceMinor": 4999,
       "genres": [
         "Andere",
         "Simulation"
@@ -46968,6 +50216,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9p7nkfn8n3gx",
+      "id": "9p7nkfn8n3gx",
+      "title": "Two Point Hospital: JUMBO Edition Upgrade",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/two-point-hospital-jumbo-edition-upgrade/9p7nkfn8n3gx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.21018.14108656588261643.067ec2f3-981b-4d4b-9511-7d5990801e44.b345857b-e630-4d2b-a9dd-26937f137df5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 849,
+      "regularPriceMinor": 1699,
+      "genres": [
+        "Simulation",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nfhrf1m4w3z",
       "id": "9nfhrf1m4w3z",
       "title": "Two Point Museum",
@@ -47070,6 +50335,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n0b6prbmw9w",
+      "id": "9n0b6prbmw9w",
+      "title": "UFC™ 6 Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/ufc-6-ultimate-edition/9n0b6prbmw9w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63669.13924429680905882.a11820cb-c14c-4bd9-8044-f9c568539c28.106a6e18-968c-4cdf-85fa-4785f72e0ace?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 6599,
+      "regularPriceMinor": 10999,
+      "genres": [
+        "Kampfspiele",
+        "Simulation",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ng6fcn9j92h",
       "id": "9ng6fcn9j92h",
       "title": "UFO ROBOT GOLDORAK - The Feast of the Wolves - Deluxe",
@@ -47105,6 +50388,22 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
+    },
+    {
+      "key": "xbox:product:9pklf2w8j0tf",
+      "id": "9pklf2w8j0tf",
+      "title": "Umurangi Generation Special Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/umurangi-generation-special-edition/9pklf2w8j0tf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.13391.14260645465200380.af962a53-8815-4214-9dc3-7e92e8adec2b.66e92f9c-1ebb-422c-ac21-b4eaac54bd52?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1049,
+      "regularPriceMinor": 2099,
+      "genres": [
+        "Simulation"
+      ],
+      "services": []
     },
     {
       "key": "xbox:product:brlmtw4d03wb",
@@ -47222,6 +50521,22 @@
       ],
       "priceMinor": 999,
       "regularPriceMinor": 1999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n3bxg2c0s98",
+      "id": "9n3bxg2c0s98",
+      "title": "Unknown 9: Awakening Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/unknown-9-awakening-deluxe-edition/9n3bxg2c0s98",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56365.13935032180546049.63d5ceaa-1818-440f-8232-f69b286246a7.b9387128-dd8f-4a74-9b05-43f1a154ae96?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1249,
+      "regularPriceMinor": 2499,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -47885,22 +51200,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bsxsl6wbj0v7",
-      "id": "bsxsl6wbj0v7",
-      "title": "Viva Piñata",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bsxsl6wbj0v7",
-      "cover": "https://store-images.s-microsoft.com/image/apps.29891.69993262899909428.0190d6b7-60eb-4d3f-bd16-b44c0e303861.a44fc632-9741-443e-863c-cd2fce2e955b?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1499,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:bw9tffj50mkv",
       "id": "bw9tffj50mkv",
       "title": "Viva Piñata",
@@ -47910,6 +51209,22 @@
         "xbox-series"
       ],
       "priceMinor": null,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:bsxsl6wbj0v7",
+      "id": "bsxsl6wbj0v7",
+      "title": "Viva Piñata",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bsxsl6wbj0v7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.29891.69993262899909428.0190d6b7-60eb-4d3f-bd16-b44c0e303861.a44fc632-9741-443e-863c-cd2fce2e955b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
       "regularPriceMinor": null,
       "genres": [],
       "services": [
@@ -48723,6 +52038,22 @@
       ]
     },
     {
+      "key": "xbox:product:9p648h4r49gb",
+      "id": "9p648h4r49gb",
+      "title": "We Love Katamari REROLL+ Royal Reverie",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/we-love-katamari-reroll-royal-reverie/9p648h4r49gb",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30340.14631306133674629.687e7683-f6ad-44db-a9b9-f0ee9c5b3b07.a8232155-8618-4c4c-a9bb-d261993df842?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 749,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nfhfnnjqql3",
       "id": "9nfhfnnjqql3",
       "title": "We Were Here Expeditions: The FriendShip",
@@ -49481,7 +52812,7 @@
       "id": "9n11jm7f5cxk",
       "title": "World of Tanks: HEAT",
       "storeUrl": "https://www.xbox.com/de-DE/games/store/world-of-tanks-heat/9n11jm7f5cxk",
-      "cover": "https://store-images.s-microsoft.com/image/apps.16023.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.bbde161d-e55b-4b24-af08-ed43669ee72d?q=90&w=177&h=177",
+      "cover": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
