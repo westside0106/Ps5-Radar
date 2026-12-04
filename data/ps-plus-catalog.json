@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T03:10:40.191Z",
+  "checkedAt": "2026-12-04T04:50:10.621Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-03T03:10:40.191Z"
+      "checkedAt": "2026-12-04T04:50:10.621Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 442,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-03T03:10:40.191Z"
+      "checkedAt": "2026-12-04T04:50:10.621Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 173,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-03T03:10:40.191Z"
+      "checkedAt": "2026-12-04T04:50:10.621Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-03T03:10:40.191Z"
+      "checkedAt": "2026-12-04T04:50:10.621Z"
     }
   },
   "games": [
@@ -15107,7 +15107,7 @@
       "id": "concept:10013858",
       "title": "Soul Reaver 2",
       "storeUrl": "https://store.playstation.com/de-de/concept/10013858",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0712/34a8ca5c16ad9bdaa0b364526a71862491bdb6952e6a067f.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -15119,7 +15119,7 @@
         "premium"
       ],
       "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "imageSource": null
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10007968",
@@ -15153,7 +15153,8 @@
       "services": [
         "essential"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:217012",
@@ -15171,7 +15172,8 @@
       "services": [
         "essential"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10009018",
@@ -15188,7 +15190,8 @@
       "services": [
         "essential"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     }
   ],
   "errors": [],
@@ -15714,5 +15717,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-03T03:10:40.191Z"
+  "lastAttemptAt": "2026-12-04T04:50:10.621Z"
 }
