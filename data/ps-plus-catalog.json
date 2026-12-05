@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T04:50:10.621Z",
+  "checkedAt": "2026-12-05T12:38:42.158Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-04T04:50:10.621Z"
+      "checkedAt": "2026-12-05T12:38:42.158Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 442,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-04T04:50:10.621Z"
+      "checkedAt": "2026-12-05T12:38:42.158Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 173,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-04T04:50:10.621Z"
+      "checkedAt": "2026-12-05T12:38:42.158Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-04T04:50:10.621Z"
+      "checkedAt": "2026-12-05T12:38:42.158Z"
     }
   },
   "games": [
@@ -15035,7 +15035,7 @@
       "id": "concept:10011083",
       "title": "FREEDOM WARS Remastered PS4 & PS5",
       "storeUrl": "https://store.playstation.com/de-de/concept/10011083",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/ac0710144bc0e2854c0ebc6c9544e0f415d1f7b590ef0826.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -15047,7 +15047,7 @@
         "premium"
       ],
       "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "imageSource": null
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10001996",
@@ -15717,5 +15717,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-04T04:50:10.621Z"
+  "lastAttemptAt": "2026-12-05T12:38:42.158Z"
 }
