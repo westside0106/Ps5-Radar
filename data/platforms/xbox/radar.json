@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-05T16:31:38.424Z",
+  "checkedAt": "2026-12-06T16:32:36.119Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 1229,
+    "count": 1227,
     "views": {
       "deals": {
-        "expected": 510,
-        "observed": 510,
-        "count": 510,
+        "expected": 508,
+        "observed": 508,
+        "count": 508,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-05T16:31:38.424Z",
+      "observedAt": "2026-12-06T16:32:36.119Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-05T16:31:38.424Z",
+      "observedAt": "2026-12-06T16:32:36.119Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-05T16:31:38.424Z",
+      "observedAt": "2026-12-06T16:32:36.119Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -2362,22 +2362,6 @@
       ]
     },
     {
-      "key": "xbox:product:9nfwdrbzxdl9",
-      "id": "9nfwdrbzxdl9",
-      "title": "BlazBlue: Cross Tag Battle Special Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/blazblue-cross-tag-battle-special-edition/9nfwdrbzxdl9",
-      "cover": "https://store-images.s-microsoft.com/image/apps.47399.13586724043256738.3809e00e-03ca-4046-bce4-167a34f4611d.681d75dc-e4a0-4262-ac44-05c2c458a394?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 999,
-      "regularPriceMinor": 4999,
-      "genres": [
-        "Kampfspiele"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nzvgksvxm8g",
       "id": "9nzvgksvxm8g",
       "title": "BLEACH Rebirth of Souls Deluxe Edition",
@@ -3548,22 +3532,6 @@
       "genres": [
         "Platformer",
         "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pm56jkh4ljf",
-      "id": "9pm56jkh4ljf",
-      "title": "CODE SHIFTER",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/code-shifter/9pm56jkh4ljf",
-      "cover": "https://store-images.s-microsoft.com/image/apps.51380.14299977026001538.cf629823-fb17-4d72-9257-30c6d1f65fb0.c5a8055d-883e-44f9-8469-a2573379cd04?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 339,
-      "regularPriceMinor": 1699,
-      "genres": [
-        "Action & Abenteuer"
       ],
       "services": []
     },
@@ -7128,7 +7096,7 @@
       "id": "bt5p2x999vh2",
       "title": "Fortnite",
       "storeUrl": "https://www.xbox.com/de-DE/games/store/fortnite/bt5p2x999vh2",
-      "cover": "https://store-images.s-microsoft.com/image/apps.31130.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.641ad74a-edd4-40c9-8049-3bb73387d09a?q=90&w=177&h=177",
+      "cover": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
@@ -8413,6 +8381,23 @@
       "regularPriceMinor": 3349,
       "genres": [
         "Simulation"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mt8w4qnkcv9",
+      "id": "9mt8w4qnkcv9",
+      "title": "Guns of Eschaton - \"Pay to Lose\"\" Pre-order Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/guns-of-eschaton-pay-to-lose-pre-order-edition/9mt8w4qnkcv9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.56514.13877267805376476.4193ec7a-b193-4d12-9e0d-9c4e55c1f9b1.49d2bb6d-8e68-4074-9165-a11aaf04af22?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 5669,
+      "regularPriceMinor": 6299,
+      "genres": [
+        "Action & Abenteuer",
+        "Shooter"
       ],
       "services": []
     },
@@ -18475,22 +18460,6 @@
       ],
       "priceMinor": 399,
       "regularPriceMinor": 3999,
-      "genres": [
-        "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:bwf6qt9cnzwn",
-      "id": "bwf6qt9cnzwn",
-      "title": "The MISSING: J.J. Macfield and the Island of Memories",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-missing-jj-macfield-and-the-island-of-memories/bwf6qt9cnzwn",
-      "cover": "https://store-images.s-microsoft.com/image/apps.38414.72047252717640197.4f3e8c84-9a9d-4e72-ac10-1760b5502e8e.0f1fe6b6-2082-4d49-a4a2-808081f9c92b?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 749,
-      "regularPriceMinor": 2998,
       "genres": [
         "Action & Abenteuer"
       ],
