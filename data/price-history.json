@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:00:45.224Z",
+  "updatedAt": "2026-12-08T19:34:34.528Z",
   "games": {
     "Hogwarts Legacy": {
       "currency": "EUR",
@@ -1517,9 +1517,9 @@
         "code": "wait",
         "label": "WARTEN",
         "reason": "Kein aktuell verifizierter Store-Deal im Radar.",
-        "changedToday": true,
-        "previousCode": "buy",
-        "changedAt": "2026-12-04"
+        "changedToday": false,
+        "previousCode": null,
+        "changedAt": null
       },
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png"
     },
@@ -1639,9 +1639,9 @@
         "code": "wait",
         "label": "WARTEN",
         "reason": "Kein aktuell verifizierter Store-Deal im Radar.",
-        "changedToday": true,
-        "previousCode": "buy",
-        "changedAt": "2026-12-04"
+        "changedToday": false,
+        "previousCode": null,
+        "changedAt": null
       },
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/ade29beabeee19397b478452ce70b913aeb69cec536366b3.png"
     },
@@ -1761,9 +1761,9 @@
         "code": "wait",
         "label": "WARTEN",
         "reason": "Kein aktuell verifizierter Store-Deal im Radar.",
-        "changedToday": true,
-        "previousCode": "buy",
-        "changedAt": "2026-12-04"
+        "changedToday": false,
+        "previousCode": null,
+        "changedAt": null
       },
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2321/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.png"
     }
@@ -1771,13 +1771,13 @@
   "summary": {
     "titles": 15,
     "points": 146,
-    "archiveIssuesScanned": 70,
+    "archiveIssuesScanned": 71,
     "signals": {
       "buy": 0,
       "watch": 0,
       "wait": 15
     },
-    "changedSignals": 3,
+    "changedSignals": 0,
     "newBuySignals": 0
   },
   "method": {
