@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-08T19:41:19.290Z",
+  "checkedAt": "2026-12-09T22:35:31.463Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 1257,
+    "count": 1275,
     "views": {
       "deals": {
-        "expected": 536,
-        "observed": 536,
-        "count": 536,
+        "expected": 553,
+        "observed": 553,
+        "count": 553,
         "complete": true,
         "attempts": 1
       },
@@ -46,8 +46,8 @@
       },
       "ubisoft-plus": {
         "expected": 117,
-        "observed": 111,
-        "count": 111,
+        "observed": 113,
+        "count": 113,
         "complete": false,
         "attempts": 2
       }
@@ -57,12 +57,12 @@
       "gamepass-premium: keine bestaetigte Quelle (Durchlauf 1: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten)",
       "gamepass-ultimate: 696/697 eindeutig belegt, Durchlauf 1: 696/697 eindeutige IDs; Durchlauf 2: 696/697 eindeutige IDs",
       "ea-play: keine bestaetigte Quelle (Durchlauf 1: ea-play: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: ea-play: keine bestaetigte Anzahl und keine Filterkarten)",
-      "ubisoft-plus: 111/117 eindeutig belegt, Durchlauf 1: 111/117 eindeutige IDs; Durchlauf 2: 111/117 eindeutige IDs",
+      "ubisoft-plus: 113/117 eindeutig belegt, Durchlauf 1: 113/117 eindeutige IDs; Durchlauf 2: 113/117 eindeutige IDs",
       "gamepass-essential: 0/? Karten gesehen",
       "gamepass-premium: 0/? Karten gesehen",
       "gamepass-ultimate: 696/697 Karten gesehen",
       "ea-play: 0/? Karten gesehen",
-      "ubisoft-plus: 111/117 Karten gesehen"
+      "ubisoft-plus: 113/117 Karten gesehen"
     ]
   },
   "evidence": [
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-08T19:41:19.290Z",
+      "observedAt": "2026-12-09T22:35:31.463Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-08T19:41:19.290Z",
+      "observedAt": "2026-12-09T22:35:31.463Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-08T19:41:19.290Z",
+      "observedAt": "2026-12-09T22:35:31.463Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -861,23 +861,6 @@
       ]
     },
     {
-      "key": "xbox:product:9n1c10clpf0n",
-      "id": "9n1c10clpf0n",
-      "title": "Anno 1800",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/anno-1800/9n1c10clpf0n",
-      "cover": "https://store-images.s-microsoft.com/image/apps.36257.13903974859798407.c81fcd71-bd82-4758-a75b-73557f6666b7.11c8e707-7a35-4cf0-b292-f16a0c3cdbca?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": null,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "ubisoft-plus:ubisoft-plus",
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:9phkwcsz0sqj",
       "id": "9phkwcsz0sqj",
       "title": "Anno 1800",
@@ -893,6 +876,23 @@
         "Strategiespiele"
       ],
       "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:9n1c10clpf0n",
+      "id": "9n1c10clpf0n",
+      "title": "Anno 1800",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/anno-1800/9n1c10clpf0n",
+      "cover": "https://store-images.s-microsoft.com/image/apps.36257.13903974859798407.c81fcd71-bd82-4758-a75b-73557f6666b7.11c8e707-7a35-4cf0-b292-f16a0c3cdbca?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": null,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "ubisoft-plus:ubisoft-plus",
         "xbox-game-pass:ultimate"
       ]
     },
@@ -2305,6 +2305,204 @@
       ]
     },
     {
+      "key": "xbox:product:9pnhjr8blff9",
+      "id": "9pnhjr8blff9",
+      "title": "Beautiful Sakura: Fashion Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-fashion-club/9pnhjr8blff9",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25330.14344188660031348.8e08d575-4d95-464e-8251-8f8f5a21d236.9ce3e04c-4f01-4bd0-8c86-406549f713fd?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n5prccf2m51",
+      "id": "9n5prccf2m51",
+      "title": "Beautiful Sakura: Fighting Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-fighting-club/9n5prccf2m51",
+      "cover": "https://store-images.s-microsoft.com/image/apps.27322.14033731503509348.2a6fff90-73dd-420d-8bbc-943a247acaa3.611c5c9b-f109-4a67-9204-044a39cbda53?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nshl0x8z4v3",
+      "id": "9nshl0x8z4v3",
+      "title": "Beautiful Sakura: Fighting Club (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-fighting-club-xbox-one/9nshl0x8z4v3",
+      "cover": "https://store-images.s-microsoft.com/image/apps.27322.14367770227233744.c31f209f-f9ac-477e-8783-fedd0961451d.d9f1e1ef-7382-42f9-96da-dde355bd439c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n889bnprdrs",
+      "id": "9n889bnprdrs",
+      "title": "Beautiful Sakura: Fitness Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-fitness-club/9n889bnprdrs",
+      "cover": "https://store-images.s-microsoft.com/image/apps.2247.14054126511483637.84e8b19e-2e6e-4194-b1bf-26dc01884b3e.109d87f6-006c-4b03-ab19-3f3cc218af96?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p694j1v6hvs",
+      "id": "9p694j1v6hvs",
+      "title": "Beautiful Sakura: Football Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-football-club/9p694j1v6hvs",
+      "cover": "https://store-images.s-microsoft.com/image/apps.21839.14623919493769815.cad48191-d425-4a46-b90e-063683f9dea8.839b84f2-d0d1-4758-a3e5-31df17d4a2be?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n90v5049btf",
+      "id": "9n90v5049btf",
+      "title": "Beautiful Sakura: Football Club (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-football-club-xbox-one/9n90v5049btf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.21839.13542379792160956.0e86518d-c1ce-4feb-ae5d-4b23e334d09e.96ac6389-1488-45ea-abb3-0dda59294d2f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nrv2vsz90c2",
+      "id": "9nrv2vsz90c2",
+      "title": "Beautiful Sakura: Racing Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-racing-club/9nrv2vsz90c2",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23624.14380258087337907.31cc60f1-4e80-48d5-a952-e057439185c7.73255107-c177-4670-bed3-f1981d0344b4?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nqp8hcthts8",
+      "id": "9nqp8hcthts8",
+      "title": "Beautiful Sakura: Racing Club (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-racing-club-xbox-one/9nqp8hcthts8",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23624.13769745618267859.b12d1fc9-2588-4b2f-89ad-07087eb68fa4.ea790e4f-85ed-483d-8940-be662b72529b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n6l4fbrpq79",
+      "id": "9n6l4fbrpq79",
+      "title": "Beautiful Sakura: Running Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-running-club/9n6l4fbrpq79",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51904.14016395420221724.5f778d7b-c69d-4e9b-9418-7df6efa78ad4.0a917c73-6d67-422d-b5b1-a0896f286102?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9plxvngcns99",
+      "id": "9plxvngcns99",
+      "title": "Beautiful Sakura: Surfing Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-surfing-club/9plxvngcns99",
+      "cover": "https://store-images.s-microsoft.com/image/apps.39800.14304233776842912.23315c75-cd0b-4d15-a0c5-e0f672189040.81dcb267-34fa-482f-a8e1-3d11503f7b9d?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n20fm8n1ld7",
+      "id": "9n20fm8n1ld7",
+      "title": "Beautiful Sakura: Volleyball Club",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/beautiful-sakura-volleyball-club/9n20fm8n1ld7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.40283.13966033937672648.aefd18a6-e144-4f73-b9cc-f83afbb16d4b.07c1c52f-98fc-4b33-b43e-841e0fa45d1f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 995,
+      "regularPriceMinor": 1199,
+      "genres": [
+        "Rollenspiele",
+        "Simulation",
+        "Wort- und Sprachspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pc8j335qsmn",
       "id": "9pc8j335qsmn",
       "title": "Become the wild",
@@ -2769,7 +2967,7 @@
       "id": "c3b1v55cdl0c",
       "title": "Brawlhalla",
       "storeUrl": "https://www.xbox.com/de-DE/games/store/brawlhalla/c3b1v55cdl0c",
-      "cover": "https://store-images.s-microsoft.com/image/apps.48463.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.adf3db9a-a0f7-4d86-a27c-37393190d7e8?q=90&w=177&h=177",
+      "cover": "https://store-images.s-microsoft.com/image/apps.59702.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.a539fb4c-c27e-4711-86e3-7d6b8916ffaa?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
@@ -4550,23 +4748,6 @@
       ]
     },
     {
-      "key": "xbox:product:9nklq0lzh7br",
-      "id": "9nklq0lzh7br",
-      "title": "Dead by Daylight: Terrifier Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/dead-by-daylight-terrifier-edition/9nklq0lzh7br",
-      "cover": "https://store-images.s-microsoft.com/image/apps.36648.13658794955854096.6c599534-5a42-4c7a-b780-ed4dee8cf587.13f3f415-6c57-4ece-8db9-9b1f48b712c6?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1924,
-      "regularPriceMinor": 3499,
-      "genres": [
-        "Action & Abenteuer",
-        "Andere"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9mxn312hmkk5",
       "id": "9mxn312hmkk5",
       "title": "Dead Cells: DLC Bundle",
@@ -5946,6 +6127,57 @@
         "Action & Abenteuer",
         "Rollenspiele",
         "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:bpcl0txcgj1w",
+      "id": "bpcl0txcgj1w",
+      "title": "Dying Light 2: Stay Human - Reloaded Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dying-light-2-stay-human-reloaded-edition/bpcl0txcgj1w",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41963.68444863531073822.6a10e9ea-cb58-4133-b842-d7fe20a16da4.83bef37d-9dd0-4dc0-8d90-8a786e205752?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p7zg9mqkkln",
+      "id": "9p7zg9mqkkln",
+      "title": "Dying Light: The Beast",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dying-light-the-beast/9p7zg9mqkkln",
+      "cover": "https://store-images.s-microsoft.com/image/apps.15237.14102787083896651.7a569fcf-9b62-469e-b6f8-9c09ac3f079e.75dd9484-375b-48d8-8933-daaccc33e332?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 4689,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n9gc3fxkllx",
+      "id": "9n9gc3fxkllx",
+      "title": "Dying Light: The Beast Definitive Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dying-light-the-beast-definitive-edition/9n9gc3fxkllx",
+      "cover": "https://store-images.s-microsoft.com/image/apps.45025.13533523576817343.9ab1ff24-ff43-46ec-8c73-deca11d42802.3f1dffde-a249-4a12-a086-3f05da9312f6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 6699,
+      "regularPriceMinor": 9999,
+      "genres": [
+        "Action & Abenteuer",
+        "Rollenspiele"
       ],
       "services": []
     },
@@ -8063,24 +8295,6 @@
       ]
     },
     {
-      "key": "xbox:product:9ndwjd661n17",
-      "id": "9ndwjd661n17",
-      "title": "FOUNTAINS: Erweiterte Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/fountains-erweiterte-edition/9ndwjd661n17",
-      "cover": "https://store-images.s-microsoft.com/image/apps.13256.13610690215898346.0a52d14d-e7c4-42dc-8b0d-1d7fb6698fcd.36a64353-fdb5-4c6d-9a5c-a4e6211facf0?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1599,
-      "regularPriceMinor": 1999,
-      "genres": [
-        "Action & Abenteuer",
-        "Andere",
-        "Rollenspiele"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nw3vt00m7kc",
       "id": "9nw3vt00m7kc",
       "title": "FPV Simulator",
@@ -9468,6 +9682,22 @@
       ],
       "priceMinor": 1499,
       "regularPriceMinor": 5999,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pks8xzc74x5",
+      "id": "9pks8xzc74x5",
+      "title": "Hell Let Loose: Vietnam",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/hell-let-loose-vietnam/9pks8xzc74x5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.55322.14261197412048594.b848ae61-916b-46db-b2d3-0f078b779235.cba46df0-6cfd-4e35-9b58-b6d97fcec6f6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3199,
+      "regularPriceMinor": 3999,
       "genres": [
         "Shooter"
       ],
@@ -13543,6 +13773,7 @@
       "regularPriceMinor": null,
       "genres": [],
       "services": [
+        "ubisoft-plus:ubisoft-plus",
         "xbox-game-pass:ultimate"
       ]
     },
@@ -13970,6 +14201,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pbddbwwc6fj",
+      "id": "9pbddbwwc6fj",
+      "title": "Paket Simulator",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/paket-simulator/9pbddbwwc6fj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63016.14124959626173121.0daff960-d545-4e0a-ae9a-b5923c607be4.4a7f67c5-0f5b-4528-9393-9da9e4b3a0a6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1439,
+      "regularPriceMinor": 1799,
+      "genres": [
+        "Simulation"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nkv34xdw014",
       "id": "9nkv34xdw014",
       "title": "Palworld",
@@ -14293,6 +14540,45 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
+    },
+    {
+      "key": "xbox:product:9nz9vvz462qq",
+      "id": "9nz9vvz462qq",
+      "title": "Pipeline Tycoon",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pipeline-tycoon/9nz9vvz462qq",
+      "cover": "https://store-images.s-microsoft.com/image/apps.58705.14479495796430021.9acec562-e821-48ef-b5b1-0dba010e5545.385a3d07-980a-4e44-88dd-a39d0b617cf0?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Bildung",
+        "Familie & Kinder",
+        "Karte & Brett",
+        "Klassiker",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n5xjgh6j760",
+      "id": "9n5xjgh6j760",
+      "title": "Pipeline Tycoon (Xbox One)",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pipeline-tycoon-xbox-one/9n5xjgh6j760",
+      "cover": "https://store-images.s-microsoft.com/image/apps.58705.14029219795929015.160b9fda-1a96-4db1-b2fe-aeb7ddd8c660.c0faa94c-6bd7-4230-ae7d-c2cb14d031fe?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 699,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Bildung",
+        "Karte & Brett",
+        "Klassiker",
+        "Rätsel & Wissen"
+      ],
+      "services": []
     },
     {
       "key": "xbox:product:9mw4mfg0192l",
@@ -14907,23 +15193,6 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
-    },
-    {
-      "key": "xbox:product:9nsj5mj0h1r0",
-      "id": "9nsj5mj0h1r0",
-      "title": "Raider Kid and the Ruby Chest",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/raider-kid-and-the-ruby-chest/9nsj5mj0h1r0",
-      "cover": "https://store-images.s-microsoft.com/image/apps.1487.14367075651705113.4c27b3b2-cb73-4718-9b39-dfca53fe0fc0.1fe61efc-a811-439e-8866-83e119859567?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 713,
-      "regularPriceMinor": 839,
-      "genres": [
-        "Action & Abenteuer",
-        "Andere"
-      ],
-      "services": []
     },
     {
       "key": "xbox:product:9pk1flw92xmw",
@@ -17388,6 +17657,22 @@
       ]
     },
     {
+      "key": "xbox:product:bxzg8rw2zmnc",
+      "id": "bxzg8rw2zmnc",
+      "title": "Steep X Games Gold Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/steep-x-games-gold-edition/bxzg8rw2zmnc",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64766.63959212637928736.0edb3051-5ad7-4364-9cf4-d2b5c60737b1.e450f07a-c538-4f5c-aa01-61b24a9d23d9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3999,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "ubisoft-plus:ubisoft-plus"
+      ]
+    },
+    {
       "key": "xbox:product:9nrjh3lqz6k5",
       "id": "9nrjh3lqz6k5",
       "title": "Stellar Docks: Deep Space Xbox + Windows Bundle",
@@ -18859,6 +19144,22 @@
       "regularPriceMinor": 9999,
       "genres": [
         "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n24fwhr3v72",
+      "id": "9n24fwhr3v72",
+      "title": "The King is Watching",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-king-is-watching/9n24fwhr3v72",
+      "cover": "https://store-images.s-microsoft.com/image/apps.46419.13963712715923219.b6f30ced-87ad-4a90-974d-2f05f4bb5a32.37ec9f78-3d43-43ae-a438-382e50cb0198?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Strategiespiele"
       ],
       "services": []
     },
@@ -20791,22 +21092,6 @@
       ]
     },
     {
-      "key": "xbox:product:bw9tffj50mkv",
-      "id": "bw9tffj50mkv",
-      "title": "Viva Piñata",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
-      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": null,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:bsxsl6wbj0v7",
       "id": "bsxsl6wbj0v7",
       "title": "Viva Piñata",
@@ -20816,6 +21101,22 @@
         "xbox-series"
       ],
       "priceMinor": 1499,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:bw9tffj50mkv",
+      "id": "bw9tffj50mkv",
+      "title": "Viva Piñata",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": null,
       "regularPriceMinor": null,
       "genres": [],
       "services": [
@@ -21681,6 +21982,22 @@
         "Klassiker",
         "Rennen & Fliegen",
         "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pmskjt9jz22",
+      "id": "9pmskjt9jz22",
+      "title": "YAMIGATARI: FOR3ST",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/yamigatari-for3st/9pmskjt9jz22",
+      "cover": "https://store-images.s-microsoft.com/image/apps.5233.14291943289984965.512cadf8-6da5-430e-bcb8-d8a25495b746.311b3aa1-8a16-479a-a193-b5669159dbf2?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Action & Abenteuer"
       ],
       "services": []
     },
