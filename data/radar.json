@@ -1,25 +1,25 @@
 {
-  "date": "08.12.2026",
-  "edition": "AUSGABE #071",
-  "newHeadline": "3 NEUE PLAYSTATION-MELDUNGEN",
-  "newCount": "08.12 · LIVE",
-  "leadTitle": "Helldivers 2: Bot-Invasion im Update „Wings of Annihilation“",
-  "leadDate": "08.12.2026",
-  "leadMeta": "Schlagt die Roboter-Invasion zurück: Verteidigt Über-Erde auf mehreren Fronten und holt euch den Himmel zurück!",
+  "date": "11.12.2026",
+  "edition": "AUSGABE #072",
+  "newHeadline": "RADAR-CHECK AKTUELL",
+  "newCount": "11.12 · LIVE",
+  "leadTitle": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
+  "leadDate": "09.12.2026",
+  "leadMeta": "Nickelodeon Cozy Adventures ist für PS5 angekündigt: Baut euer Camp mit SpongeBob, Avatar, TMNT und Garfield und erlebt gemütliche Camp-Abenteuer.",
   "leadPrice": null,
-  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/d7011ffb7ce0d02efc5ea042e35d0984ad7dbf50.jpg",
-  "secondary1Title": "PS Portal Update: Cloud Streaming für Kinderkonten & mehr",
-  "secondary1Date": "08.12.2026",
-  "secondary1Meta": "Erfahrt, wie das neue PS Portal-Update Cloud Streaming für Kinderkonten, ein neues Schnellmenü und mehr Barrierefreiheit bringt.",
+  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg",
+  "secondary1Title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+  "secondary1Date": "09.12.2026",
+  "secondary1Meta": "Ananta erscheint am 15. Januar 2027 für PS5. Neues Gameplay zeigt Nova City, Chongxiao, das Kampfkunstsystem und Missionen mit mehreren Charakteren.",
   "secondary1Price": null,
-  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/380ad8ef8bd9e60c89884f921bb565a1b817b9aa.jpg",
-  "secondary2Title": "Waltz and Jam: Von der Geist-Skizze zum PS5-Spiel",
-  "secondary2Date": "03.12.2026",
-  "secondary2Meta": "Werft mit uns einen Blick in das Skizzenbuch von Waltz and Jam: nie gezeigte Konzeptbilder von Flyway Games und ein richtig guter Hund.",
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg",
+  "secondary2Title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab verfügbar",
+  "secondary2Date": "09.12.2026",
+  "secondary2Meta": "Entdeckt euer PlayStation 2026 Wrap-Up: Blickt zurück auf eure Gameplay- und Trophäen-Historie und sichert euch einen einzigartigen Avatar.",
   "secondary2Price": null,
-  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/cfa49c3f762a3578b86d02ca44901379e92468aa.jpg",
-  "psplusLabel": "NOVEMBER 2026",
-  "psplusTitle": "Aktuelle-Spiele sind live",
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/3cb196f5676b182d5e0e8659248900695df9b2de.jpg",
+  "psplusLabel": "DEZEMBER 2026",
+  "psplusTitle": "Dezember-Spiele sind live",
   "psplusText": "Verfügbar bis 30.11.",
   "plusGames": [
     {
@@ -63,65 +63,58 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 08.12.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 11.12.2026 · 9/9 Quellen · 1 Warnung(en)",
   "sourceAlerts": [
     {
-      "title": "Rayman Legends Retold: Die Plattform-Party kehrt mit neuer Welt zurück",
-      "url": "https://blog.de.playstation.com/2026/12/08/rayman-legends-retold-die-plattform-party-kehrt-mit-neuer-welt-zurueck/",
+      "title": "Gran Turismo 7 Spec IV: Interview mit Kazunori Yamauchi",
+      "url": "https://blog.de.playstation.com/2026/12/10/gran-turismo-7-spec-iv-interview-mit-kazunori-yamauchi/",
       "source": "PlayStation Blog DE",
       "category": "news"
     },
     {
-      "title": "PlayStation Store: Die Top-Downloads im November 2026",
-      "url": "https://blog.de.playstation.com/2026/12/07/playstation-store-die-top-downloads-im-november-2026/",
-      "source": "PlayStation Blog DE",
-      "category": "store"
-    },
-    {
-      "title": "Dragon Quest Monsters: Die welkende Welt: Monster zähmen, kreuzen und mitnehmen",
-      "url": "https://blog.de.playstation.com/2026/12/07/dragon-quest-monsters-die-welkende-welt-monster-zaehmen-kreuzen-und-mitnehmen/",
+      "title": "Thief: The Dark Project Remastered: Der Schleichklassiker von 1998 meldet sich zurück",
+      "url": "https://blog.de.playstation.com/2026/12/10/thief-the-dark-project-remastered-der-schleichklassiker-von-1998-meldet-sich-zurueck/",
       "source": "PlayStation Blog DE",
       "category": "news"
     },
     {
-      "title": "Helldivers 2: Bot-Invasion im Update „Wings of Annihilation“",
-      "url": "https://blog.de.playstation.com/2026/12/08/helldivers-2-bot-invasion-im-update-wings-of-annihilation/",
+      "title": "PlayStation Plus-Spielekatalog für Dezember 2026",
+      "url": "https://blog.de.playstation.com/2026/12/09/playstation-plus-spielekatalog-fuer-dezember-2026/",
+      "source": "PlayStation Blog DE",
+      "category": "psplus"
+    },
+    {
+      "title": "Players’ Choice: Grand Theft Auto VI gewinnt im November",
+      "url": "https://blog.de.playstation.com/2026/12/09/players-choice-grand-theft-auto-vi-gewinnt-im-november/",
+      "source": "PlayStation Blog DE",
+      "category": "news"
+    },
+    {
+      "title": "Payday: Aces High bringt actionreiche Raubzüge auf PS VR2",
+      "url": "https://blog.de.playstation.com/2026/12/09/payday-aces-high-bringt-actionreiche-raubzuege-auf-ps-vr2/",
+      "source": "PlayStation Blog DE",
+      "category": "news"
+    },
+    {
+      "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
+      "url": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
       "type": "editorial"
     },
     {
-      "title": "PS Portal Update: Cloud Streaming für Kinderkonten & mehr",
-      "url": "https://blog.de.playstation.com/2026/12/08/ps-portal-update-cloud-streaming-fuer-kinderkonten-mehr/",
+      "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+      "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
       "type": "editorial"
     },
     {
-      "title": "Waltz and Jam: Von der Geist-Skizze zum PS5-Spiel",
-      "url": "https://blog.de.playstation.com/2026/12/03/waltz-and-jam-von-der-geist-skizze-zum-ps5-spiel/",
+      "title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar",
+      "url": "https://blog.de.playstation.com/2026/12/09/lasst-euer-gaming-jahr-mit-dem-playstation-rueckblick-2026-noch-einmal-revue-passieren-ab-heute-verfuegbar/",
       "type": "editorial"
     }
   ],
-  "editorial": [
-    {
-      "title": "Helldivers 2: Bot-Invasion im Update „Wings of Annihilation“",
-      "url": "https://blog.de.playstation.com/2026/12/08/helldivers-2-bot-invasion-im-update-wings-of-annihilation/",
-      "category": "news",
-      "score": 53
-    },
-    {
-      "title": "PS Portal Update: Cloud Streaming für Kinderkonten & mehr",
-      "url": "https://blog.de.playstation.com/2026/12/08/ps-portal-update-cloud-streaming-fuer-kinderkonten-mehr/",
-      "category": "news",
-      "score": 53
-    },
-    {
-      "title": "Rayman Legends Retold: Die Plattform-Party kehrt mit neuer Welt zurück",
-      "url": "https://blog.de.playstation.com/2026/12/08/rayman-legends-retold-die-plattform-party-kehrt-mit-neuer-welt-zurueck/",
-      "category": "news",
-      "score": 50
-    }
-  ],
+  "editorial": [],
   "health": {
     "status": "warning",
-    "checkedAt": "2026-12-08T19:34:49.109Z",
+    "checkedAt": "2026-12-11T00:16:04.575Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -135,10 +128,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-08T19:34:19.478Z"
+    "lastSuccessfulCheck": "2026-12-11T00:15:35.983Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-08T19:34:49.109Z",
+    "checkedAt": "2026-12-11T00:16:04.575Z",
     "errors": [
       "Automation: PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
     ],
@@ -182,20 +175,20 @@
     ]
   },
   "gameDetails": {
-    "Helldivers 2: Bot-Invasion im Update „Wings of Annihilation“": {},
-    "PS Portal Update: Cloud Streaming für Kinderkonten & mehr": {},
-    "Waltz and Jam: Von der Geist-Skizze zum PS5-Spiel": {},
+    "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet": {},
+    "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt": {},
+    "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar": {},
     "Dead Island 2": {
-      "psPlusStatus": "NOVEMBER 2026 · Verfügbar bis 30.11.",
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
       "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
       "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
       "title": "Dead Island 2"
     },
     "Tomb Raider IV – VI Remastered": {
-      "psPlusStatus": "NOVEMBER 2026 · Verfügbar bis 30.11."
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11."
     },
     "Monster Train 2": {
-      "psPlusStatus": "NOVEMBER 2026 · Verfügbar bis 30.11.",
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
       "storeUrl": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880",
       "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
       "title": "Monster Train 2"
@@ -220,7 +213,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-08T19:34:34.567Z",
+    "checkedAt": "2026-12-11T00:15:48.329Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -273,7 +266,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-08T19:34:34.243Z",
+    "checkedAt": "2026-12-11T00:15:47.881Z",
     "month": "Dezember",
     "year": 2026,
     "notes": [
@@ -281,7 +274,7 @@
     ]
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-08T19:34:34.315Z",
+    "checkedAt": "2026-12-11T00:15:47.969Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -294,7 +287,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-08T19:34:40.518Z",
+    "checkedAt": "2026-12-11T00:15:53.066Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -306,36 +299,36 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-08T19:34:33.091Z",
-    "date": "08.12.2026",
+    "checkedAt": "2026-12-11T00:15:46.666Z",
+    "date": "11.12.2026",
     "maxAgeDays": 21,
     "selected": [
       {
-        "title": "Helldivers 2: Bot-Invasion im Update „Wings of Annihilation“",
-        "date": "08.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/08/helldivers-2-bot-invasion-im-update-wings-of-annihilation/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/d7011ffb7ce0d02efc5ea042e35d0984ad7dbf50.jpg"
+        "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
+        "date": "09.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg"
       },
       {
-        "title": "PS Portal Update: Cloud Streaming für Kinderkonten & mehr",
-        "date": "08.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/08/ps-portal-update-cloud-streaming-fuer-kinderkonten-mehr/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/380ad8ef8bd9e60c89884f921bb565a1b817b9aa.jpg"
+        "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+        "date": "09.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg"
       },
       {
-        "title": "Waltz and Jam: Von der Geist-Skizze zum PS5-Spiel",
-        "date": "03.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/03/waltz-and-jam-von-der-geist-skizze-zum-ps5-spiel/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/cfa49c3f762a3578b86d02ca44901379e92468aa.jpg"
+        "title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar",
+        "date": "09.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/09/lasst-euer-gaming-jahr-mit-dem-playstation-rueckblick-2026-noch-einmal-revue-passieren-ab-heute-verfuegbar/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/3cb196f5676b182d5e0e8659248900695df9b2de.jpg"
       }
     ]
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-08T19:34:40.802Z",
-    "berlinDate": "2026-12-08",
-    "newPostsToday": 3,
-    "staleRelativeCopyFixed": 0,
+    "checkedAt": "2026-12-11T00:15:53.519Z",
+    "berlinDate": "2026-12-11",
+    "newPostsToday": 0,
+    "staleRelativeCopyFixed": 1,
     "errors": [],
     "warnings": [
       "PS Plus: kein verifiziertes Produktcover für Tomb Raider IV – VI Remastered"
