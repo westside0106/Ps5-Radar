@@ -1,0 +1,303 @@
+{
+  "date": "12.12.2026",
+  "edition": "AUSGABE #073",
+  "newHeadline": "RADAR-CHECK AKTUELL",
+  "newCount": "12.12 · LIVE",
+  "leadTitle": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+  "leadDate": "11.12.2026",
+  "leadMeta": "Erfahrt im neuen Story-Trailer zu God of War Laufey, welche Gefahren Faye im Allwann auf ihrem Weg nach Hause erwarten.",
+  "leadPrice": null,
+  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-GOWL_BLOG_Screens_07_Header_120726-scaled.jpg",
+  "secondary1Title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
+  "secondary1Date": "09.12.2026",
+  "secondary1Meta": "Nickelodeon Cozy Adventures ist für PS5 angekündigt: Baut euer Camp mit SpongeBob, Avatar, TMNT und Garfield und erlebt gemütliche Camp-Abenteuer.",
+  "secondary1Price": null,
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg",
+  "secondary2Title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+  "secondary2Date": "09.12.2026",
+  "secondary2Meta": "Ananta erscheint am 15. Januar 2027 für PS5. Neues Gameplay zeigt Nova City, Chongxiao, das Kampfkunstsystem und Missionen mit mehreren Charakteren.",
+  "secondary2Price": null,
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg",
+  "psplusLabel": "DEZEMBER 2026",
+  "psplusTitle": "Dezember-Spiele sind live",
+  "psplusText": "Verfügbar bis 30.11.",
+  "plusGames": [
+    {
+      "title": "Dead Island 2",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
+      "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
+      "imageSource": "official-product"
+    },
+    {
+      "title": "Tomb Raider IV – VI Remastered",
+      "image": null,
+      "storeUrl": "https://store.playstation.com/product/EP1875-PPSA18151_00-TOMBRAIDER456225",
+      "imageSource": "unverified"
+    },
+    {
+      "title": "Monster Train 2",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
+      "storeUrl": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880",
+      "imageSource": "official-product"
+    }
+  ],
+  "storeTitle": "Keine verifizierten Top-Deals",
+  "storeText": "Derzeit wurde keine aktive offizielle Store-Aktion mit sicher verifizierbaren Top-Deals erkannt.",
+  "storeEnd": null,
+  "deals": [],
+  "releases": [],
+  "quickItems": [],
+  "leavingTitle": "Kein aktives Angebotsende",
+  "leavingText": "Der Radar wartet auf die nächste verifizierte PlayStation-Store-Aktion.",
+  "eaTitle": "FC™ 27 · 10h Trial ab 18.09.",
+  "benefitsText": "EA Play: FC™ 27 · 10h Trial ab 18.09.; 10 % auf digitale EA-Käufe; Monatliche Mitgliederbelohnungen; The Play List.",
+  "eaItems": [
+    "10 % auf digitale EA-Käufe",
+    "Monatliche Mitgliederbelohnungen",
+    "The Play List"
+  ],
+  "ubisoftTitle": "Ubisoft+ Classics",
+  "ubisoftText": "Auf PlayStation als Ubisoft+ Classics verfügbar · 7,99 €/Monat; zudem über PS Plus Extra/Premium.",
+  "ubisoftItems": [
+    "Ubisoft+ Classics",
+    "PS Plus Extra",
+    "PS Plus Premium"
+  ],
+  "radarCheck": "Stand 12.12.2026 · 9/9 Quellen erfolgreich geprüft",
+  "sourceAlerts": [
+    {
+      "title": "The Game Awards 2026: 27 Spiele erscheinen für PlayStation",
+      "url": "https://blog.de.playstation.com/2026/12/11/the-game-awards-2026-26-spiele-erscheinen-fuer-playstation/",
+      "source": "PlayStation Blog DE",
+      "category": "news"
+    },
+    {
+      "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+      "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+      "type": "editorial"
+    },
+    {
+      "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
+      "url": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
+      "type": "editorial"
+    },
+    {
+      "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+      "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
+      "type": "editorial"
+    }
+  ],
+  "editorial": [],
+  "health": {
+    "status": "ok",
+    "checkedAt": "2026-12-12T00:34:00.062Z",
+    "okSources": 9,
+    "totalSources": 9,
+    "failedSources": 0,
+    "warnings": 0,
+    "lastSuccessfulCheck": "2026-12-12T00:33:42.175Z",
+    "editorialFreshness": "ok"
+  },
+  "sourceCheck": {
+    "checkedAt": "2026-12-12T00:33:42.175Z",
+    "errors": [],
+    "sources": [
+      {
+        "name": "PlayStation Blog",
+        "ok": true
+      },
+      {
+        "name": "Monats-Releases",
+        "ok": true
+      },
+      {
+        "name": "PS Plus monatlich",
+        "ok": true
+      },
+      {
+        "name": "PS Plus aktuell",
+        "ok": true
+      },
+      {
+        "name": "EA Play",
+        "ok": true
+      },
+      {
+        "name": "Ubisoft+",
+        "ok": true
+      },
+      {
+        "name": "Store: Hogwarts Legacy",
+        "ok": true
+      },
+      {
+        "name": "Store: Star Wars Outlaws",
+        "ok": true
+      },
+      {
+        "name": "Store: Red Dead Redemption",
+        "ok": true
+      }
+    ]
+  },
+  "gameDetails": {
+    "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie": {},
+    "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet": {},
+    "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt": {},
+    "Dead Island 2": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
+      "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
+      "title": "Dead Island 2"
+    },
+    "Tomb Raider IV – VI Remastered": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11."
+    },
+    "Monster Train 2": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
+      "storeUrl": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
+      "title": "Monster Train 2"
+    },
+    "EA SPORTS FC 27": {
+      "pageUrl": "https://www.playstation.com/de-de/games/ea-sports-fc/",
+      "developer": "EA SPORTS",
+      "genre": "Sport · Fußball",
+      "description": "Fußballspiel mit Karriere, Football Ultimate Team, The Grounds und umfangreichen lizenzierten Vereinen, Spielern und Ligen.",
+      "publisher": "EA Swiss Sarl",
+      "release": "18.9.2026",
+      "platform": "PS4 · PS5",
+      "gallery": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2321/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2322/78e0ba12f88a79c454b6b17d1638f2ae0b2943f1dbc98a17.png",
+        "https://gmedia.playstation.com/is/image/SIEPDC/EA-FC27-hero-desktop-01-en-16jul26",
+        "https://i.ytimg.com/vi_webp/xDfP2DVtNI8/maxresdefault.webp",
+        "https://i.ytimg.com/vi_webp/LoqWKZ1kjio/maxresdefault.webp",
+        "https://gmedia.playstation.com/is/image/SIEPDC/ea-sports-fc-25-screenshot-02-en-13jul26"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=LoqWKZ1kjio"
+    }
+  },
+  "enrichment": {
+    "checkedAt": "2026-12-12T00:33:55.922Z",
+    "titles": 7,
+    "fetched": 1,
+    "enriched": 4,
+    "warnings": []
+  },
+  "resolvedSources": {
+    "psPlusMonthly": "https://blog.de.playstation.com/2026/10/28/playstation-plus-monatliche-spiele-fuer-november-dead-island-2-mehr/",
+    "psPlusStoreUrls": {
+      "Dead Island 2": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
+      "Tomb Raider IV – VI Remastered": "https://store.playstation.com/product/EP1875-PPSA18151_00-TOMBRAIDER456225",
+      "Monster Train 2": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880"
+    },
+    "monthlyReleases": "https://blog.de.playstation.com/?p=204875",
+    "releaseStoreUrls": {
+      "The Blood of Dawnwalker": "https://store.playstation.com/product/EP0700-PPSA28000_00-DAWNWALKER00GAME",
+      "Onimusha: Way of the Sword": "https://store.playstation.com/product/UP0102-PPSA27836_00-0000000000000001",
+      "NBA 2K27": "https://store.playstation.com/product/UP1001-PPSA35889_00-NBA2K27000000000",
+      "Mewgenics": "https://store.playstation.com/concept/10019219",
+      "Marvel’s Wolverine": "https://store.playstation.com/product/UP9000-PPSA03671_00-MARVELSWOLVERINE",
+      "Aniimo": "https://store.playstation.com/product/JB2238-PPSA35870_00-0588301512156043",
+      "Control Resonant": "https://store.playstation.com/product/EP5291-PPSA34547_00-0210080241603648",
+      "Silent Hill: Townfall": "https://store.playstation.com/product/JP0101-PPSA33286_00-TOWNFALLSIEJ0000",
+      "EA Sports FC 27": "https://store.playstation.com/product/UP0006-PPSA34015_00-27STANDARDBUNDLE"
+    },
+    "eaPlay": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
+    "ubisoftPlus": "https://store.playstation.com/de-de/product/EP0001-PPSA15773_00-UBISOFTPLUS1T01M",
+    "storeCampaign": "https://blog.de.playstation.com/2026/11/16/playstations-black-friday-angebote-2026-im-ueberblick/",
+    "storeCollection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
+    "storeDeals": {}
+  },
+  "eaPlay": {
+    "title": "FC™ 27 · 10h Trial ab 18.09.",
+    "trial": null,
+    "items": [
+      "10 % auf digitale EA-Käufe",
+      "Monatliche Mitgliederbelohnungen",
+      "The Play List"
+    ],
+    "sourceUrl": "https://www.ea.com/de/games/ea-sports-fc/ea-play"
+  },
+  "ubisoftPlus": {
+    "title": "Ubisoft+ Classics",
+    "price": "7,99 €",
+    "items": [
+      "Ubisoft+ Classics",
+      "PS Plus Extra",
+      "PS Plus Premium"
+    ],
+    "sourceUrl": "https://store.playstation.com/de-de/product/EP0001-PPSA15773_00-UBISOFTPLUS1T01M"
+  },
+  "automationV2": {
+    "version": 2,
+    "checkedAt": "2026-12-12T00:33:55.533Z",
+    "month": "Dezember",
+    "year": 2026,
+    "notes": [
+      "PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
+    ]
+  },
+  "storeDiscovery": {
+    "checkedAt": "2026-12-12T00:33:55.601Z",
+    "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
+    "activeCampaign": false,
+    "staticLinks": 0,
+    "browserLinks": 0,
+    "links": 0,
+    "fetched": 0,
+    "verified": 0,
+    "selected": 0,
+    "mode": "no-active-campaign",
+    "warnings": []
+  },
+  "mediaValidation": {
+    "checkedAt": "2026-12-12T00:33:59.883Z",
+    "verified": 2,
+    "missing": [
+      "Tomb Raider IV – VI Remastered"
+    ],
+    "warnings": [
+      "Dead Island 2: Produktidentitaet oder Cover nicht bestaetigt",
+      "Tomb Raider IV – VI Remastered: Produktidentitaet oder Cover nicht bestaetigt"
+    ]
+  },
+  "editorialFreshness": {
+    "status": "ok",
+    "checkedAt": "2026-12-12T00:33:54.170Z",
+    "date": "12.12.2026",
+    "maxAgeDays": 21,
+    "selected": [
+      {
+        "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+        "date": "11.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-GOWL_BLOG_Screens_07_Header_120726-scaled.jpg"
+      },
+      {
+        "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
+        "date": "09.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg"
+      },
+      {
+        "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+        "date": "09.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg"
+      }
+    ]
+  },
+  "temporalCheck": {
+    "status": "ok",
+    "checkedAt": "2026-12-11T00:15:53.519Z",
+    "berlinDate": "2026-12-11",
+    "newPostsToday": 0,
+    "staleRelativeCopyFixed": 1,
+    "errors": [],
+    "warnings": [
+      "PS Plus: kein verifiziertes Produktcover für Tomb Raider IV – VI Remastered"
+    ]
+  }
+}

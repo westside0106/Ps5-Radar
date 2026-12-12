@@ -1,8 +1,18 @@
 {
-  "checkedAt": "2026-12-11T00:15:35.983Z",
+  "checkedAt": "2026-12-12T00:33:42.175Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
+      {
+        "title": "The Game Awards 2026: 27 Spiele erscheinen für PlayStation",
+        "link": "https://blog.de.playstation.com/2026/12/11/the-game-awards-2026-26-spiele-erscheinen-fuer-playstation/",
+        "pubDate": "Fri, 11 Dec 2026 08:13:26 +0000"
+      },
+      {
+        "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+        "link": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+        "pubDate": "Fri, 11 Dec 2026 07:48:46 +0000"
+      },
       {
         "title": "Gran Turismo 7 Spec IV: Interview mit Kazunori Yamauchi",
         "link": "https://blog.de.playstation.com/2026/12/10/gran-turismo-7-spec-iv-interview-mit-kazunori-yamauchi/",
@@ -42,78 +52,26 @@
         "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
         "link": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
         "pubDate": "Wed, 09 Dec 2026 13:05:25 +0000"
-      },
-      {
-        "title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar",
-        "link": "https://blog.de.playstation.com/2026/12/09/lasst-euer-gaming-jahr-mit-dem-playstation-rueckblick-2026-noch-einmal-revue-passieren-ab-heute-verfuegbar/",
-        "pubDate": "Wed, 09 Dec 2026 10:23:20 +0000"
-      },
-      {
-        "title": "Helldivers 2: Bot-Invasion im Update „Wings of Annihilation“",
-        "link": "https://blog.de.playstation.com/2026/12/08/helldivers-2-bot-invasion-im-update-wings-of-annihilation/",
-        "pubDate": "Tue, 08 Dec 2026 16:49:27 +0000"
       }
     ],
     "newPosts": [
       {
-        "title": "Gran Turismo 7 Spec IV: Interview mit Kazunori Yamauchi",
-        "link": "https://blog.de.playstation.com/2026/12/10/gran-turismo-7-spec-iv-interview-mit-kazunori-yamauchi/",
-        "pubDate": "Thu, 10 Dec 2026 14:51:26 +0000",
+        "title": "The Game Awards 2026: 27 Spiele erscheinen für PlayStation",
+        "link": "https://blog.de.playstation.com/2026/12/11/the-game-awards-2026-26-spiele-erscheinen-fuer-playstation/",
+        "pubDate": "Fri, 11 Dec 2026 08:13:26 +0000",
         "category": "news"
       },
       {
-        "title": "Thief: The Dark Project Remastered: Der Schleichklassiker von 1998 meldet sich zurück",
-        "link": "https://blog.de.playstation.com/2026/12/10/thief-the-dark-project-remastered-der-schleichklassiker-von-1998-meldet-sich-zurueck/",
-        "pubDate": "Thu, 10 Dec 2026 12:36:05 +0000",
+        "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+        "link": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+        "pubDate": "Fri, 11 Dec 2026 07:48:46 +0000",
         "category": "news"
-      },
-      {
-        "title": "PlayStation Plus-Spielekatalog für Dezember 2026",
-        "link": "https://blog.de.playstation.com/2026/12/09/playstation-plus-spielekatalog-fuer-dezember-2026/",
-        "pubDate": "Wed, 09 Dec 2026 16:30:00 +0000",
-        "category": "psplus"
-      },
-      {
-        "title": "Players&#8216; Choice: Grand Theft Auto VI gewinnt im November",
-        "link": "https://blog.de.playstation.com/2026/12/09/players-choice-grand-theft-auto-vi-gewinnt-im-november/",
-        "pubDate": "Wed, 09 Dec 2026 15:00:00 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Payday: Aces High bringt actionreiche Raubzüge auf PS VR2",
-        "link": "https://blog.de.playstation.com/2026/12/09/payday-aces-high-bringt-actionreiche-raubzuege-auf-ps-vr2/",
-        "pubDate": "Wed, 09 Dec 2026 14:54:28 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Gran Turismo 7: Spec IV Part 2 ist ab morgen verfügbar",
-        "link": "https://blog.de.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-ist-ab-morgen-verfuegbar/",
-        "pubDate": "Wed, 09 Dec 2026 14:16:52 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
-        "link": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
-        "pubDate": "Wed, 09 Dec 2026 13:12:12 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
-        "link": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
-        "pubDate": "Wed, 09 Dec 2026 13:05:25 +0000",
-        "category": "release"
-      },
-      {
-        "title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar",
-        "link": "https://blog.de.playstation.com/2026/12/09/lasst-euer-gaming-jahr-mit-dem-playstation-rueckblick-2026-noch-einmal-revue-passieren-ab-heute-verfuegbar/",
-        "pubDate": "Wed, 09 Dec 2026 10:23:20 +0000",
-        "category": "release"
       }
     ]
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 203686,
+    "bytes": 205158,
     "schedule": [
       {
         "date": "03.09.",
@@ -164,7 +122,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 181735,
+    "bytes": 183207,
     "updated": true,
     "parsed": {
       "games": [
@@ -185,7 +143,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-11T00:15:53.519Z",
+      "checkedAt": "2026-12-12T00:34:00.203Z",
       "parsed": 3,
       "accepted": [
         "Dead Island 2",
@@ -202,7 +160,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 406422,
+    "bytes": 409445,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -215,7 +173,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173368,
+    "bytes": 173362,
     "updated": true,
     "parsed": {
       "price": "7,99 €",

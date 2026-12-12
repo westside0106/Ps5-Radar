@@ -1,23 +1,23 @@
 {
-  "date": "11.12.2026",
-  "edition": "AUSGABE #072",
+  "date": "12.12.2026",
+  "edition": "AUSGABE #073",
   "newHeadline": "RADAR-CHECK AKTUELL",
-  "newCount": "11.12 · LIVE",
-  "leadTitle": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
-  "leadDate": "09.12.2026",
-  "leadMeta": "Nickelodeon Cozy Adventures ist für PS5 angekündigt: Baut euer Camp mit SpongeBob, Avatar, TMNT und Garfield und erlebt gemütliche Camp-Abenteuer.",
+  "newCount": "12.12 · LIVE",
+  "leadTitle": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+  "leadDate": "11.12.2026",
+  "leadMeta": "Erfahrt im neuen Story-Trailer zu God of War Laufey, welche Gefahren Faye im Allwann auf ihrem Weg nach Hause erwarten.",
   "leadPrice": null,
-  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg",
-  "secondary1Title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
+  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-GOWL_BLOG_Screens_07_Header_120726-scaled.jpg",
+  "secondary1Title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
   "secondary1Date": "09.12.2026",
-  "secondary1Meta": "Ananta erscheint am 15. Januar 2027 für PS5. Neues Gameplay zeigt Nova City, Chongxiao, das Kampfkunstsystem und Missionen mit mehreren Charakteren.",
+  "secondary1Meta": "Nickelodeon Cozy Adventures ist für PS5 angekündigt: Baut euer Camp mit SpongeBob, Avatar, TMNT und Garfield und erlebt gemütliche Camp-Abenteuer.",
   "secondary1Price": null,
-  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg",
-  "secondary2Title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab verfügbar",
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg",
+  "secondary2Title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
   "secondary2Date": "09.12.2026",
-  "secondary2Meta": "Entdeckt euer PlayStation 2026 Wrap-Up: Blickt zurück auf eure Gameplay- und Trophäen-Historie und sichert euch einen einzigartigen Avatar.",
+  "secondary2Meta": "Ananta erscheint am 15. Januar 2027 für PS5. Neues Gameplay zeigt Nova City, Chongxiao, das Kampfkunstsystem und Missionen mit mehreren Charakteren.",
   "secondary2Price": null,
-  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/3cb196f5676b182d5e0e8659248900695df9b2de.jpg",
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg",
   "psplusLabel": "DEZEMBER 2026",
   "psplusTitle": "Dezember-Spiele sind live",
   "psplusText": "Verfügbar bis 30.11.",
@@ -63,37 +63,18 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 11.12.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 12.12.2026 · 9/9 Quellen · 1 Warnung(en)",
   "sourceAlerts": [
     {
-      "title": "Gran Turismo 7 Spec IV: Interview mit Kazunori Yamauchi",
-      "url": "https://blog.de.playstation.com/2026/12/10/gran-turismo-7-spec-iv-interview-mit-kazunori-yamauchi/",
+      "title": "The Game Awards 2026: 27 Spiele erscheinen für PlayStation",
+      "url": "https://blog.de.playstation.com/2026/12/11/the-game-awards-2026-26-spiele-erscheinen-fuer-playstation/",
       "source": "PlayStation Blog DE",
       "category": "news"
     },
     {
-      "title": "Thief: The Dark Project Remastered: Der Schleichklassiker von 1998 meldet sich zurück",
-      "url": "https://blog.de.playstation.com/2026/12/10/thief-the-dark-project-remastered-der-schleichklassiker-von-1998-meldet-sich-zurueck/",
-      "source": "PlayStation Blog DE",
-      "category": "news"
-    },
-    {
-      "title": "PlayStation Plus-Spielekatalog für Dezember 2026",
-      "url": "https://blog.de.playstation.com/2026/12/09/playstation-plus-spielekatalog-fuer-dezember-2026/",
-      "source": "PlayStation Blog DE",
-      "category": "psplus"
-    },
-    {
-      "title": "Players’ Choice: Grand Theft Auto VI gewinnt im November",
-      "url": "https://blog.de.playstation.com/2026/12/09/players-choice-grand-theft-auto-vi-gewinnt-im-november/",
-      "source": "PlayStation Blog DE",
-      "category": "news"
-    },
-    {
-      "title": "Payday: Aces High bringt actionreiche Raubzüge auf PS VR2",
-      "url": "https://blog.de.playstation.com/2026/12/09/payday-aces-high-bringt-actionreiche-raubzuege-auf-ps-vr2/",
-      "source": "PlayStation Blog DE",
-      "category": "news"
+      "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+      "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+      "type": "editorial"
     },
     {
       "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
@@ -104,17 +85,12 @@
       "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
       "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
       "type": "editorial"
-    },
-    {
-      "title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar",
-      "url": "https://blog.de.playstation.com/2026/12/09/lasst-euer-gaming-jahr-mit-dem-playstation-rueckblick-2026-noch-einmal-revue-passieren-ab-heute-verfuegbar/",
-      "type": "editorial"
     }
   ],
   "editorial": [],
   "health": {
     "status": "warning",
-    "checkedAt": "2026-12-11T00:16:04.575Z",
+    "checkedAt": "2026-12-12T00:34:08.250Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -128,10 +104,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-11T00:15:35.983Z"
+    "lastSuccessfulCheck": "2026-12-12T00:33:42.175Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-11T00:16:04.575Z",
+    "checkedAt": "2026-12-12T00:34:08.250Z",
     "errors": [
       "Automation: PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
     ],
@@ -175,9 +151,9 @@
     ]
   },
   "gameDetails": {
+    "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie": {},
     "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet": {},
     "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt": {},
-    "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar": {},
     "Dead Island 2": {
       "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
       "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
@@ -213,7 +189,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-11T00:15:48.329Z",
+    "checkedAt": "2026-12-12T00:33:55.922Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -266,7 +242,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-11T00:15:47.881Z",
+    "checkedAt": "2026-12-12T00:33:55.533Z",
     "month": "Dezember",
     "year": 2026,
     "notes": [
@@ -274,7 +250,7 @@
     ]
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-11T00:15:47.969Z",
+    "checkedAt": "2026-12-12T00:33:55.601Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -287,7 +263,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-11T00:15:53.066Z",
+    "checkedAt": "2026-12-12T00:33:59.883Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -299,10 +275,16 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-11T00:15:46.666Z",
-    "date": "11.12.2026",
+    "checkedAt": "2026-12-12T00:33:54.170Z",
+    "date": "12.12.2026",
     "maxAgeDays": 21,
     "selected": [
+      {
+        "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
+        "date": "11.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-GOWL_BLOG_Screens_07_Header_120726-scaled.jpg"
+      },
       {
         "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
         "date": "09.12.2026",
@@ -314,21 +296,15 @@
         "date": "09.12.2026",
         "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
         "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg"
-      },
-      {
-        "title": "Lasst euer Gaming-Jahr mit dem PlayStation-Rückblick 2026 noch einmal Revue passieren – ab heute verfügbar",
-        "date": "09.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/09/lasst-euer-gaming-jahr-mit-dem-playstation-rueckblick-2026-noch-einmal-revue-passieren-ab-heute-verfuegbar/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/3cb196f5676b182d5e0e8659248900695df9b2de.jpg"
       }
     ]
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-11T00:15:53.519Z",
-    "berlinDate": "2026-12-11",
+    "checkedAt": "2026-12-12T00:34:00.203Z",
+    "berlinDate": "2026-12-12",
     "newPostsToday": 0,
-    "staleRelativeCopyFixed": 1,
+    "staleRelativeCopyFixed": 0,
     "errors": [],
     "warnings": [
       "PS Plus: kein verifiziertes Produktcover für Tomb Raider IV – VI Remastered"
