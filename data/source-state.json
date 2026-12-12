@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T00:33:42.175Z",
+  "checkedAt": "2026-12-12T23:09:11.301Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
@@ -54,24 +54,11 @@
         "pubDate": "Wed, 09 Dec 2026 13:05:25 +0000"
       }
     ],
-    "newPosts": [
-      {
-        "title": "The Game Awards 2026: 27 Spiele erscheinen für PlayStation",
-        "link": "https://blog.de.playstation.com/2026/12/11/the-game-awards-2026-26-spiele-erscheinen-fuer-playstation/",
-        "pubDate": "Fri, 11 Dec 2026 08:13:26 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
-        "link": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
-        "pubDate": "Fri, 11 Dec 2026 07:48:46 +0000",
-        "category": "news"
-      }
-    ]
+    "newPosts": []
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 205158,
+    "bytes": 205629,
     "schedule": [
       {
         "date": "03.09.",
@@ -122,7 +109,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 183207,
+    "bytes": 183678,
     "updated": true,
     "parsed": {
       "games": [
@@ -143,7 +130,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-12T00:34:00.203Z",
+      "checkedAt": "2026-12-12T23:09:29.937Z",
       "parsed": 3,
       "accepted": [
         "Dead Island 2",
@@ -160,7 +147,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 409445,
+    "bytes": 409450,
     "updated": true,
     "parsed": {
       "trial": false,

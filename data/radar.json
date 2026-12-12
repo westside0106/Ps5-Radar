@@ -1,8 +1,8 @@
 {
-  "date": "12.12.2026",
-  "edition": "AUSGABE #073",
+  "date": "13.12.2026",
+  "edition": "AUSGABE #074",
   "newHeadline": "RADAR-CHECK AKTUELL",
-  "newCount": "12.12 · LIVE",
+  "newCount": "13.12 · LIVE",
   "leadTitle": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
   "leadDate": "11.12.2026",
   "leadMeta": "Erfahrt im neuen Story-Trailer zu God of War Laufey, welche Gefahren Faye im Allwann auf ihrem Weg nach Hause erwarten.",
@@ -63,14 +63,8 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 12.12.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 13.12.2026 · 9/9 Quellen · 1 Warnung(en)",
   "sourceAlerts": [
-    {
-      "title": "The Game Awards 2026: 27 Spiele erscheinen für PlayStation",
-      "url": "https://blog.de.playstation.com/2026/12/11/the-game-awards-2026-26-spiele-erscheinen-fuer-playstation/",
-      "source": "PlayStation Blog DE",
-      "category": "news"
-    },
     {
       "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
       "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
@@ -90,7 +84,7 @@
   "editorial": [],
   "health": {
     "status": "warning",
-    "checkedAt": "2026-12-12T00:34:08.250Z",
+    "checkedAt": "2026-12-12T23:09:39.057Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -104,10 +98,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-12T00:33:42.175Z"
+    "lastSuccessfulCheck": "2026-12-12T23:09:11.301Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-12T00:34:08.250Z",
+    "checkedAt": "2026-12-12T23:09:39.057Z",
     "errors": [
       "Automation: PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
     ],
@@ -189,7 +183,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-12T00:33:55.922Z",
+    "checkedAt": "2026-12-12T23:09:26.391Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -242,7 +236,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-12T00:33:55.533Z",
+    "checkedAt": "2026-12-12T23:09:25.963Z",
     "month": "Dezember",
     "year": 2026,
     "notes": [
@@ -250,7 +244,7 @@
     ]
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-12T00:33:55.601Z",
+    "checkedAt": "2026-12-12T23:09:26.077Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -263,7 +257,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-12T00:33:59.883Z",
+    "checkedAt": "2026-12-12T23:09:29.576Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -275,8 +269,8 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-12T00:33:54.170Z",
-    "date": "12.12.2026",
+    "checkedAt": "2026-12-12T23:09:25.235Z",
+    "date": "13.12.2026",
     "maxAgeDays": 21,
     "selected": [
       {
@@ -301,8 +295,8 @@
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-12T00:34:00.203Z",
-    "berlinDate": "2026-12-12",
+    "checkedAt": "2026-12-12T23:09:29.937Z",
+    "berlinDate": "2026-12-13",
     "newPostsToday": 0,
     "staleRelativeCopyFixed": 0,
     "errors": [],
