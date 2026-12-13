@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T23:09:11.301Z",
+  "checkedAt": "2026-12-13T22:54:13.258Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
@@ -58,7 +58,7 @@
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 205629,
+    "bytes": 205630,
     "schedule": [
       {
         "date": "03.09.",
@@ -109,7 +109,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 183678,
+    "bytes": 183728,
     "updated": true,
     "parsed": {
       "games": [
@@ -130,7 +130,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-12T23:09:29.937Z",
+      "checkedAt": "2026-12-13T22:54:28.946Z",
       "parsed": 3,
       "accepted": [
         "Dead Island 2",
@@ -147,7 +147,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 409450,
+    "bytes": 409440,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -160,7 +160,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173362,
+    "bytes": 173382,
     "updated": true,
     "parsed": {
       "price": "7,99 €",
