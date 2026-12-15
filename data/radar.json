@@ -1,25 +1,25 @@
 {
-  "date": "13.12.2026",
-  "edition": "AUSGABE #074",
+  "date": "15.12.2026",
+  "edition": "AUSGABE #075",
   "newHeadline": "RADAR-CHECK AKTUELL",
-  "newCount": "13.12 · LIVE",
-  "leadTitle": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
-  "leadDate": "11.12.2026",
-  "leadMeta": "Erfahrt im neuen Story-Trailer zu God of War Laufey, welche Gefahren Faye im Allwann auf ihrem Weg nach Hause erwarten.",
+  "newCount": "15.12 · LIVE",
+  "leadTitle": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
+  "leadDate": "14.12.2026",
+  "leadMeta": "Erfahrt, wie Square Glade mit Meet the Locals neues Leben ins größte Outbound-Update bringt.",
   "leadPrice": null,
-  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-GOWL_BLOG_Screens_07_Header_120726-scaled.jpg",
-  "secondary1Title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
-  "secondary1Date": "09.12.2026",
-  "secondary1Meta": "Nickelodeon Cozy Adventures ist für PS5 angekündigt: Baut euer Camp mit SpongeBob, Avatar, TMNT und Garfield und erlebt gemütliche Camp-Abenteuer.",
+  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/8ad5453d1e476a9406ae7714dc75202e23193c9e.jpg",
+  "secondary1Title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
+  "secondary1Date": "14.12.2026",
+  "secondary1Meta": "Erfahrt, wie Salt and Sacrilege für zwei Jahrzehnte Spieleentwicklung steht und zu den Wurzeln von Salt and Sanctuary zurückkehrt.",
   "secondary1Price": null,
-  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg",
-  "secondary2Title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
-  "secondary2Date": "09.12.2026",
-  "secondary2Meta": "Ananta erscheint am 15. Januar 2027 für PS5. Neues Gameplay zeigt Nova City, Chongxiao, das Kampfkunstsystem und Missionen mit mehreren Charakteren.",
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-1.jpg",
+  "secondary2Title": "PBA Pro Bowling 2027 schlägt ab 17. Dezember für PS5 ein",
+  "secondary2Date": "14.12.2026",
+  "secondary2Meta": "Erfahrt alles zu PBA Pro Bowling 2027: neue Ball-Physik, Online Ranked und ein exklusiver Blick auf die Launch-DLC.",
   "secondary2Price": null,
-  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg",
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/eb50949a1aabf1f2bb3e66089b7ae403813a106e.jpeg",
   "psplusLabel": "DEZEMBER 2026",
-  "psplusTitle": "Dezember-Spiele sind live",
+  "psplusTitle": "Aktuelle-Spiele sind live",
   "psplusText": "Verfügbar bis 30.11.",
   "plusGames": [
     {
@@ -63,28 +63,40 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 13.12.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 15.12.2026 · 9/9 Quellen · 1 Warnung(en)",
   "sourceAlerts": [
     {
-      "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
-      "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
+      "title": "A.O.T. 3: Attack on Titan von der ersten bis zur letzten Mauer",
+      "url": "https://blog.de.playstation.com/2026/12/14/a-o-t-3-attack-on-titan-von-der-ersten-bis-zur-letzten-mauer/",
+      "source": "PlayStation Blog DE",
+      "category": "news"
+    },
+    {
+      "title": "7 Indie-Spiele 2026, die das PlayStation-Team begeisterten",
+      "url": "https://blog.de.playstation.com/2026/12/14/7-indie-spiele-2026-die-das-playstation-team-begeisterten/",
+      "source": "PlayStation Blog DE",
+      "category": "news"
+    },
+    {
+      "title": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
+      "url": "https://blog.de.playstation.com/2026/12/14/outbound-ein-blick-hinter-die-kulissen-des-updates-meet-the-locals-ab-sofort-auf-ps5-verfuegbar/",
       "type": "editorial"
     },
     {
-      "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
-      "url": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
+      "title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
+      "url": "https://blog.de.playstation.com/2026/12/14/salt-and-sacrilege-angekuendigt-erscheint-2027-fuer-ps5/",
       "type": "editorial"
     },
     {
-      "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
-      "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
+      "title": "PBA Pro Bowling 2027 schlägt ab 17. Dezember für PS5 ein",
+      "url": "https://blog.de.playstation.com/2026/12/14/pba-pro-bowling-2027-schlaegt-ab-17-dezember-fuer-ps5-ein/",
       "type": "editorial"
     }
   ],
   "editorial": [],
   "health": {
     "status": "warning",
-    "checkedAt": "2026-12-13T22:54:36.918Z",
+    "checkedAt": "2026-12-15T03:43:28.458Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -98,10 +110,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-13T22:54:13.258Z"
+    "lastSuccessfulCheck": "2026-12-15T03:42:55.262Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-13T22:54:36.918Z",
+    "checkedAt": "2026-12-15T03:43:28.458Z",
     "errors": [
       "Automation: PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
     ],
@@ -145,9 +157,9 @@
     ]
   },
   "gameDetails": {
-    "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie": {},
-    "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet": {},
-    "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt": {},
+    "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar": {},
+    "Salt and Sacrilege angekündigt, erscheint 2027 für PS5": {},
+    "PBA Pro Bowling 2027 schlägt ab 17. Dezember für PS5 ein": {},
     "Dead Island 2": {
       "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
       "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
@@ -183,7 +195,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-13T22:54:24.397Z",
+    "checkedAt": "2026-12-15T03:43:13.773Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -236,7 +248,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-13T22:54:24.092Z",
+    "checkedAt": "2026-12-15T03:43:13.378Z",
     "month": "Dezember",
     "year": 2026,
     "notes": [
@@ -244,7 +256,7 @@
     ]
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-13T22:54:24.157Z",
+    "checkedAt": "2026-12-15T03:43:13.458Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -257,7 +269,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-13T22:54:28.698Z",
+    "checkedAt": "2026-12-15T03:43:18.967Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -269,34 +281,34 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-13T22:54:22.869Z",
-    "date": "13.12.2026",
+    "checkedAt": "2026-12-15T03:43:11.404Z",
+    "date": "15.12.2026",
     "maxAgeDays": 21,
     "selected": [
       {
-        "title": "Der neue Story-Trailer von God of War Laufey zeigt Fayes tödliche Magie",
-        "date": "11.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/11/der-neue-story-trailer-von-god-of-war-laufey-zeigt-fayes-toedliche-magie/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-GOWL_BLOG_Screens_07_Header_120726-scaled.jpg"
+        "title": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
+        "date": "14.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/14/outbound-ein-blick-hinter-die-kulissen-des-updates-meet-the-locals-ab-sofort-auf-ps5-verfuegbar/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/8ad5453d1e476a9406ae7714dc75202e23193c9e.jpg"
       },
       {
-        "title": "Nickelodeon Cozy Adventures angekündigt: Euer Camp wartet",
-        "date": "09.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/09/nickelodeon-cozy-adventures-angekuendigt-euer-camp-wartet/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/429fac74abbde4b7d257d8073899071cb1b91bd5.jpg"
+        "title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
+        "date": "14.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/14/salt-and-sacrilege-angekuendigt-erscheint-2027-fuer-ps5/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-1.jpg"
       },
       {
-        "title": "Ananta erscheint am 15. Januar 2027: neues Gameplay enthüllt",
-        "date": "09.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/09/ananta-erscheint-am-15-januar-2027-neues-gameplay-enthuellt/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c0baf53391ebe71a96210ce4d4515f24ddb0474b.jpg"
+        "title": "PBA Pro Bowling 2027 schlägt ab 17. Dezember für PS5 ein",
+        "date": "14.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/14/pba-pro-bowling-2027-schlaegt-ab-17-dezember-fuer-ps5-ein/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/eb50949a1aabf1f2bb3e66089b7ae403813a106e.jpeg"
       }
     ]
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-13T22:54:28.946Z",
-    "berlinDate": "2026-12-13",
+    "checkedAt": "2026-12-15T03:43:19.316Z",
+    "berlinDate": "2026-12-15",
     "newPostsToday": 0,
     "staleRelativeCopyFixed": 0,
     "errors": [],
