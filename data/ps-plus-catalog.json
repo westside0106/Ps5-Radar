@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T20:03:05.749Z",
+  "checkedAt": "2026-12-15T23:52:23.906Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-14T20:03:05.749Z"
+      "checkedAt": "2026-12-15T23:52:23.906Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 442,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-14T20:03:05.749Z"
+      "checkedAt": "2026-12-15T23:52:23.906Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 173,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-14T20:03:05.749Z"
+      "checkedAt": "2026-12-15T23:52:23.906Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-14T20:03:05.749Z"
+      "checkedAt": "2026-12-15T23:52:23.906Z"
     }
   },
   "games": [
@@ -4158,7 +4158,7 @@
       "id": "concept:10000657",
       "title": "HELLDIVERS™ 2",
       "storeUrl": "https://store.playstation.com/de-de/concept/10000657",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0517/741ac2e5afb13283621b253f320c1a27b080b2c90b6c03a6.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0721/f69305dbae8936e25b0c403574d67983925829c2bab27bb6.png",
       "platforms": [
         "PS5"
       ],
@@ -15717,5 +15717,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-14T20:03:05.749Z"
+  "lastAttemptAt": "2026-12-15T23:52:23.906Z"
 }
