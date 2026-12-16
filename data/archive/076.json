@@ -1,7 +1,7 @@
 {
   "date": "16.12.2026",
   "edition": "AUSGABE #076",
-  "newHeadline": "RADAR-CHECK AKTUELL",
+  "newHeadline": "1 NEUE PLAYSTATION-MELDUNG",
   "newCount": "16.12 · LIVE",
   "leadTitle": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
   "leadDate": "14.12.2026",
@@ -46,7 +46,9 @@
   "storeEnd": null,
   "deals": [],
   "releases": [],
-  "quickItems": [],
+  "quickItems": [
+    "Festtagsgrüße 2026 vom PlayStation Blog und Freunden"
+  ],
   "leavingTitle": "Kein aktives Angebotsende",
   "leavingText": "Der Radar wartet auf die nächste verifizierte PlayStation-Store-Aktion.",
   "eaTitle": "FC™ 27 · 10h Trial ab 18.09.",
@@ -66,16 +68,10 @@
   "radarCheck": "Stand 16.12.2026 · 9/9 Quellen erfolgreich geprüft",
   "sourceAlerts": [
     {
-      "title": "Path of Exile 2: Der Action-RPG-Albtraum von Wraeclast ist da",
-      "url": "https://blog.de.playstation.com/2026/12/15/path-of-exile-2-der-action-rpg-albtraum-von-wraeclast-ist-da/",
+      "title": "Festtagsgrüße 2026 vom PlayStation Blog und Freunden",
+      "url": "https://blog.de.playstation.com/2026/12/16/festtagsgruesse-2026-vom-playstation-blog-und-freunden/",
       "source": "PlayStation Blog DE",
       "category": "news"
-    },
-    {
-      "title": "Astro Bot im Spielekatalog: Rückblick auf PS Plus 2026",
-      "url": "https://blog.de.playstation.com/2026/12/15/astro-bot-im-spielekatalog-rueckblick-auf-ps-plus-2026/",
-      "source": "PlayStation Blog DE",
-      "category": "psplus"
     },
     {
       "title": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
@@ -93,19 +89,26 @@
       "type": "editorial"
     }
   ],
-  "editorial": [],
+  "editorial": [
+    {
+      "title": "Festtagsgrüße 2026 vom PlayStation Blog und Freunden",
+      "url": "https://blog.de.playstation.com/2026/12/16/festtagsgruesse-2026-vom-playstation-blog-und-freunden/",
+      "category": "news",
+      "score": 50
+    }
+  ],
   "health": {
     "status": "ok",
-    "checkedAt": "2026-12-16T02:58:49.107Z",
+    "checkedAt": "2026-12-16T18:00:32.397Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
     "warnings": 0,
-    "lastSuccessfulCheck": "2026-12-16T02:58:27.201Z",
+    "lastSuccessfulCheck": "2026-12-16T18:00:06.831Z",
     "editorialFreshness": "ok"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-16T02:58:27.201Z",
+    "checkedAt": "2026-12-16T18:00:06.831Z",
     "errors": [],
     "sources": [
       {
@@ -185,7 +188,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-16T02:58:43.581Z",
+    "checkedAt": "2026-12-16T18:00:26.317Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -238,7 +241,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-16T02:58:43.272Z",
+    "checkedAt": "2026-12-16T18:00:25.786Z",
     "month": "Dezember",
     "year": 2026,
     "notes": [
@@ -246,7 +249,7 @@
     ]
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-16T02:58:43.336Z",
+    "checkedAt": "2026-12-16T18:00:25.899Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -259,7 +262,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-16T02:58:48.964Z",
+    "checkedAt": "2026-12-16T18:00:32.168Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -271,7 +274,7 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-16T02:58:40.712Z",
+    "checkedAt": "2026-12-16T18:00:22.014Z",
     "date": "16.12.2026",
     "maxAgeDays": 21,
     "selected": [
@@ -297,8 +300,8 @@
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-15T03:43:19.316Z",
-    "berlinDate": "2026-12-15",
+    "checkedAt": "2026-12-16T02:58:49.237Z",
+    "berlinDate": "2026-12-16",
     "newPostsToday": 0,
     "staleRelativeCopyFixed": 0,
     "errors": [],
