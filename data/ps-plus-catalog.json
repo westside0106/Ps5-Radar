@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T23:52:23.906Z",
+  "checkedAt": "2026-12-16T14:54:15.172Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,23 +9,23 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-15T23:52:23.906Z"
+      "checkedAt": "2026-12-16T14:54:15.172Z"
     },
     "extra": {
       "complete": true,
-      "expected": 462,
-      "count": 442,
+      "expected": 466,
+      "count": 446,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-15T23:52:23.906Z"
+      "checkedAt": "2026-12-16T14:54:15.172Z"
     },
     "classics": {
       "complete": true,
-      "expected": 173,
-      "count": 173,
+      "expected": 175,
+      "count": 175,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-15T23:52:23.906Z"
+      "checkedAt": "2026-12-16T14:54:15.172Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-15T23:52:23.906Z"
+      "checkedAt": "2026-12-16T14:54:15.172Z"
     }
   },
   "games": [
@@ -3187,34 +3187,6 @@
       "imageSource": "PlayStation"
     },
     {
-      "id": "concept:231804",
-      "title": "Fade to Silence",
-      "storeUrl": "https://store.playstation.com/de-de/concept/231804",
-      "image": "https://image.api.playstation.com/cdn/EP4389/CUSA11485_00/CCDiHwMQ7xtJFDvGuGKlrzrHErAXBtQ5.png",
-      "platforms": [
-        "PS4"
-      ],
-      "genres": [
-        "Action",
-        "Adventure",
-        "Rollenspiel (RPG)"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2018-04-30",
-      "description": "As the player you take the role of Ash, a natural but tormented leader. In that role you explore a post-apocalyptic, frozen wasteland to gather the resources necessary to establish a refuge for survival. With dwindling resources, simple tasks like upgrading equipment and collecting materials quickly require an expedition to scavenge the necessary items. In the search for survival materials, players must navigate a vast territory, in which they will encounter Eldritch monsters and an even greater foe: the unrelentin",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop"
-      ],
-      "perspective": "Third-Person",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
       "id": "concept:201511",
       "title": "Fallout 4",
       "storeUrl": "https://store.playstation.com/de-de/concept/201511",
@@ -3992,34 +3964,6 @@
         "Splitscreen"
       ],
       "perspective": "Seitenansicht",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:229066",
-      "title": "Granblue Fantasy: Relink Standard Edition",
-      "storeUrl": "https://store.playstation.com/de-de/concept/229066",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0711/bd65ba90dac453a151a9a6fc0fd4b0744c414d38cdccb900.png",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "genres": [
-        "Action",
-        "Rollenspiel (RPG)"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2024-02-01",
-      "description": "A grand adventure in the skies awaits! Form a party of four from a diverse roster of skyfarers and slash—or shoot or hex—your way to victory against treacherous foes in this action RPG. Take on quests solo or with the help of others in up to 4-player co-op play!",
-      "modes": [
-        "Solo",
-        "Mehrspieler",
-        "Koop"
-      ],
-      "perspective": "Third-Person",
       "metadataSource": "IGDB",
       "imageSource": "PlayStation"
     },
@@ -7609,32 +7553,6 @@
         "Koop"
       ],
       "perspective": "Isometrisch",
-      "metadataSource": "IGDB",
-      "imageSource": "PlayStation"
-    },
-    {
-      "id": "concept:10007617",
-      "title": "Somerville",
-      "storeUrl": "https://store.playstation.com/de-de/concept/10007617",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2810/a7fef55185b08f916c06d1f4de7ccfe1f4177bf8c88f6336.png",
-      "platforms": [
-        "PS4",
-        "PS5"
-      ],
-      "genres": [
-        "Adventure",
-        "Puzzle"
-      ],
-      "services": [
-        "extra"
-      ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "releaseDate": "2022-11-15",
-      "description": "Somerville is a science fiction adventure game that follows a family separated in the aftermath of a large-scale catastrophe involving extraterrestrial forces. The story focuses on the personal impact of the invasion as the protagonist searches for a way to reunite with their loved ones. Players navigate a rural environment, solving environmental challenges and uncovering details about the events affecting Earth.",
-      "modes": [
-        "Solo"
-      ],
-      "perspective": "Third-Person",
       "metadataSource": "IGDB",
       "imageSource": "PlayStation"
     },
@@ -15192,10 +15110,254 @@
       ],
       "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
       "imageSource": "PlayStation"
+    },
+    {
+      "id": "concept:10002684",
+      "title": "ASTRO BOT",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10002684",
+      "image": null,
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10008191",
+      "title": "DYNASTY WARRIORS: ORIGINS",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10008191",
+      "image": null,
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10014603",
+      "title": "LEGO® Party!",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10014603",
+      "image": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Party"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10012545",
+      "title": "MARVEL Cosmic Invasion",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10012545",
+      "image": null,
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Action"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10000606",
+      "title": "Mass Effect™ Legendary Edition",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10000606",
+      "image": null,
+      "platforms": [
+        "PS4"
+      ],
+      "genres": [],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10015971",
+      "title": "Ratchet & Clank™",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10015971",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2522/d18e704e7223b7a33c0b49812dc06cf9cd89d70e549a1cd8.png",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "services": [
+        "premium"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10010195",
+      "title": "Tales of the Shire: A The Lord of The Rings™ Game",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10010195",
+      "image": null,
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Rollenspiel (RPG)",
+        "Simulation"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10012314",
+      "title": "Tetris® Forever",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10012314",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1415/4afa6dcb1141e3ba19e4c048e1fe7024cbf17618cec83f0e.png",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "genres": [
+        "Arcade",
+        "Puzzle"
+      ],
+      "services": [
+        "premium"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+    },
+    {
+      "id": "concept:10008217",
+      "title": "The Alters",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10008217",
+      "image": null,
+      "platforms": [
+        "PS5"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "services": [
+        "extra"
+      ],
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
     }
   ],
   "errors": [],
   "changes": [
+    {
+      "id": "concept:10002684",
+      "title": "ASTRO BOT",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10002684"
+    },
+    {
+      "id": "concept:10008191",
+      "title": "DYNASTY WARRIORS: ORIGINS",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10008191"
+    },
+    {
+      "id": "concept:10014603",
+      "title": "LEGO® Party!",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10014603"
+    },
+    {
+      "id": "concept:10012545",
+      "title": "MARVEL Cosmic Invasion",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10012545"
+    },
+    {
+      "id": "concept:10000606",
+      "title": "Mass Effect™ Legendary Edition",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10000606"
+    },
+    {
+      "id": "concept:10010195",
+      "title": "Tales of the Shire: A The Lord of The Rings™ Game",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10010195"
+    },
+    {
+      "id": "concept:10008217",
+      "title": "The Alters",
+      "service": "extra",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10008217"
+    },
+    {
+      "id": "concept:231804",
+      "title": "Fade to Silence",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/231804"
+    },
+    {
+      "id": "concept:229066",
+      "title": "Granblue Fantasy: Relink Standard Edition",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/229066"
+    },
+    {
+      "id": "concept:10007617",
+      "title": "Somerville",
+      "service": "extra",
+      "kind": "removed",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007617"
+    },
+    {
+      "id": "concept:10015971",
+      "title": "Ratchet & Clank™",
+      "service": "premium",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10015971"
+    },
+    {
+      "id": "concept:10012314",
+      "title": "Tetris® Forever",
+      "service": "premium",
+      "kind": "added",
+      "date": "2026-12-16T14:54:15.172Z",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10012314"
+    },
     {
       "id": "concept:10007451",
       "title": "Amnesia: The Bunker",
@@ -15717,5 +15879,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-15T23:52:23.906Z"
+  "lastAttemptAt": "2026-12-16T14:54:15.172Z"
 }
