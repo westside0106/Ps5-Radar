@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-16T03:07:36.755Z",
+  "checkedAt": "2026-12-16T18:08:05.197Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 1411,
+    "count": 1407,
     "views": {
       "deals": {
-        "expected": 714,
-        "observed": 714,
-        "count": 714,
+        "expected": 715,
+        "observed": 715,
+        "count": 715,
         "complete": true,
         "attempts": 1
       },
@@ -31,9 +31,9 @@
         "attempts": 2
       },
       "gamepass-ultimate": {
-        "expected": 703,
-        "observed": 702,
-        "count": 702,
+        "expected": 697,
+        "observed": 696,
+        "count": 696,
         "complete": false,
         "attempts": 2
       },
@@ -46,8 +46,8 @@
       },
       "ubisoft-plus": {
         "expected": 117,
-        "observed": 113,
-        "count": 113,
+        "observed": 112,
+        "count": 112,
         "complete": false,
         "attempts": 2
       }
@@ -55,14 +55,14 @@
     "errors": [
       "gamepass-essential: keine bestaetigte Quelle (Durchlauf 1: gamepass-essential: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: gamepass-essential: keine bestaetigte Anzahl und keine Filterkarten)",
       "gamepass-premium: keine bestaetigte Quelle (Durchlauf 1: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten)",
-      "gamepass-ultimate: 702/703 eindeutig belegt, Durchlauf 1: 702/703 eindeutige IDs; Durchlauf 2: 702/703 eindeutige IDs",
+      "gamepass-ultimate: 696/697 eindeutig belegt, Durchlauf 1: 696/697 eindeutige IDs; Durchlauf 2: 696/697 eindeutige IDs",
       "ea-play: keine bestaetigte Quelle (Durchlauf 1: ea-play: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: ea-play: keine bestaetigte Anzahl und keine Filterkarten)",
-      "ubisoft-plus: 113/117 eindeutig belegt, Durchlauf 1: 113/117 eindeutige IDs; Durchlauf 2: 113/117 eindeutige IDs",
+      "ubisoft-plus: 112/117 eindeutig belegt, Durchlauf 1: 112/117 eindeutige IDs; Durchlauf 2: 112/117 eindeutige IDs",
       "gamepass-essential: 0/? Karten gesehen",
       "gamepass-premium: 0/? Karten gesehen",
-      "gamepass-ultimate: 702/703 Karten gesehen",
+      "gamepass-ultimate: 696/697 Karten gesehen",
       "ea-play: 0/? Karten gesehen",
-      "ubisoft-plus: 113/117 Karten gesehen"
+      "ubisoft-plus: 112/117 Karten gesehen"
     ]
   },
   "evidence": [
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-16T03:07:36.755Z",
+      "observedAt": "2026-12-16T18:08:05.197Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-16T03:07:36.755Z",
+      "observedAt": "2026-12-16T18:08:05.197Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-16T03:07:36.755Z",
+      "observedAt": "2026-12-16T18:08:05.197Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -234,9 +234,7 @@
         "Familie & Kinder",
         "Simulation"
       ],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
+      "services": []
     },
     {
       "key": "xbox:product:9nb9dvk9hxvf",
@@ -4072,22 +4070,6 @@
         "Strategiespiele"
       ],
       "services": []
-    },
-    {
-      "key": "xbox:product:9nkhkbqjssc3",
-      "id": "9nkhkbqjssc3",
-      "title": "Clone Drone in the Danger Zone",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/clone-drone-in-the-danger-zone/9nkhkbqjssc3",
-      "cover": "https://store-images.s-microsoft.com/image/apps.10871.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.673f1bce-d5ef-4702-ab43-747ff9ed44c2?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1999,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
     },
     {
       "key": "xbox:product:9p8v7hr160b4",
@@ -8133,22 +8115,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bpx2dbjs60sq",
-      "id": "bpx2dbjs60sq",
-      "title": "FLOTTENMANÖVER",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/flottenmanover/bpx2dbjs60sq",
-      "cover": "https://store-images.s-microsoft.com/image/apps.13013.68190763503362257.7b91f0f7-106b-4f3c-ad9e-a0f35fc5836b.c43cb917-8b66-4fbe-a8f8-fa480770b322?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1499,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "ubisoft-plus:ubisoft-plus"
-      ]
-    },
-    {
       "key": "xbox:product:9mxh94tr28bj",
       "id": "9mxh94tr28bj",
       "title": "Fool's Pub",
@@ -8247,28 +8213,6 @@
       "priceMinor": null,
       "regularPriceMinor": null,
       "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
-      "key": "xbox:product:9nvc9kwjvlt0",
-      "id": "9nvc9kwjvlt0",
-      "title": "For The King II",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/for-the-king-ii/9nvc9kwjvlt0",
-      "cover": "https://store-images.s-microsoft.com/image/apps.14890.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.47232528-8957-4bd1-b81b-ab3fa4286f1e?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 2499,
-      "regularPriceMinor": null,
-      "genres": [
-        "Action & Abenteuer",
-        "Familie & Kinder",
-        "Karte & Brett",
-        "Rollenspiele",
-        "Strategiespiele"
-      ],
       "services": [
         "xbox-game-pass:ultimate"
       ]
@@ -12118,22 +12062,6 @@
       ]
     },
     {
-      "key": "xbox:product:9n3f1lw9hc6c",
-      "id": "9n3f1lw9hc6c",
-      "title": "Lost Records: Bloom & Rage",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/lost-records-bloom-rage/9n3f1lw9hc6c",
-      "cover": "https://store-images.s-microsoft.com/image/apps.13968.13933652051346116.c13bbe67-324e-411f-a97e-18de58664521.1bff10ae-7b34-4730-afc4-f62705e4bf54?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 3999,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:9mvsq629t2s8",
       "id": "9mvsq629t2s8",
       "title": "Luma Island",
@@ -13767,9 +13695,7 @@
         "Rollenspiele",
         "Strategiespiele"
       ],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
+      "services": []
     },
     {
       "key": "xbox:product:9njc29jg70lm",
@@ -15679,7 +15605,7 @@
       "id": "9nkv34xdw014",
       "title": "Palworld",
       "storeUrl": "https://www.xbox.com/de-DE/games/store/palworld/9nkv34xdw014",
-      "cover": "https://store-images.s-microsoft.com/image/apps.45491.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.d4615c02-237f-4ec6-8ec6-a84aaeed586f?q=90&w=177&h=177",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30111.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.5fdce5d0-1a1e-4091-afbf-3756842ccb72?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
@@ -16050,6 +15976,23 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
+    },
+    {
+      "key": "xbox:product:9nglzwq19snf",
+      "id": "9nglzwq19snf",
+      "title": "Pipe Dream Xbox Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/pipe-dream-xbox-edition/9nglzwq19snf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.49691.13643214490538730.fcb9f86f-810e-4960-95e8-4c66010f1736.7236eeba-a64d-46bb-9787-a75c5775de6c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 174,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Platformer",
+        "Rätsel & Wissen"
+      ],
+      "services": []
     },
     {
       "key": "xbox:product:9nz9vvz462qq",
@@ -16767,22 +16710,6 @@
       "regularPriceMinor": 1299,
       "genres": [
         "Kampfspiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pk1flw92xmw",
-      "id": "9pk1flw92xmw",
-      "title": "Railway Islands - Reloaded",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/railway-islands-reloaded/9pk1flw92xmw",
-      "cover": "https://store-images.s-microsoft.com/image/apps.11422.14275877480594050.61982391-f86d-4486-921d-924a7e176df9.fd0b559a-2218-4549-84f7-c5a3f2e57b57?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 335,
-      "regularPriceMinor": 419,
-      "genres": [
-        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -18607,6 +18534,23 @@
       ]
     },
     {
+      "key": "xbox:product:9pm3k0flkvrh",
+      "id": "9pm3k0flkvrh",
+      "title": "Skeljump",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/skeljump/9pm3k0flkvrh",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28025.14305492853916742.3754b52e-0354-44d6-ad4c-257fe1624d52.4c376441-d043-4cdf-b5d5-827694270842?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 174,
+      "regularPriceMinor": 499,
+      "genres": [
+        "Platformer",
+        "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bxf9vwkcd6qw",
       "id": "bxf9vwkcd6qw",
       "title": "Skull and Bones",
@@ -20046,25 +19990,6 @@
         "Rollenspiele"
       ],
       "services": []
-    },
-    {
-      "key": "xbox:product:9nblhdb0wlhz",
-      "id": "9nblhdb0wlhz",
-      "title": "Symphonia 𝄞",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/symphonia/9nblhdb0wlhz",
-      "cover": "https://store-images.s-microsoft.com/image/apps.54453.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.c3ebb712-d1b3-4d98-a99e-3050105ae720?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1999,
-      "regularPriceMinor": null,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer"
-      ],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
     },
     {
       "key": "xbox:product:9nmr80xtb47h",
