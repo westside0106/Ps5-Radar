@@ -1,8 +1,23 @@
 {
-  "checkedAt": "2026-12-16T18:00:06.831Z",
+  "checkedAt": "2026-12-17T14:25:05.744Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
+      {
+        "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
+        "link": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
+        "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000"
+      },
+      {
+        "title": "Escape the Backrooms: Afterparty Update ab sofort live",
+        "link": "https://blog.de.playstation.com/2026/12/17/escape-the-backrooms-afterparty-update-ab-sofort-live/",
+        "pubDate": "Thu, 17 Dec 2026 12:38:21 +0000"
+      },
+      {
+        "title": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
+        "link": "https://blog.de.playstation.com/2026/12/17/mega-man-dual-override-erscheint-am-23-april-2027-fuer-ps5/",
+        "pubDate": "Thu, 17 Dec 2026 09:15:40 +0000"
+      },
       {
         "title": "Festtagsgrüße 2026 vom PlayStation Blog und Freunden",
         "link": "https://blog.de.playstation.com/2026/12/16/festtagsgruesse-2026-vom-playstation-blog-und-freunden/",
@@ -37,35 +52,32 @@
         "title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
         "link": "https://blog.de.playstation.com/2026/12/14/salt-and-sacrilege-angekuendigt-erscheint-2027-fuer-ps5/",
         "pubDate": "Mon, 14 Dec 2026 14:48:12 +0000"
-      },
-      {
-        "title": "7 Indie-Spiele 2026, die das PlayStation-Team begeisterten",
-        "link": "https://blog.de.playstation.com/2026/12/14/7-indie-spiele-2026-die-das-playstation-team-begeisterten/",
-        "pubDate": "Mon, 14 Dec 2026 14:39:20 +0000"
-      },
-      {
-        "title": "PBA Pro Bowling 2027 schlägt ab 17. Dezember für PS5 ein",
-        "link": "https://blog.de.playstation.com/2026/12/14/pba-pro-bowling-2027-schlaegt-ab-17-dezember-fuer-ps5-ein/",
-        "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000"
-      },
-      {
-        "title": "Die Musik von Until Dawn 2: Komponist enthüllt, Soundtrack im Detail",
-        "link": "https://blog.de.playstation.com/2026/12/14/die-musik-von-until-dawn-2-komponist-enthuellt-soundtrack-im-detail/",
-        "pubDate": "Mon, 14 Dec 2026 11:39:34 +0000"
       }
     ],
     "newPosts": [
       {
-        "title": "Festtagsgrüße 2026 vom PlayStation Blog und Freunden",
-        "link": "https://blog.de.playstation.com/2026/12/16/festtagsgruesse-2026-vom-playstation-blog-und-freunden/",
-        "pubDate": "Wed, 16 Dec 2026 12:39:36 +0000",
+        "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
+        "link": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
+        "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
         "category": "news"
+      },
+      {
+        "title": "Escape the Backrooms: Afterparty Update ab sofort live",
+        "link": "https://blog.de.playstation.com/2026/12/17/escape-the-backrooms-afterparty-update-ab-sofort-live/",
+        "pubDate": "Thu, 17 Dec 2026 12:38:21 +0000",
+        "category": "news"
+      },
+      {
+        "title": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
+        "link": "https://blog.de.playstation.com/2026/12/17/mega-man-dual-override-erscheint-am-23-april-2027-fuer-ps5/",
+        "pubDate": "Thu, 17 Dec 2026 09:15:40 +0000",
+        "category": "release"
       }
     ]
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 204132,
+    "bytes": 204133,
     "schedule": [
       {
         "date": "03.09.",
@@ -116,7 +128,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 182181,
+    "bytes": 182231,
     "updated": true,
     "parsed": {
       "games": [
@@ -137,7 +149,7 @@
       "label": null
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-16T18:00:32.614Z",
+      "checkedAt": "2026-12-17T14:25:37.868Z",
       "parsed": 3,
       "accepted": [
         "Dead Island 2",
@@ -149,12 +161,12 @@
   },
   "psPlusWhatsNew": {
     "ok": true,
-    "bytes": 687760
+    "bytes": 686767
   },
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 410210,
+    "bytes": 410353,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -167,7 +179,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173363,
+    "bytes": 173368,
     "updated": true,
     "parsed": {
       "price": "7,99 €",
