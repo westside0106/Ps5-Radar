@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T14:54:15.172Z",
+  "checkedAt": "2026-12-17T10:35:48.632Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-16T14:54:15.172Z"
+      "checkedAt": "2026-12-17T10:35:48.632Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 446,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-16T14:54:15.172Z"
+      "checkedAt": "2026-12-17T10:35:48.632Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 175,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-16T14:54:15.172Z"
+      "checkedAt": "2026-12-17T10:35:48.632Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-16T14:54:15.172Z"
+      "checkedAt": "2026-12-17T10:35:48.632Z"
     }
   },
   "games": [
@@ -4299,7 +4299,7 @@
       "id": "concept:227139",
       "title": "Human: Fall Flat PS4 & PS5",
       "storeUrl": "https://store.playstation.com/de-de/concept/227139",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2414/cee9b1f4c4e68b0a6a0579eec34888a69a1082194b109a42.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0313/2e6cd70c22fac68b8ac602ea7f44b4bf1d5f79007d7a1ae2.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -8191,7 +8191,7 @@
       "id": "concept:10002313",
       "title": "The Crew Motorfest Cross-Gen Bundle",
       "storeUrl": "https://store.playstation.com/de-de/concept/10002313",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2315/607d9ed1ac762c9de33ef73fd09b3431d0b96ef4985ac2fb.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2217/aff7ae0da202d816a5761fd4ce865085320052f46223c770.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -15115,7 +15115,7 @@
       "id": "concept:10002684",
       "title": "ASTRO BOT",
       "storeUrl": "https://store.playstation.com/de-de/concept/10002684",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
       "platforms": [
         "PS5"
       ],
@@ -15125,13 +15125,14 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10008191",
       "title": "DYNASTY WARRIORS: ORIGINS",
       "storeUrl": "https://store.playstation.com/de-de/concept/10008191",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/3101/2ba9c1b910e2d5544ffa9d2dc648bf5c16008e4244e4b5f2.png",
       "platforms": [
         "PS5"
       ],
@@ -15141,13 +15142,14 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10014603",
       "title": "LEGO® Party!",
       "storeUrl": "https://store.playstation.com/de-de/concept/10014603",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -15158,13 +15160,14 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10012545",
       "title": "MARVEL Cosmic Invasion",
       "storeUrl": "https://store.playstation.com/de-de/concept/10012545",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -15175,13 +15178,14 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10000606",
       "title": "Mass Effect™ Legendary Edition",
       "storeUrl": "https://store.playstation.com/de-de/concept/10000606",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202101/2517/xK2b8gY5A5oyYlc1pnUUVEm5.png",
       "platforms": [
         "PS4"
       ],
@@ -15189,7 +15193,8 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10015971",
@@ -15206,13 +15211,14 @@
       "services": [
         "premium"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": null
     },
     {
       "id": "concept:10010195",
       "title": "Tales of the Shire: A The Lord of The Rings™ Game",
       "storeUrl": "https://store.playstation.com/de-de/concept/10010195",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1510/a9ac2d9a816ad6af0df3b0fc8d3c9196e8343a7d1514c40e.png",
       "platforms": [
         "PS5"
       ],
@@ -15223,7 +15229,8 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10012314",
@@ -15241,13 +15248,14 @@
       "services": [
         "premium"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10008217",
       "title": "The Alters",
       "storeUrl": "https://store.playstation.com/de-de/concept/10008217",
-      "image": null,
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2515/ed6ddbde049f0d584a91e8a55720f780c1fee09fd73ad210.png",
       "platforms": [
         "PS5"
       ],
@@ -15257,7 +15265,8 @@
       "services": [
         "extra"
       ],
-      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/"
+      "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
+      "imageSource": "PlayStation"
     }
   ],
   "errors": [],
@@ -15879,5 +15888,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-16T14:54:15.172Z"
+  "lastAttemptAt": "2026-12-17T10:35:48.632Z"
 }
