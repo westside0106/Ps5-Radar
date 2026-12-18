@@ -1,8 +1,8 @@
 {
-  "date": "17.12.2026",
-  "edition": "AUSGABE #077",
-  "newHeadline": "3 NEUE PLAYSTATION-MELDUNGEN",
-  "newCount": "17.12 · LIVE",
+  "date": "18.12.2026",
+  "edition": "AUSGABE #078",
+  "newHeadline": "1 NEUE PLAYSTATION-MELDUNG",
+  "newCount": "18.12 · LIVE",
   "leadTitle": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
   "leadDate": "17.12.2026",
   "leadMeta": "Entdeckt neue Details zu Mega Man: Dual Override und startet mit uns in die „Road to 40th“!",
@@ -13,11 +13,11 @@
   "secondary1Meta": "Erfahrt, wie Square Glade mit Meet the Locals neues Leben ins größte Outbound-Update bringt.",
   "secondary1Price": null,
   "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/8ad5453d1e476a9406ae7714dc75202e23193c9e.jpg",
-  "secondary2Title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
-  "secondary2Date": "14.12.2026",
-  "secondary2Meta": "Erfahrt, wie Salt and Sacrilege für zwei Jahrzehnte Spieleentwicklung steht und zu den Wurzeln von Salt and Sanctuary zurückkehrt.",
+  "secondary2Title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
+  "secondary2Date": "17.12.2026",
+  "secondary2Meta": "Erfahrt, wie die PS5 Hitze, Kälte, Staub, Stürze, Vibrationen und statische Entladungen übersteht, bevor sie bei euch landet.",
   "secondary2Price": null,
-  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-1.jpg",
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image_.png",
   "psplusLabel": "DEZEMBER 2026",
   "psplusTitle": "Aktuelle-Spiele sind live",
   "psplusText": "Verfügbar bis 30.11.",
@@ -47,7 +47,7 @@
   "deals": [],
   "releases": [],
   "quickItems": [
-    "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird"
+    "PS Blog Spiel des Jahres 2026: Das sind die Gewinner"
   ],
   "leavingTitle": "Kein aktives Angebotsende",
   "leavingText": "Der Radar wartet auf die nächste verifizierte PlayStation-Store-Aktion.",
@@ -65,17 +65,11 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 17.12.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 18.12.2026 · 9/9 Quellen · 1 Warnung(en)",
   "sourceAlerts": [
     {
-      "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
-      "url": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
-      "source": "PlayStation Blog DE",
-      "category": "news"
-    },
-    {
-      "title": "Escape the Backrooms: Afterparty Update ab sofort live",
-      "url": "https://blog.de.playstation.com/2026/12/17/escape-the-backrooms-afterparty-update-ab-sofort-live/",
+      "title": "PS Blog Spiel des Jahres 2026: Das sind die Gewinner",
+      "url": "https://blog.de.playstation.com/2026/12/18/ps-blog-spiel-des-jahres-2026-das-sind-die-gewinner/",
       "source": "PlayStation Blog DE",
       "category": "news"
     },
@@ -90,34 +84,22 @@
       "type": "editorial"
     },
     {
-      "title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
-      "url": "https://blog.de.playstation.com/2026/12/14/salt-and-sacrilege-angekuendigt-erscheint-2027-fuer-ps5/",
+      "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
+      "url": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
       "type": "editorial"
     }
   ],
   "editorial": [
     {
-      "title": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
-      "url": "https://blog.de.playstation.com/2026/12/17/mega-man-dual-override-erscheint-am-23-april-2027-fuer-ps5/",
-      "category": "release",
-      "score": 115
-    },
-    {
-      "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
-      "url": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
+      "title": "PS Blog Spiel des Jahres 2026: Das sind die Gewinner",
+      "url": "https://blog.de.playstation.com/2026/12/18/ps-blog-spiel-des-jahres-2026-das-sind-die-gewinner/",
       "category": "news",
-      "score": 65
-    },
-    {
-      "title": "Escape the Backrooms: Afterparty Update ab sofort live",
-      "url": "https://blog.de.playstation.com/2026/12/17/escape-the-backrooms-afterparty-update-ab-sofort-live/",
-      "category": "news",
-      "score": 53
+      "score": 50
     }
   ],
   "health": {
     "status": "warning",
-    "checkedAt": "2026-12-17T14:25:48.485Z",
+    "checkedAt": "2026-12-18T13:57:40.910Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -131,10 +113,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-17T14:25:05.744Z"
+    "lastSuccessfulCheck": "2026-12-18T13:57:14.784Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-17T14:25:48.485Z",
+    "checkedAt": "2026-12-18T13:57:40.910Z",
     "errors": [
       "Automation: PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
     ],
@@ -180,7 +162,7 @@
   "gameDetails": {
     "Mega Man: Dual Override erscheint am 23. April 2027 für PS5": {},
     "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar": {},
-    "Salt and Sacrilege angekündigt, erscheint 2027 für PS5": {},
+    "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird": {},
     "Dead Island 2": {
       "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
       "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
@@ -216,7 +198,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-17T14:25:33.360Z",
+    "checkedAt": "2026-12-18T13:57:25.295Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -269,7 +251,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-17T14:25:32.930Z",
+    "checkedAt": "2026-12-18T13:57:24.855Z",
     "month": "Dezember",
     "year": 2026,
     "notes": [
@@ -277,7 +259,7 @@
     ]
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-17T14:25:33.021Z",
+    "checkedAt": "2026-12-18T13:57:24.953Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -290,7 +272,7 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-17T14:25:37.482Z",
+    "checkedAt": "2026-12-18T13:57:29.475Z",
     "verified": 2,
     "missing": [
       "Tomb Raider IV – VI Remastered"
@@ -302,8 +284,8 @@
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-17T14:25:26.386Z",
-    "date": "17.12.2026",
+    "checkedAt": "2026-12-18T13:57:22.942Z",
+    "date": "18.12.2026",
     "maxAgeDays": 21,
     "selected": [
       {
@@ -319,18 +301,18 @@
         "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/8ad5453d1e476a9406ae7714dc75202e23193c9e.jpg"
       },
       {
-        "title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
-        "date": "14.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/14/salt-and-sacrilege-angekuendigt-erscheint-2027-fuer-ps5/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-1.jpg"
+        "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
+        "date": "17.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image_.png"
       }
     ]
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-17T14:25:37.868Z",
-    "berlinDate": "2026-12-17",
-    "newPostsToday": 3,
+    "checkedAt": "2026-12-18T13:57:29.865Z",
+    "berlinDate": "2026-12-18",
+    "newPostsToday": 1,
     "staleRelativeCopyFixed": 0,
     "errors": [],
     "warnings": [

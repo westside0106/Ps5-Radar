@@ -1,8 +1,13 @@
 {
-  "checkedAt": "2026-12-17T14:25:05.744Z",
+  "checkedAt": "2026-12-18T13:57:14.784Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
+      {
+        "title": "PS Blog Spiel des Jahres 2026: Das sind die Gewinner",
+        "link": "https://blog.de.playstation.com/2026/12/18/ps-blog-spiel-des-jahres-2026-das-sind-die-gewinner/",
+        "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000"
+      },
       {
         "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
         "link": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
@@ -47,37 +52,20 @@
         "title": "A.O.T. 3: Attack on Titan von der ersten bis zur letzten Mauer",
         "link": "https://blog.de.playstation.com/2026/12/14/a-o-t-3-attack-on-titan-von-der-ersten-bis-zur-letzten-mauer/",
         "pubDate": "Mon, 14 Dec 2026 14:57:33 +0000"
-      },
-      {
-        "title": "Salt and Sacrilege angekündigt, erscheint 2027 für PS5",
-        "link": "https://blog.de.playstation.com/2026/12/14/salt-and-sacrilege-angekuendigt-erscheint-2027-fuer-ps5/",
-        "pubDate": "Mon, 14 Dec 2026 14:48:12 +0000"
       }
     ],
     "newPosts": [
       {
-        "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
-        "link": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
-        "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+        "title": "PS Blog Spiel des Jahres 2026: Das sind die Gewinner",
+        "link": "https://blog.de.playstation.com/2026/12/18/ps-blog-spiel-des-jahres-2026-das-sind-die-gewinner/",
+        "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000",
         "category": "news"
-      },
-      {
-        "title": "Escape the Backrooms: Afterparty Update ab sofort live",
-        "link": "https://blog.de.playstation.com/2026/12/17/escape-the-backrooms-afterparty-update-ab-sofort-live/",
-        "pubDate": "Thu, 17 Dec 2026 12:38:21 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
-        "link": "https://blog.de.playstation.com/2026/12/17/mega-man-dual-override-erscheint-am-23-april-2027-fuer-ps5/",
-        "pubDate": "Thu, 17 Dec 2026 09:15:40 +0000",
-        "category": "release"
       }
     ]
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 204133,
+    "bytes": 203273,
     "schedule": [
       {
         "date": "03.09.",
@@ -128,7 +116,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 182231,
+    "bytes": 181322,
     "updated": true,
     "parsed": {
       "games": [
@@ -149,7 +137,7 @@
       "label": null
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-17T14:25:37.868Z",
+      "checkedAt": "2026-12-18T13:57:29.865Z",
       "parsed": 3,
       "accepted": [
         "Dead Island 2",
@@ -161,12 +149,12 @@
   },
   "psPlusWhatsNew": {
     "ok": true,
-    "bytes": 686767
+    "bytes": 684729
   },
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 410353,
+    "bytes": 410179,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -179,7 +167,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173368,
+    "bytes": 173362,
     "updated": true,
     "parsed": {
       "price": "7,99 €",
@@ -213,9 +201,7 @@
       "parsed": {
         "prices": [
           "79,99 €",
-          "19,99 €",
-          "99,99 €",
-          "99 €"
+          "15,99 €"
         ],
         "discounts": [
           "-80 %"
@@ -228,15 +214,14 @@
       "updated": false,
       "parsed": {
         "prices": [
+          "19,99 €",
           "49,99 €",
           "99,99 €",
-          "5 €"
+          "5 €",
+          "19 €"
         ],
         "discounts": [
-          "-85 %",
-          "-8 %",
-          "-3 %",
-          "-1 %"
+          "-60 %"
         ]
       }
     }
