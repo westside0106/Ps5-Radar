@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T10:35:48.632Z",
+  "checkedAt": "2026-12-19T09:39:48.162Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-17T10:35:48.632Z"
+      "checkedAt": "2026-12-19T09:39:48.162Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 446,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-17T10:35:48.632Z"
+      "checkedAt": "2026-12-19T09:39:48.162Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 175,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-17T10:35:48.632Z"
+      "checkedAt": "2026-12-19T09:39:48.162Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-17T10:35:48.632Z"
+      "checkedAt": "2026-12-19T09:39:48.162Z"
     }
   },
   "games": [
@@ -862,7 +862,7 @@
       "id": "concept:234630",
       "title": "ASTRONEER",
       "storeUrl": "https://store.playstation.com/de-de/concept/234630",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/2101/0367df8de23c764cf34cb0295eedf887da7e751f9ab5a2fd.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1618/31321e6a70e76a1ad0071f869211b722467c7c953ed4bba5.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -2026,7 +2026,7 @@
     },
     {
       "id": "concept:10010232",
-      "title": "CONSCRIPT",
+      "title": "CONSCRIPT: Director's Cut",
       "storeUrl": "https://store.playstation.com/de-de/concept/10010232",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2010/e0a5d7a111689a405c31627d2a88e098bff5be7d1b2547f7.png",
       "platforms": [
@@ -15212,7 +15212,7 @@
         "premium"
       ],
       "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
-      "imageSource": null
+      "imageSource": "PlayStation"
     },
     {
       "id": "concept:10010195",
@@ -15888,5 +15888,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-17T10:35:48.632Z"
+  "lastAttemptAt": "2026-12-19T09:39:48.162Z"
 }
