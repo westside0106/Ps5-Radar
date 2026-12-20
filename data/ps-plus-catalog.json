@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T09:39:48.162Z",
+  "checkedAt": "2026-12-20T09:45:37.079Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-19T09:39:48.162Z"
+      "checkedAt": "2026-12-20T09:45:37.079Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 446,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-19T09:39:48.162Z"
+      "checkedAt": "2026-12-20T09:45:37.079Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 175,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-19T09:39:48.162Z"
+      "checkedAt": "2026-12-20T09:45:37.079Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-19T09:39:48.162Z"
+      "checkedAt": "2026-12-20T09:45:37.079Z"
     }
   },
   "games": [
@@ -1417,8 +1417,7 @@
       ],
       "genres": [
         "Action",
-        "Arcade",
-        "Kampfspiel"
+        "Arcade"
       ],
       "services": [
         "extra"
@@ -1839,8 +1838,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Kampfspiel"
+        "Action"
       ],
       "services": [
         "extra"
@@ -3716,8 +3714,7 @@
         "PS4"
       ],
       "genres": [
-        "Action",
-        "Kampfspiel"
+        "Action"
       ],
       "services": [
         "extra",
@@ -3948,7 +3945,6 @@
       ],
       "genres": [
         "Action",
-        "Kampfspiel",
         "Party"
       ],
       "services": [
@@ -5622,8 +5618,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Kampfspiel"
+        "Action"
       ],
       "services": [
         "extra"
@@ -6833,8 +6828,7 @@
       ],
       "genres": [
         "Action",
-        "Adventure",
-        "Kampfspiel"
+        "Adventure"
       ],
       "services": [
         "extra"
@@ -7501,8 +7495,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Kampfspiel"
+        "Action"
       ],
       "services": [
         "extra"
@@ -8191,7 +8184,7 @@
       "id": "concept:10002313",
       "title": "The Crew Motorfest Cross-Gen Bundle",
       "storeUrl": "https://store.playstation.com/de-de/concept/10002313",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202411/2217/aff7ae0da202d816a5761fd4ce865085320052f46223c770.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2315/607d9ed1ac762c9de33ef73fd09b3431d0b96ef4985ac2fb.png",
       "platforms": [
         "PS4",
         "PS5"
@@ -11836,8 +11829,7 @@
       ],
       "genres": [
         "Action",
-        "Arcade",
-        "Kampfspiel"
+        "Arcade"
       ],
       "services": [
         "premium"
@@ -15084,8 +15076,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Kampfspiel"
+        "Action"
       ],
       "services": [
         "essential"
@@ -15269,7 +15260,9 @@
       "imageSource": "PlayStation"
     }
   ],
-  "errors": [],
+  "errors": [
+    "genres Kampfspiel: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('.plus-results a[class*=\"card_link\"]').first() to be visible\n"
+  ],
   "changes": [
     {
       "id": "concept:10002684",
@@ -15888,5 +15881,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-19T09:39:48.162Z"
+  "lastAttemptAt": "2026-12-20T09:45:37.079Z"
 }
