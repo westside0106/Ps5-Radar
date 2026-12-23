@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-22T15:14:28.128Z",
+  "checkedAt": "2026-12-23T15:07:12.475Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 3724,
+    "count": 3730,
     "views": {
       "deals": {
-        "expected": 3337,
-        "observed": 3337,
-        "count": 3337,
+        "expected": 3343,
+        "observed": 3343,
+        "count": 3343,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-22T15:14:28.128Z",
+      "observedAt": "2026-12-23T15:07:12.475Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-22T15:14:28.128Z",
+      "observedAt": "2026-12-23T15:07:12.475Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-22T15:14:28.128Z",
+      "observedAt": "2026-12-23T15:07:12.475Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -22672,6 +22672,150 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nlx3gww0hf1",
+      "id": "9nlx3gww0hf1",
+      "title": "Fuga: Melodies of Steel",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel/9nlx3gww0hf1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41808.13703325884761588.f33ea47b-9cce-415c-a23e-066944821a2c.298c2f09-26eb-4529-a16c-e7b3c50c3def?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1999,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nvbmf0bjbdm",
+      "id": "9nvbmf0bjbdm",
+      "title": "Fuga: Melodies of Steel - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-deluxe-edition/9nvbmf0bjbdm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.44554.14401678309001700.b60a33ad-88b8-419e-b8f7-c4ac29233ecf.922ec411-d04c-42e3-a07b-bdd30a65e0c4?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2999,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mvzlqnxjqfr",
+      "id": "9mvzlqnxjqfr",
+      "title": "Fuga: Melodies of Steel - Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-ultimate-edition/9mvzlqnxjqfr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64681.13849488863646290.b9e04c48-e6c6-4528-b711-821fe6f2528d.275065d0-f18a-4601-99a0-122df9c0fa82?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3499,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pcrfvgcrff6",
+      "id": "9pcrfvgcrff6",
+      "title": "Fuga: Melodies of Steel 1 & 2 - Doppelpack",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-1-2-doppelpack/9pcrfvgcrff6",
+      "cover": "https://store-images.s-microsoft.com/image/apps.65051.14168771948636575.df72a48d-034e-40bb-a883-abda0fbc2b87.613baf29-4044-4c54-b1ba-71a500d33f49?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3749,
+      "regularPriceMinor": 7499,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p5ck72457wf",
+      "id": "9p5ck72457wf",
+      "title": "Fuga: Melodies of Steel 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-2/9p5ck72457wf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.14411.14571747967250444.afc852d2-9a1a-4d6e-9deb-9fbe1b6fca02.aac1daae-b575-4d19-b9fc-c3156146d965?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1999,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pb498r5x9b7",
+      "id": "9pb498r5x9b7",
+      "title": "Fuga: Melodies of Steel 2 - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-2-deluxe-edition/9pb498r5x9b7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.27098.14130619231346560.99352f4a-a078-4ab0-b2f2-a3159ba7ae67.f05f2edd-dfb6-4ac0-a07e-ce2e4760ddde?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2999,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pgw3c3snxpr",
+      "id": "9pgw3c3snxpr",
+      "title": "Fuga: Melodies of Steel 2 - Ultimate Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-2-ultimate-edition/9pgw3c3snxpr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.32289.14247964073744602.07925b3b-ca57-486a-82a7-53243a38a778.5b12942d-2206-4ffc-9ca5-e903682cff3c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3499,
+      "regularPriceMinor": 6999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p8n8gd48wm4",
+      "id": "9p8n8gd48wm4",
+      "title": "Fuga: Melodies of Steel 3",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-3/9p8n8gd48wm4",
+      "cover": "https://store-images.s-microsoft.com/image/apps.31268.14084703251760717.7efc452c-e47e-48af-920e-54cdcd851c0b.64cea414-6bc4-4869-968e-7fd169ef0942?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2399,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nwfrr5n94ps",
+      "id": "9nwfrr5n94ps",
+      "title": "Fuga: Melodies of Steel 3 - Deluxe Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fuga-melodies-of-steel-3-deluxe-edition/9nwfrr5n94ps",
+      "cover": "https://store-images.s-microsoft.com/image/apps.23561.14450369522488529.7cda70d2-ef36-4ac7-baac-42d4ed3a0a2d.cab05e49-25ec-42f9-95d5-7901d8e04660?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 3599,
+      "regularPriceMinor": 5999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pmk4jsxl2k8",
       "id": "9pmk4jsxl2k8",
       "title": "Full Metal Sergeant",
@@ -26385,22 +26529,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9nn82nh949d5",
-      "id": "9nn82nh949d5",
-      "title": "HITMAN World of Assassination",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/hitman-world-of-assassination/9nn82nh949d5",
-      "cover": "https://store-images.s-microsoft.com/image/apps.9829.13747708785346246.6bc8ee0e-b88d-481b-8546-cb51e9b091ef.7053a95c-566e-4b5d-91ee-d020b721a518?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 2799,
-      "regularPriceMinor": 6999,
-      "genres": [
-        "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9mtbw414kk0j",
       "id": "9mtbw414kk0j",
       "title": "HITMAN World of Assassination Deluxe Pack",
@@ -26411,6 +26539,22 @@
       ],
       "priceMinor": 2099,
       "regularPriceMinor": 2999,
+      "genres": [
+        "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nn82nh949d5",
+      "id": "9nn82nh949d5",
+      "title": "HITMAN World of Assassination Part One",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/hitman-world-of-assassination-part-one/9nn82nh949d5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.52984.14019164979756853.69766f42-12d3-454c-8721-1313c9da7890.bf7de590-856b-4407-ab7e-6b5e9154498e?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2799,
+      "regularPriceMinor": 6999,
       "genres": [
         "Action & Abenteuer"
       ],
@@ -30599,22 +30743,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bzp3r43f8dnh",
-      "id": "bzp3r43f8dnh",
-      "title": "LEGO® Die Unglaublichen",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/lego-die-unglaublichen/bzp3r43f8dnh",
-      "cover": "https://store-images.s-microsoft.com/image/apps.43753.63814564947568672.1380b0de-7e85-4ee9-a156-948bc47549ea.9cc7c70b-c139-474a-99a4-707dd51f070e?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 599,
-      "regularPriceMinor": 5999,
-      "genres": [
-        "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:c3qj2z8q7hfr",
       "id": "c3qj2z8q7hfr",
       "title": "LEGO® Harry Potter™ Collection",
@@ -32751,23 +32879,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9pb32dkqkzdq",
-      "id": "9pb32dkqkzdq",
-      "title": "Marathon",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/marathon/9pb32dkqkzdq",
-      "cover": "https://store-images.s-microsoft.com/image/apps.17916.14127061896385485.5266b508-7ea5-41e0-9aa5-20f26ab2578e.eada85b0-974d-4830-880a-a7b319d8da33?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1999,
-      "regularPriceMinor": 3999,
-      "genres": [
-        "Action & Abenteuer",
-        "Shooter"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9n7rk2rc5fth",
       "id": "9n7rk2rc5fth",
       "title": "Marathon – Deluxe Edition",
@@ -34080,6 +34191,26 @@
       "genres": [
         "Action & Abenteuer",
         "Platformer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9mxc5p3ntxz7",
+      "id": "9mxc5p3ntxz7",
+      "title": "Merge Match March",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/merge-match-march/9mxc5p3ntxz7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.1753.13897259820674642.5871c9a5-212a-40de-bd3a-2cc3758dfc99.0cc9a011-1139-48ae-8f31-73f7d582fe74?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 799,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Action & Abenteuer",
+        "Familie & Kinder",
+        "Rätsel & Wissen",
+        "Rollenspiele",
+        "Simulation"
       ],
       "services": []
     },
@@ -38003,6 +38134,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pppj8fc21vq",
+      "id": "9pppj8fc21vq",
+      "title": "Nickelodeon Extreme Tennis: Next!",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/nickelodeon-extreme-tennis-next/9pppj8fc21vq",
+      "cover": "https://store-images.s-microsoft.com/image/apps.15580.14320372486163137.fe3bc041-288b-4a1f-b44c-ac617756df8d.ad485888-5df6-4511-95f2-fb202c4d194c?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1349,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Familie & Kinder",
+        "Sport"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9n9p148dwn6n",
       "id": "9n9p148dwn6n",
       "title": "Nickelodeon Kart Racers 2: Grand Prix",
@@ -40034,22 +40182,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9pbddbwwc6fj",
-      "id": "9pbddbwwc6fj",
-      "title": "Paket Simulator",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/paket-simulator/9pbddbwwc6fj",
-      "cover": "https://store-images.s-microsoft.com/image/apps.63016.14124959626173121.0daff960-d545-4e0a-ae9a-b5923c607be4.4a7f67c5-0f5b-4528-9393-9da9e4b3a0a6?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1439,
-      "regularPriceMinor": 1799,
-      "genres": [
-        "Simulation"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nct8vhjw6mm",
       "id": "9nct8vhjw6mm",
       "title": "Paket: Assassin's Creed Mirage & Assassin's Creed Valhalla",
@@ -41369,23 +41501,6 @@
         "Action & Abenteuer",
         "Simulation",
         "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9mw4g3gs8gws",
-      "id": "9mw4g3gs8gws",
-      "title": "Pizza Slice",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/pizza-slice/9mw4g3gs8gws",
-      "cover": "https://store-images.s-microsoft.com/image/apps.29985.13846618154552029.cd789032-eb0d-468b-927a-842e5ea0d346.bdda7cb0-0b3c-4e36-a28b-2db40366d7dd?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1239,
-      "regularPriceMinor": 1549,
-      "genres": [
-        "Familie & Kinder",
-        "Simulation"
       ],
       "services": []
     },
@@ -45232,23 +45347,6 @@
         "Rennen & Fliegen",
         "Shooter",
         "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nr0lsmj9xtx",
-      "id": "9nr0lsmj9xtx",
-      "title": "Roll in Paradise",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/roll-in-paradise/9nr0lsmj9xtx",
-      "cover": "https://store-images.s-microsoft.com/image/apps.46496.13763924412312373.a78c6634-f721-44a1-8233-879881e3a23b.779a85a7-5c3f-4f73-906c-265b1bf27b87?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 399,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer"
       ],
       "services": []
     },
@@ -60663,22 +60761,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bw9tffj50mkv",
-      "id": "bw9tffj50mkv",
-      "title": "Viva Piñata",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
-      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": null,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:bsxsl6wbj0v7",
       "id": "bsxsl6wbj0v7",
       "title": "Viva Piñata",
@@ -60688,6 +60770,22 @@
         "xbox-series"
       ],
       "priceMinor": 1499,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:bw9tffj50mkv",
+      "id": "bw9tffj50mkv",
+      "title": "Viva Piñata",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": null,
       "regularPriceMinor": null,
       "genres": [],
       "services": [
@@ -62901,7 +62999,7 @@
       "id": "9n11jm7f5cxk",
       "title": "World of Tanks: HEAT",
       "storeUrl": "https://www.xbox.com/de-DE/games/store/world-of-tanks-heat/9n11jm7f5cxk",
-      "cover": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7?q=90&w=177&h=177",
+      "cover": "https://store-images.s-microsoft.com/image/apps.51455.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.88d93ab9-5971-4eb5-beb6-0237faf83395?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
