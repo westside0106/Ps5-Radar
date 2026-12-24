@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-23T15:07:12.475Z",
+  "checkedAt": "2026-12-24T15:04:57.095Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 3730,
+    "count": 3729,
     "views": {
       "deals": {
-        "expected": 3343,
-        "observed": 3343,
-        "count": 3343,
+        "expected": 3342,
+        "observed": 3342,
+        "count": 3342,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-23T15:07:12.475Z",
+      "observedAt": "2026-12-24T15:04:57.095Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-23T15:07:12.475Z",
+      "observedAt": "2026-12-24T15:04:57.095Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-23T15:07:12.475Z",
+      "observedAt": "2026-12-24T15:04:57.095Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -15526,6 +15526,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9nqm8dw8t4qc",
+      "id": "9nqm8dw8t4qc",
+      "title": "Die in the Dungeon",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/die-in-the-dungeon/9nqm8dw8t4qc",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63523.13766764688425952.0615ce1b-9759-4f4f-b6f3-bb4f99f7af93.6f490e24-43d2-472b-b464-5e4dee05fa11?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1159,
+      "regularPriceMinor": 1449,
+      "genres": [
+        "Rollenspiele",
+        "Strategiespiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9phfgmhfjgnq",
       "id": "9phfgmhfjgnq",
       "title": "Die Siedler® - Neue Allianzen Deluxe Edition",
@@ -20041,24 +20058,6 @@
       "regularPriceMinor": 5999,
       "genres": [
         "Rollenspiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9n0102b834zm",
-      "id": "9n0102b834zm",
-      "title": "Fantasy Dash",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/fantasy-dash/9n0102b834zm",
-      "cover": "https://store-images.s-microsoft.com/image/apps.41183.13930478916829142.8e94b6e0-c43c-49e9-b395-29dfc4059f03.8942e5aa-c256-48a1-a57f-d8d9eaf27920?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 99,
-      "regularPriceMinor": 309,
-      "genres": [
-        "Action & Abenteuer",
-        "Rätsel & Wissen",
-        "Rennen & Fliegen"
       ],
       "services": []
     },
@@ -41907,23 +41906,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9nhhgh963cfp",
-      "id": "9nhhgh963cfp",
-      "title": "Polly The Warrior",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/polly-the-warrior/9nhhgh963cfp",
-      "cover": "https://store-images.s-microsoft.com/image/apps.8166.13625527767234248.185d416d-3de6-4321-b041-6fc6606c7051.3d156514-25f9-4695-ba3a-9b2da9c67c09?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 639,
-      "regularPriceMinor": 799,
-      "genres": [
-        "Action & Abenteuer",
-        "Platformer"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9npqr5gszv3f",
       "id": "9npqr5gszv3f",
       "title": "Polterguys: Possession Party",
@@ -53566,6 +53548,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n0sr4kp0drg",
+      "id": "9n0sr4kp0drg",
+      "title": "Tears Revolude Special Edition",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tears-revolude-special-edition/9n0sr4kp0drg",
+      "cover": "https://store-images.s-microsoft.com/image/apps.11623.13919006981475015.2532c807-6676-4a9d-998e-b7bda3360728.b9a96bc9-d3f6-45a1-8e41-fb094db6dd07?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2799,
+      "regularPriceMinor": 3999,
+      "genres": [
+        "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9ntcxtq9pj0q",
       "id": "9ntcxtq9pj0q",
       "title": "Techno Banter",
@@ -60761,22 +60759,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bsxsl6wbj0v7",
-      "id": "bsxsl6wbj0v7",
-      "title": "Viva Piñata",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bsxsl6wbj0v7",
-      "cover": "https://store-images.s-microsoft.com/image/apps.29891.69993262899909428.0190d6b7-60eb-4d3f-bd16-b44c0e303861.a44fc632-9741-443e-863c-cd2fce2e955b?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1499,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:bw9tffj50mkv",
       "id": "bw9tffj50mkv",
       "title": "Viva Piñata",
@@ -60786,6 +60768,22 @@
         "xbox-series"
       ],
       "priceMinor": null,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:bsxsl6wbj0v7",
+      "id": "bsxsl6wbj0v7",
+      "title": "Viva Piñata",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bsxsl6wbj0v7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.29891.69993262899909428.0190d6b7-60eb-4d3f-bd16-b44c0e303861.a44fc632-9741-443e-863c-cd2fce2e955b?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1499,
       "regularPriceMinor": null,
       "genres": [],
       "services": [
@@ -63558,22 +63556,6 @@
       "genres": [
         "Action & Abenteuer",
         "Kampfspiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pmskjt9jz22",
-      "id": "9pmskjt9jz22",
-      "title": "YAMIGATARI: FOR3ST",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/yamigatari-for3st/9pmskjt9jz22",
-      "cover": "https://store-images.s-microsoft.com/image/apps.5233.14291943289984965.512cadf8-6da5-430e-bcb8-d8a25495b746.311b3aa1-8a16-479a-a193-b5669159dbf2?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 899,
-      "regularPriceMinor": 999,
-      "genres": [
-        "Action & Abenteuer"
       ],
       "services": []
     },
