@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T10:56:56.276Z",
+  "checkedAt": "2026-12-25T11:07:44.209Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-24T10:56:56.276Z"
+      "checkedAt": "2026-12-25T11:07:44.209Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 445,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-24T10:56:56.276Z"
+      "checkedAt": "2026-12-25T11:07:44.209Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 175,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-24T10:56:56.276Z"
+      "checkedAt": "2026-12-25T11:07:44.209Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-24T10:56:56.276Z"
+      "checkedAt": "2026-12-25T11:07:44.209Z"
     }
   },
   "games": [
@@ -15871,5 +15871,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-24T10:56:56.276Z"
+  "lastAttemptAt": "2026-12-25T11:07:44.209Z"
 }
