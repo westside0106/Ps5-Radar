@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-24T15:04:57.095Z",
+  "checkedAt": "2026-12-25T15:00:42.330Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 3729,
+    "count": 3723,
     "views": {
       "deals": {
-        "expected": 3342,
-        "observed": 3342,
-        "count": 3342,
+        "expected": 3336,
+        "observed": 3336,
+        "count": 3336,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-24T15:04:57.095Z",
+      "observedAt": "2026-12-25T15:00:42.330Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-24T15:04:57.095Z",
+      "observedAt": "2026-12-25T15:00:42.330Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-24T15:04:57.095Z",
+      "observedAt": "2026-12-25T15:00:42.330Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -2463,26 +2463,6 @@
       "priceMinor": 1924,
       "regularPriceMinor": 5499,
       "genres": [
-        "Simulation"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pgcqgj2mls5",
-      "id": "9pgcqgj2mls5",
-      "title": "Amelia's Diner",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/amelias-diner/9pgcqgj2mls5",
-      "cover": "https://store-images.s-microsoft.com/image/apps.7922.14187709140339394.ae410c0e-8d89-4dae-b8db-613bf78cf5e4.1797006f-b979-4d6d-ba3b-47689ee51feb?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 276,
-      "regularPriceMinor": 839,
-      "genres": [
-        "Andere",
-        "Familie & Kinder",
-        "Klassiker",
-        "Rätsel & Wissen",
         "Simulation"
       ],
       "services": []
@@ -6377,24 +6357,6 @@
       "genres": [
         "Simulation",
         "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pc8j335qsmn",
-      "id": "9pc8j335qsmn",
-      "title": "Become the wild",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/become-the-wild/9pc8j335qsmn",
-      "cover": "https://store-images.s-microsoft.com/image/apps.33595.14178222354090697.249a5b64-404a-4e45-a8a3-08047898de90.f0fb71ae-cf9c-4a81-a62b-e472ed9a5534?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 276,
-      "regularPriceMinor": 839,
-      "genres": [
-        "Action & Abenteuer",
-        "Rollenspiele",
-        "Simulation"
       ],
       "services": []
     },
@@ -24111,22 +24073,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9nxl3mm9x198",
-      "id": "9nxl3mm9x198",
-      "title": "Gold Edition 6 in 1 (Xbox Series)",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/gold-edition-6-in-1-xbox-series/9nxl3mm9x198",
-      "cover": "https://store-images.s-microsoft.com/image/apps.34516.14283753855132753.5c6cedb1-4529-4906-81f3-05296d01c990.5a9146af-2fd0-477b-9d5f-508e790f6d26?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 3079,
-      "regularPriceMinor": 3849,
-      "genres": [
-        "Simulation"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nm6311tf8kh",
       "id": "9nm6311tf8kh",
       "title": "Gold Mining Simulator - Definitive Edition",
@@ -24989,38 +24935,6 @@
       "regularPriceMinor": 1399,
       "genres": [
         "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9mzdl6l34kf2",
-      "id": "9mzdl6l34kf2",
-      "title": "Guilty Gear -Strive-",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/guilty-gear-strive/9mzdl6l34kf2",
-      "cover": "https://store-images.s-microsoft.com/image/apps.23229.13872214727680763.7401cf68-944c-4d38-9d71-4d4226492658.647cd6b0-15f4-4751-b80e-0510082498d3?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1999,
-      "regularPriceMinor": 3999,
-      "genres": [
-        "Kampfspiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9mwf1mwn9q76",
-      "id": "9mwf1mwn9q76",
-      "title": "Guilty Gear -Strive- 2.0 Starter Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/guilty-gear-strive-20-starter-edition/9mwf1mwn9q76",
-      "cover": "https://store-images.s-microsoft.com/image/apps.8589.13840710747978735.c96e43f8-c04e-43a8-9c55-eca6995f7726.ed75ae63-1bc5-41f8-9c29-fc03bf96e92e?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 7199,
-      "regularPriceMinor": 8999,
-      "genres": [
-        "Kampfspiele"
       ],
       "services": []
     },
@@ -26741,24 +26655,6 @@
       "genres": [
         "Action & Abenteuer",
         "Andere",
-        "Simulation"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9n8qjj18prbw",
-      "id": "9n8qjj18prbw",
-      "title": "Hole io: Complete Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/hole-io-complete-edition/9n8qjj18prbw",
-      "cover": "https://store-images.s-microsoft.com/image/apps.8387.14040352783284284.b539f011-9e2b-4e72-825b-1b672f5a8445.b5337b9e-339e-4f13-9f88-58c9e16a0543?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1189,
-      "regularPriceMinor": 1699,
-      "genres": [
-        "Action & Abenteuer",
-        "Familie & Kinder",
         "Simulation"
       ],
       "services": []
@@ -35357,27 +35253,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9pn8n0xzmlzg",
-      "id": "9pn8n0xzmlzg",
-      "title": "Mombo Combo Legacy",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/mombo-combo-legacy/9pn8n0xzmlzg",
-      "cover": "https://store-images.s-microsoft.com/image/apps.65495.14348469442662291.ad998717-8f4f-4bdc-a37b-b62ea85a12cf.02522230-9ef8-4d74-8b4f-213f0d3a25b5?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1399,
-      "regularPriceMinor": 1749,
-      "genres": [
-        "Action & Abenteuer",
-        "Kampfspiele",
-        "Klassiker",
-        "Platformer",
-        "Rätsel & Wissen",
-        "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9mtq845r8gq7",
       "id": "9mtq845r8gq7",
       "title": "Momento",
@@ -38694,24 +38569,6 @@
       "genres": [
         "Action & Abenteuer",
         "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9mzw5gf01gwt",
-      "id": "9mzw5gf01gwt",
-      "title": "Object Factory",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/object-factory/9mzw5gf01gwt",
-      "cover": "https://store-images.s-microsoft.com/image/apps.56811.13866809327925556.93a0c9ff-e14f-4e20-a3a1-f35a2a6577d4.5b36159f-912c-46ff-94f4-d4cbc70bc17b?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 346,
-      "regularPriceMinor": 1049,
-      "genres": [
-        "Rätsel & Wissen",
-        "Simulation",
-        "Strategiespiele"
       ],
       "services": []
     },
@@ -42716,24 +42573,6 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
-    },
-    {
-      "key": "xbox:product:9p74w2r6x7fg",
-      "id": "9p74w2r6x7fg",
-      "title": "Quasimorph",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/quasimorph/9p74w2r6x7fg",
-      "cover": "https://store-images.s-microsoft.com/image/apps.49273.14606749719817911.f8f28902-0164-4a1b-ad9f-fbacf17830af.d41e3fad-7d01-4076-bd30-f72f494a647d?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1959,
-      "regularPriceMinor": 2449,
-      "genres": [
-        "Rollenspiele",
-        "Simulation",
-        "Strategiespiele"
-      ],
-      "services": []
     },
     {
       "key": "xbox:product:9n4tslz4stsl",
@@ -46976,6 +46815,23 @@
         "Action & Abenteuer",
         "Andere",
         "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pjhh3c3zcls",
+      "id": "9pjhh3c3zcls",
+      "title": "Security 51",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/security-51/9pjhh3c3zcls",
+      "cover": "https://store-images.s-microsoft.com/image/apps.5565.14281909196097007.873726fb-4d3a-4972-932c-7457ac930cd0.fa46c9a6-8176-43e9-bbed-1cf3f89ad756?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 899,
+      "regularPriceMinor": 999,
+      "genres": [
+        "Rätsel & Wissen",
+        "Simulation"
       ],
       "services": []
     },
@@ -62379,6 +62235,23 @@
       "services": []
     },
     {
+      "key": "xbox:product:9pccj927xmkf",
+      "id": "9pccj927xmkf",
+      "title": "WILL: Follow The Light",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/will-follow-the-light/9pccj927xmkf",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6368.14172091208776704.6ef85627-1dc7-4db1-9d48-42ae7024425e.ea4c9427-48e6-4422-a7f1-1df12bbc6e45?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1249,
+      "regularPriceMinor": 2499,
+      "genres": [
+        "Action & Abenteuer",
+        "Andere"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pnr01x9ndsz",
       "id": "9pnr01x9ndsz",
       "title": "Willkommen in Hanwell",
@@ -62525,6 +62398,23 @@
       "regularPriceMinor": 2999,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pn2922rq5vr",
+      "id": "9pn2922rq5vr",
+      "title": "Wissenstraining Allgemeinbildung. Das Quiz.",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/wissenstraining-allgemeinbildung-das-quiz/9pn2922rq5vr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30638.14352953963789648.588cb188-9938-44f7-a51c-038719227c44.6b4afb3c-e380-4aaf-95c4-7a61e070e8b7?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 299,
+      "regularPriceMinor": 1499,
+      "genres": [
+        "Bildung",
+        "Rätsel & Wissen"
       ],
       "services": []
     },
