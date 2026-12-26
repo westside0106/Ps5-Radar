@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T11:07:44.209Z",
+  "checkedAt": "2026-12-26T10:38:40.396Z",
   "sourceUrl": "https://www.playstation.com/de-de/ps-plus/games/",
   "sections": {
     "essential": {
@@ -9,7 +9,7 @@
       "count": 3,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-25T11:07:44.209Z"
+      "checkedAt": "2026-12-26T10:38:40.396Z"
     },
     "extra": {
       "complete": true,
@@ -17,7 +17,7 @@
       "count": 445,
       "invalid": 0,
       "duplicates": 20,
-      "checkedAt": "2026-12-25T11:07:44.209Z"
+      "checkedAt": "2026-12-26T10:38:40.396Z"
     },
     "classics": {
       "complete": true,
@@ -25,7 +25,7 @@
       "count": 175,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-25T11:07:44.209Z"
+      "checkedAt": "2026-12-26T10:38:40.396Z"
     },
     "ubisoft": {
       "complete": true,
@@ -33,7 +33,7 @@
       "count": 66,
       "invalid": 0,
       "duplicates": 0,
-      "checkedAt": "2026-12-25T11:07:44.209Z"
+      "checkedAt": "2026-12-26T10:38:40.396Z"
     }
   },
   "games": [
@@ -252,8 +252,7 @@
         "PS5"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra",
@@ -1002,8 +1001,7 @@
       ],
       "genres": [
         "Action",
-        "Puzzle",
-        "Strategiespiele"
+        "Puzzle"
       ],
       "services": [
         "extra"
@@ -1079,8 +1077,7 @@
         "PS4"
       ],
       "genres": [
-        "Rollenspiel (RPG)",
-        "Strategiespiele"
+        "Rollenspiel (RPG)"
       ],
       "services": [
         "extra"
@@ -1758,8 +1755,7 @@
       ],
       "genres": [
         "Familie",
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -2188,8 +2184,7 @@
         "PS5"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -2513,8 +2508,7 @@
         "PS4"
       ],
       "genres": [
-        "Action",
-        "Strategiespiele"
+        "Action"
       ],
       "services": [
         "extra"
@@ -3101,8 +3095,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Strategiespiele"
+        "Action"
       ],
       "services": [
         "extra"
@@ -3745,8 +3738,7 @@
       ],
       "genres": [
         "Adventure",
-        "Rollenspiel (RPG)",
-        "Strategiespiele"
+        "Rollenspiel (RPG)"
       ],
       "services": [
         "extra"
@@ -3763,8 +3755,7 @@
         "PS4"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -3977,8 +3968,7 @@
       ],
       "genres": [
         "Rollenspiel (RPG)",
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -4361,8 +4351,7 @@
         "PS5"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -6455,8 +6444,7 @@
         "PS5"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -6578,8 +6566,7 @@
       ],
       "genres": [
         "Action",
-        "Adventure",
-        "Strategiespiele"
+        "Adventure"
       ],
       "services": [
         "extra"
@@ -7565,8 +7552,7 @@
         "PS4"
       ],
       "genres": [
-        "Rollenspiel (RPG)",
-        "Strategiespiele"
+        "Rollenspiel (RPG)"
       ],
       "services": [
         "extra",
@@ -7923,8 +7909,7 @@
         "PS4"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -9354,8 +9339,7 @@
         "PS4"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -10259,8 +10243,7 @@
         "PS4"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "extra"
@@ -13756,8 +13739,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Strategiespiele"
+        "Action"
       ],
       "services": [
         "premium"
@@ -13780,8 +13762,7 @@
         "PS5"
       ],
       "genres": [
-        "Action",
-        "Strategiespiele"
+        "Action"
       ],
       "services": [
         "premium"
@@ -14606,8 +14587,7 @@
         "PS5"
       ],
       "genres": [
-        "Simulation",
-        "Strategiespiele"
+        "Simulation"
       ],
       "services": [
         "premium"
@@ -15244,7 +15224,9 @@
       "imageSource": "PlayStation"
     }
   ],
-  "errors": [],
+  "errors": [
+    "genres Strategiespiele: locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('.plus-results a[class*=\"card_link\"]').first() to be visible\n"
+  ],
   "changes": [
     {
       "id": "concept:233468",
@@ -15871,5 +15853,5 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10012956"
     }
   ],
-  "lastAttemptAt": "2026-12-25T11:07:44.209Z"
+  "lastAttemptAt": "2026-12-26T10:38:40.396Z"
 }
