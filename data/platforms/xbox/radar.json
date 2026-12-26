@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-25T15:00:42.330Z",
+  "checkedAt": "2026-12-26T14:24:03.091Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 3723,
+    "count": 3718,
     "views": {
       "deals": {
-        "expected": 3336,
-        "observed": 3336,
-        "count": 3336,
+        "expected": 3331,
+        "observed": 3331,
+        "count": 3331,
         "complete": true,
         "attempts": 1
       },
@@ -57,7 +57,7 @@
       "gamepass-premium: keine bestaetigte Quelle (Durchlauf 1: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: gamepass-premium: keine bestaetigte Anzahl und keine Filterkarten)",
       "gamepass-ultimate: 698/699 eindeutig belegt, Durchlauf 1: 698/699 eindeutige IDs; Durchlauf 2: 698/699 eindeutige IDs",
       "ea-play: keine bestaetigte Quelle (Durchlauf 1: ea-play: keine bestaetigte Anzahl und keine Filterkarten; Durchlauf 2: ea-play: keine bestaetigte Anzahl und keine Filterkarten)",
-      "ubisoft-plus: 117/121 eindeutig belegt, Durchlauf 1: 117/121 eindeutige IDs; Durchlauf 2: 117/121 eindeutige IDs",
+      "ubisoft-plus: 117/121 eindeutig belegt, Durchlauf 1: 116/121 eindeutige IDs; Durchlauf 2: 117/121 eindeutige IDs",
       "gamepass-essential: 0/? Karten gesehen",
       "gamepass-premium: 0/? Karten gesehen",
       "gamepass-ultimate: 698/699 Karten gesehen",
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-25T15:00:42.330Z",
+      "observedAt": "2026-12-26T14:24:03.091Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-25T15:00:42.330Z",
+      "observedAt": "2026-12-26T14:24:03.091Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-25T15:00:42.330Z",
+      "observedAt": "2026-12-26T14:24:03.091Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -2330,38 +2330,6 @@
       "regularPriceMinor": 3999,
       "genres": [
         "Andere"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pp6vcd68r0m",
-      "id": "9pp6vcd68r0m",
-      "title": "Alphadia F",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/alphadia-f/9pp6vcd68r0m",
-      "cover": "https://store-images.s-microsoft.com/image/apps.56771.14329993231381544.ac737359-fe6b-4008-ad07-43d3a2613e7a.bfc91cd9-83c9-4f22-9ebb-30215594fe00?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1799,
-      "regularPriceMinor": 1999,
-      "genres": [
-        "Rollenspiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9p19xf7knnff",
-      "id": "9p19xf7knnff",
-      "title": "Alphadia F Special Edition",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/alphadia-f-special-edition/9p19xf7knnff",
-      "cover": "https://store-images.s-microsoft.com/image/apps.25180.14510774018794196.c977fc3d-a1fd-494e-a6a9-16ae30fcff5a.b5cd4bb2-e26e-414f-a40e-5001279a5635?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 3599,
-      "regularPriceMinor": 3999,
-      "genres": [
-        "Rollenspiele"
       ],
       "services": []
     },
@@ -20024,6 +19992,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n0102b834zm",
+      "id": "9n0102b834zm",
+      "title": "Fantasy Dash",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/fantasy-dash/9n0102b834zm",
+      "cover": "https://store-images.s-microsoft.com/image/apps.41183.13930478916829142.8e94b6e0-c43c-49e9-b395-29dfc4059f03.8942e5aa-c256-48a1-a57f-d8d9eaf27920?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 99,
+      "regularPriceMinor": 309,
+      "genres": [
+        "Action & Abenteuer",
+        "Rätsel & Wissen",
+        "Rennen & Fliegen"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pp1zr85kvsm",
       "id": "9pp1zr85kvsm",
       "title": "Fantasy General II: Invasion",
@@ -22807,22 +22793,6 @@
         "Action & Abenteuer",
         "Klassiker",
         "Platformer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pl2cddc9m0p",
-      "id": "9pl2cddc9m0p",
-      "title": "Full Throttle all American Racing",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/full-throttle-all-american-racing/9pl2cddc9m0p",
-      "cover": "https://store-images.s-microsoft.com/image/apps.23846.14251497960064942.21bf4072-d05c-4bf4-98d1-e82ce7200c10.1b2852b7-37f4-4cec-9123-1181ed1476de?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 479,
-      "regularPriceMinor": 599,
-      "genres": [
-        "Rennen & Fliegen"
       ],
       "services": []
     },
@@ -31346,24 +31316,6 @@
         "Rollenspiele",
         "Simulation",
         "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pl764wqq63s",
-      "id": "9pl764wqq63s",
-      "title": "Light Up The Town",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/light-up-the-town/9pl764wqq63s",
-      "cover": null,
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 899,
-      "regularPriceMinor": 1499,
-      "genres": [
-        "Familie & Kinder",
-        "Platformer",
-        "Simulation"
       ],
       "services": []
     },
@@ -49373,42 +49325,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9n2vmgh7rgtc",
-      "id": "9n2vmgh7rgtc",
-      "title": "Space Cabinet",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/space-cabinet/9n2vmgh7rgtc",
-      "cover": "https://store-images.s-microsoft.com/image/apps.61906.13949156823376878.c4bc18d0-fb20-46ba-991b-88d0e5b4e03c.d9676ae1-edf3-4180-874a-f8874b4186af?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 399,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Andere",
-        "Familie & Kinder",
-        "Klassiker"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9pprp9b0l1pz",
-      "id": "9pprp9b0l1pz",
-      "title": "Space Cabinet (Xbox One)",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/space-cabinet-xbox-one/9pprp9b0l1pz",
-      "cover": "https://store-images.s-microsoft.com/image/apps.61906.14323589914063200.e5dc5b7c-58c5-4d26-93f1-58baf126a981.7f9d71df-1761-46de-9174-08ff8268c850?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 399,
-      "regularPriceMinor": 499,
-      "genres": [
-        "Andere",
-        "Familie & Kinder",
-        "Klassiker"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9mzbfsk00t6s",
       "id": "9mzbfsk00t6s",
       "title": "Space Chef",
@@ -60615,22 +60531,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bw9tffj50mkv",
-      "id": "bw9tffj50mkv",
-      "title": "Viva Piñata",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
-      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": null,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:bsxsl6wbj0v7",
       "id": "bsxsl6wbj0v7",
       "title": "Viva Piñata",
@@ -60640,6 +60540,22 @@
         "xbox-series"
       ],
       "priceMinor": 1499,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:bw9tffj50mkv",
+      "id": "bw9tffj50mkv",
+      "title": "Viva Piñata",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": null,
       "regularPriceMinor": null,
       "genres": [],
       "services": [
