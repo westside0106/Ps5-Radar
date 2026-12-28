@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-27T14:46:02.873Z",
+  "checkedAt": "2026-12-28T17:58:58.170Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 3708,
+    "count": 3718,
     "views": {
       "deals": {
-        "expected": 3321,
-        "observed": 3321,
-        "count": 3321,
+        "expected": 3331,
+        "observed": 3331,
+        "count": 3331,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-27T14:46:02.873Z",
+      "observedAt": "2026-12-28T17:58:58.170Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-27T14:46:02.873Z",
+      "observedAt": "2026-12-28T17:58:58.170Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-27T14:46:02.873Z",
+      "observedAt": "2026-12-28T17:58:58.170Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -10478,24 +10478,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9n2kgx9z1q5v",
-      "id": "9n2kgx9z1q5v",
-      "title": "Cat Me If You Can",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/cat-me-if-you-can/9n2kgx9z1q5v",
-      "cover": "https://store-images.s-microsoft.com/image/apps.29318.13954817511462487.f6f27f1e-6c61-4a12-8ad3-ba0c23c2ec5d.2ca64bde-6f68-454a-8a4e-881ecdaab2e3?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1439,
-      "regularPriceMinor": 1799,
-      "genres": [
-        "Andere",
-        "Familie & Kinder",
-        "Rätsel & Wissen"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9pmh7f7gd178",
       "id": "9pmh7f7gd178",
       "title": "Cat Quest II",
@@ -13042,6 +13024,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9mt2rzf7vl3p",
+      "id": "9mt2rzf7vl3p",
+      "title": "Culdcept The First Saturn Tribute",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/culdcept-the-first-saturn-tribute/9mt2rzf7vl3p",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25681.13821007762894608.a7d1cc8a-e429-4b65-b6ce-e66b5a3682a5.9a51d8d8-c45b-4585-9f98-38e6b5cfb419?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2099,
+      "regularPriceMinor": 2999,
+      "genres": [
+        "Karte & Brett"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9njrx71m5x9p",
       "id": "9njrx71m5x9p",
       "title": "Cuphead",
@@ -14471,6 +14469,22 @@
       "regularPriceMinor": 8999,
       "genres": [
         "Action & Abenteuer",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pd0n6m0qjt2",
+      "id": "9pd0n6m0qjt2",
+      "title": "Deathsmiles I・II",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/deathsmiles-iii/9pd0n6m0qjt2",
+      "cover": "https://store-images.s-microsoft.com/image/apps.48726.14159368804374471.67e6af63-fc78-4ab4-b5c4-92e10d91ca1f.27454c98-56d0-4a8a-bb74-eefc0a92c651?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 2399,
+      "regularPriceMinor": 3999,
+      "genres": [
         "Shooter"
       ],
       "services": []
@@ -16969,6 +16983,23 @@
       "genres": [
         "Action & Abenteuer",
         "Andere"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n2p5ckc65nb",
+      "id": "9n2p5ckc65nb",
+      "title": "Dragon Blaze",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/dragon-blaze/9n2p5ckc65nb",
+      "cover": "https://store-images.s-microsoft.com/image/apps.49336.13948312288430065.40074282-7423-497e-a9ff-cae80edee216.cfc8d103-51ce-4738-bdb8-4c042e48a997?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
       ],
       "services": []
     },
@@ -24756,22 +24787,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9p8fxpt5f7vv",
-      "id": "9p8fxpt5f7vv",
-      "title": "Ground Zero",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/ground-zero/9p8fxpt5f7vv",
-      "cover": "https://store-images.s-microsoft.com/image/apps.22218.14088647975663405.e5b3a24b-53f0-4496-be62-0bddb3501e61.4a8de564-56bd-42eb-99b6-ecb549ec29eb?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1199,
-      "regularPriceMinor": 1999,
-      "genres": [
-        "Andere"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9pjthrnvh62h",
       "id": "9pjthrnvh62h",
       "title": "Grounded",
@@ -24887,6 +24902,57 @@
       "regularPriceMinor": 1399,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9npzqfsnnch5",
+      "id": "9npzqfsnnch5",
+      "title": "GUNBARICH",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gunbarich/9npzqfsnnch5",
+      "cover": "https://store-images.s-microsoft.com/image/apps.6959.13779785841736244.341d40a8-17b6-4455-ac69-4d5c4760b936.f98f3793-bc3f-4404-b928-45061fa54c97?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nrtrljd20nt",
+      "id": "9nrtrljd20nt",
+      "title": "GUNBIRD",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gunbird/9nrtrljd20nt",
+      "cover": "https://store-images.s-microsoft.com/image/apps.37876.14380770061647174.5eacf9c2-aa02-4b97-999c-ac390908a493.495190a7-813b-466b-b9c7-3b2785aedf4f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p0p250qgpl1",
+      "id": "9p0p250qgpl1",
+      "title": "GUNBIRD 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/gunbird-2/9p0p250qgpl1",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64607.14523124249216582.183cfe2c-82d0-4c64-b718-a7e4274cd576.c0880786-b2d1-4b05-ad65-2a942ea5ef6a?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
       ],
       "services": []
     },
@@ -29262,6 +29328,23 @@
         "Andere",
         "Platformer",
         "Rollenspiele"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n1hm5rm2gtj",
+      "id": "9n1hm5rm2gtj",
+      "title": "Kapitän Nemo: Wimmelbildspiel",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/kapitan-nemo-wimmelbildspiel/9n1hm5rm2gtj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.43229.13905350003067217.7b8a15d4-d602-4f3a-a14f-78857df52925.c5d8b5f3-69ba-4232-94dd-ef7bdaa7f7c6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 639,
+      "regularPriceMinor": 799,
+      "genres": [
+        "Action & Abenteuer",
+        "Rätsel & Wissen"
       ],
       "services": []
     },
@@ -42508,6 +42591,22 @@
       "services": []
     },
     {
+      "key": "xbox:product:9mt1sptt1w4v",
+      "id": "9mt1sptt1w4v",
+      "title": "R-Type Delta: HD Boosted",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/r-type-delta-hd-boosted/9mt1sptt1w4v",
+      "cover": "https://store-images.s-microsoft.com/image/apps.28997.13821474701829313.ab9e39be-6256-4b5d-95e6-93ebb13dcd7b.42803176-789d-493b-8020-b5e8f254d3d6?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 804,
+      "regularPriceMinor": 2299,
+      "genres": [
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:bqn1zfk437nz",
       "id": "bqn1zfk437nz",
       "title": "R-Type Dimensions™",
@@ -42520,6 +42619,22 @@
       "regularPriceMinor": 999,
       "genres": [
         "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9p2p71b753b0",
+      "id": "9p2p71b753b0",
+      "title": "R-TYPE DX: Music Encore",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/r-type-dx-music-encore/9p2p71b753b0",
+      "cover": "https://store-images.s-microsoft.com/image/apps.49113.14553815050885479.8e993100-6729-4751-950e-0a2b7f2a7711.1b90af76-2c60-45da-bd30-87243753c46f?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 1049,
+      "regularPriceMinor": 1499,
+      "genres": [
         "Shooter"
       ],
       "services": []
@@ -44759,23 +44874,6 @@
       ]
     },
     {
-      "key": "xbox:product:9mwz22cmzp3n",
-      "id": "9mwz22cmzp3n",
-      "title": "ROBOBEAT",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/robobeat/9mwz22cmzp3n",
-      "cover": "https://store-images.s-microsoft.com/image/apps.44483.13834876963478605.73988cc4-5ec1-49e2-91d1-de0af2dcfdbe.8609a743-966b-4ee8-9a6e-8d42c21177ea?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 699,
-      "regularPriceMinor": 1999,
-      "genres": [
-        "Musik",
-        "Shooter"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9pkf2ldfpxtn",
       "id": "9pkf2ldfpxtn",
       "title": "RoboCop: Rogue City",
@@ -45323,24 +45421,6 @@
       "regularPriceMinor": 1999,
       "genres": [
         "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9mz2b5mwcjtb",
-      "id": "9mz2b5mwcjtb",
-      "title": "Rune Dice",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/rune-dice/9mz2b5mwcjtb",
-      "cover": "https://store-images.s-microsoft.com/image/apps.31438.13883074561524119.f24524bf-b72d-428f-92d7-f6a1dfb16a4a.8e31e5f6-e48d-4ff5-badc-490e8a77d2cb?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1004,
-      "regularPriceMinor": 1499,
-      "genres": [
-        "Andere",
-        "Karte & Brett",
-        "Strategiespiele"
       ],
       "services": []
     },
@@ -45955,6 +46035,40 @@
       "regularPriceMinor": 2499,
       "genres": [
         "Action & Abenteuer"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n3s1zsm6459",
+      "id": "9n3s1zsm6459",
+      "title": "Samurai Aces",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/samurai-aces/9n3s1zsm6459",
+      "cover": "https://store-images.s-microsoft.com/image/apps.22882.14001228173680392.3699392a-1f11-4914-ab60-6b6e8379a742.bfb26131-e51b-433c-a4b5-017eb9d6e156?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9pc0zszps32v",
+      "id": "9pc0zszps32v",
+      "title": "Samurai Aces III: Sengoku Cannon",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/samurai-aces-iii-sengoku-cannon/9pc0zszps32v",
+      "cover": "https://store-images.s-microsoft.com/image/apps.54204.14112801214179893.677bfd27-6f4a-42eb-9299-7e6949605477.9ce63312-2c8a-4120-86b0-8ff2c8b7e2f0?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
       ],
       "services": []
     },
@@ -48625,6 +48739,23 @@
       "genres": [
         "Familie & Kinder",
         "Rätsel & Wissen"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n0dsjlhv62q",
+      "id": "9n0dsjlhv62q",
+      "title": "SOL DIVIDE -SWORD OF DARKNESS-",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/sol-divide-sword-of-darkness/9n0dsjlhv62q",
+      "cover": "https://store-images.s-microsoft.com/image/apps.64392.13927227530066733.7ed96bf0-4b95-43a5-911e-e86e2b266a5b.c3b1e9fd-7b24-44f7-83a8-74527a0d58c8?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
       ],
       "services": []
     },
@@ -51475,6 +51606,57 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n92p0xhjxkr",
+      "id": "9n92p0xhjxkr",
+      "title": "STRIKERS 1945",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/strikers-1945/9n92p0xhjxkr",
+      "cover": "https://store-images.s-microsoft.com/image/apps.42603.13545235395514258.880c634b-cde6-4c95-892a-89c0e784d11a.db1cdb43-b173-4116-b3e0-86f9e545daf5?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9nh038zn4pmv",
+      "id": "9nh038zn4pmv",
+      "title": "STRIKERS 1945 II",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/strikers-1945-ii/9nh038zn4pmv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.53682.13635648844570959.79c7c43c-98f5-4df1-8f81-9d124db968cb.553193a2-d74c-4c15-8850-db0c24575cac?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
+      "key": "xbox:product:9n5dm8ggt2hw",
+      "id": "9n5dm8ggt2hw",
+      "title": "STRIKERS 1945 III",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/strikers-1945-iii/9n5dm8ggt2hw",
+      "cover": "https://store-images.s-microsoft.com/image/apps.25372.14035293468780122.d31f1d85-176d-43c4-a3f5-35a01b76878b.a8649ef8-81a0-468a-9395-f18d3430af83?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9p0fwpndd8x2",
       "id": "9p0fwpndd8x2",
       "title": "Strings Theory",
@@ -52135,24 +52317,6 @@
         "Familie & Kinder",
         "Simulation",
         "Sport"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9n33spbxbpc7",
-      "id": "9n33spbxbpc7",
-      "title": "Super Pixel Kid 2",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/super-pixel-kid-2/9n33spbxbpc7",
-      "cover": "https://store-images.s-microsoft.com/image/apps.30001.13944106307604978.e4105757-3028-41bc-91ce-3075355a36d5.25fadfbf-df2a-47f6-a88c-8b85eb8f8c56?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 99,
-      "regularPriceMinor": 419,
-      "genres": [
-        "Action & Abenteuer",
-        "Klassiker",
-        "Platformer"
       ],
       "services": []
     },
@@ -53435,6 +53599,23 @@
       ]
     },
     {
+      "key": "xbox:product:9nct3zm14sbj",
+      "id": "9nct3zm14sbj",
+      "title": "TENGAI",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/tengai/9nct3zm14sbj",
+      "cover": "https://store-images.s-microsoft.com/image/apps.16641.13561794421909131.56c0c27d-5c50-45b7-9e05-2ca4fef408f4.1ca034c2-8a84-43e4-8060-d41619bbb035?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pmt5ql5j54m",
       "id": "9pmt5ql5j54m",
       "title": "Terminator 2D: NO FATE",
@@ -54116,22 +54297,6 @@
       "regularPriceMinor": 2499,
       "genres": [
         "Action & Abenteuer"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nsrps6k7bgf",
-      "id": "9nsrps6k7bgf",
-      "title": "The Coin Game",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/the-coin-game/9nsrps6k7bgf",
-      "cover": "https://store-images.s-microsoft.com/image/apps.39032.14362129640567958.c37fb4e9-5e99-4b28-8fe9-f17596e09dd7.364a7664-ef7d-4615-9d54-3df9a06143a3?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 699,
-      "regularPriceMinor": 1999,
-      "genres": [
-        "Simulation"
       ],
       "services": []
     },
@@ -63464,6 +63629,23 @@
       ]
     },
     {
+      "key": "xbox:product:9n0rzc6wlmfz",
+      "id": "9n0rzc6wlmfz",
+      "title": "ZERO GUNNER 2-",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/zero-gunner-2/9n0rzc6wlmfz",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30101.13919562563409512.9c5c6faa-3a61-4495-9ae9-ce84eb057bf8.9721972e-c0e0-41a5-8544-4ff7441a20cd?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 269,
+      "regularPriceMinor": 899,
+      "genres": [
+        "Klassiker",
+        "Shooter"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9pmb1brphvmg",
       "id": "9pmb1brphvmg",
       "title": "Zeus Quest - The Rebirth of Earth",
@@ -63655,23 +63837,6 @@
       "services": [
         "xbox-game-pass:ultimate"
       ]
-    },
-    {
-      "key": "xbox:product:9mspz0l3mksk",
-      "id": "9mspz0l3mksk",
-      "title": "Zoochosis",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/zoochosis/9mspz0l3mksk",
-      "cover": "https://store-images.s-microsoft.com/image/apps.63964.13823784319885210.4bc5ad89-f8ea-44fe-82e7-61bf44ac8891.89fed835-f39d-428f-96db-1cc0a1c31bc4?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 1249,
-      "regularPriceMinor": 2499,
-      "genres": [
-        "Andere",
-        "Simulation"
-      ],
-      "services": []
     },
     {
       "key": "xbox:product:9pld08f553l4",
