@@ -3,16 +3,16 @@
   "platform": "xbox",
   "region": "DE",
   "target": "xbox-series",
-  "checkedAt": "2026-12-29T16:01:21.086Z",
+  "checkedAt": "2026-12-30T15:18:54.980Z",
   "sourceUrl": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
   "coverage": {
     "complete": false,
-    "count": 3697,
+    "count": 3695,
     "views": {
       "deals": {
-        "expected": 3306,
-        "observed": 3306,
-        "count": 3306,
+        "expected": 3304,
+        "observed": 3304,
+        "count": 3304,
         "complete": true,
         "attempts": 1
       },
@@ -72,7 +72,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-29T16:01:21.086Z",
+      "observedAt": "2026-12-30T15:18:54.980Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Preise = Im Angebot, Ziel xbox-series"
@@ -83,7 +83,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-29T16:01:21.086Z",
+      "observedAt": "2026-12-30T15:18:54.980Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Game Pass Ultimate, Ziel xbox-series"
@@ -94,7 +94,7 @@
       "url": "https://www.xbox.com/de-DE/games/all-games/console?PlayWith=XboxSeriesX%7CS",
       "level": "store",
       "region": "DE",
-      "observedAt": "2026-12-29T16:01:21.086Z",
+      "observedAt": "2026-12-30T15:18:54.980Z",
       "publishedAt": null,
       "subject": null,
       "note": "Filter Abonnements = Ubisoft+, Ziel xbox-series"
@@ -34370,46 +34370,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:9nxwvmwkqmpp",
-      "id": "9nxwvmwkqmpp",
-      "title": "Milo`s Escape (Xbox One)",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/milos-escape-xbox-one/9nxwvmwkqmpp",
-      "cover": "https://store-images.s-microsoft.com/image/apps.27919.14487684591869296.2620b63f-881a-40a6-b5e6-56382165e950.e5b4f7dd-484d-4678-9e41-38b7bb758b3c?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 389,
-      "regularPriceMinor": 519,
-      "genres": [
-        "Action & Abenteuer",
-        "Familie & Kinder",
-        "Klassiker",
-        "Platformer",
-        "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9nf7q9bgq846",
-      "id": "9nf7q9bgq846",
-      "title": "Milo`s Escape (Xbox Series)",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/milos-escape-xbox-series/9nf7q9bgq846",
-      "cover": "https://store-images.s-microsoft.com/image/apps.27919.14487684591869296.2620b63f-881a-40a6-b5e6-56382165e950.e5b4f7dd-484d-4678-9e41-38b7bb758b3c?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 389,
-      "regularPriceMinor": 519,
-      "genres": [
-        "Action & Abenteuer",
-        "Familie & Kinder",
-        "Klassiker",
-        "Platformer",
-        "Strategiespiele"
-      ],
-      "services": []
-    },
-    {
       "key": "xbox:product:9nztglvs99x3",
       "id": "9nztglvs99x3",
       "title": "Mina The Hollower",
@@ -36951,7 +36911,7 @@
       "id": "9p8sqqj5t94b",
       "title": "NARAKA: BLADEPOINT",
       "storeUrl": "https://www.xbox.com/de-DE/games/store/naraka-bladepoint/9p8sqqj5t94b",
-      "cover": "https://store-images.s-microsoft.com/image/apps.41994.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.cd5acc18-bb04-42c9-b97a-01e41d77ee49?q=90&w=177&h=177",
+      "cover": "https://store-images.s-microsoft.com/image/apps.151.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.869f9067-b75e-4166-ae3a-6e3cadeed841?q=90&w=177&h=177",
       "targets": [
         "xbox-series"
       ],
@@ -40646,23 +40606,6 @@
       "regularPriceMinor": 1999,
       "genres": [
         "Kampfspiele"
-      ],
-      "services": []
-    },
-    {
-      "key": "xbox:product:9ng2q8f0d738",
-      "id": "9ng2q8f0d738",
-      "title": "Pharmacy Store Simulator",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/pharmacy-store-simulator/9ng2q8f0d738",
-      "cover": "https://store-images.s-microsoft.com/image/apps.47617.13583200287419033.007f7e93-01f0-4ebe-a768-005d998fd3e9.07acc562-ade0-4923-8581-722879cc7694?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": 899,
-      "regularPriceMinor": 999,
-      "genres": [
-        "Bildung",
-        "Simulation"
       ],
       "services": []
     },
@@ -51854,6 +51797,24 @@
       "services": []
     },
     {
+      "key": "xbox:product:9n33spbxbpc7",
+      "id": "9n33spbxbpc7",
+      "title": "Super Pixel Kid 2",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/super-pixel-kid-2/9n33spbxbpc7",
+      "cover": "https://store-images.s-microsoft.com/image/apps.30001.13944106307604978.e4105757-3028-41bc-91ce-3075355a36d5.25fadfbf-df2a-47f6-a88c-8b85eb8f8c56?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": 99,
+      "regularPriceMinor": 419,
+      "genres": [
+        "Action & Abenteuer",
+        "Klassiker",
+        "Platformer"
+      ],
+      "services": []
+    },
+    {
       "key": "xbox:product:9nfctvkr3g4t",
       "id": "9nfctvkr3g4t",
       "title": "Super Toy Cars 2",
@@ -60154,22 +60115,6 @@
       "services": []
     },
     {
-      "key": "xbox:product:bw9tffj50mkv",
-      "id": "bw9tffj50mkv",
-      "title": "Viva Piñata",
-      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
-      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
-      "targets": [
-        "xbox-series"
-      ],
-      "priceMinor": null,
-      "regularPriceMinor": null,
-      "genres": [],
-      "services": [
-        "xbox-game-pass:ultimate"
-      ]
-    },
-    {
       "key": "xbox:product:bsxsl6wbj0v7",
       "id": "bsxsl6wbj0v7",
       "title": "Viva Piñata",
@@ -60179,6 +60124,22 @@
         "xbox-series"
       ],
       "priceMinor": 1499,
+      "regularPriceMinor": null,
+      "genres": [],
+      "services": [
+        "xbox-game-pass:ultimate"
+      ]
+    },
+    {
+      "key": "xbox:product:bw9tffj50mkv",
+      "id": "bw9tffj50mkv",
+      "title": "Viva Piñata",
+      "storeUrl": "https://www.xbox.com/de-DE/games/store/viva-pinata/bw9tffj50mkv",
+      "cover": "https://store-images.s-microsoft.com/image/apps.40286.71972951279590291.af9c2fdb-151a-4c1d-8ae7-d7bfb2a756ee.514e5f09-6b42-411f-8f1d-3c1e8c1ca6d9?q=90&w=177&h=177",
+      "targets": [
+        "xbox-series"
+      ],
+      "priceMinor": null,
       "regularPriceMinor": null,
       "genres": [],
       "services": [
