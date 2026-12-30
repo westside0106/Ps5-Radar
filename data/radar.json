@@ -1,44 +1,44 @@
 {
-  "date": "18.12.2026",
-  "edition": "AUSGABE #078",
+  "date": "30.12.2026",
+  "edition": "AUSGABE #079",
   "newHeadline": "1 NEUE PLAYSTATION-MELDUNG",
-  "newCount": "18.12 · LIVE",
-  "leadTitle": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
-  "leadDate": "17.12.2026",
-  "leadMeta": "Entdeckt neue Details zu Mega Man: Dual Override und startet mit uns in die „Road to 40th“!",
+  "newCount": "30.12 · LIVE",
+  "leadTitle": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+  "leadDate": "30.12.2026",
+  "leadMeta": "Kämpft gegen übernatürliche Krieger, kümmert euch um Geister, erkundet eine von Schneestürmen heimgesuchte Welt und zeigt eure Krallen mit den…",
   "leadPrice": null,
-  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/fc0bac550652def04cdfacd1e2ba2a3f15223627.jpg",
-  "secondary1Title": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
-  "secondary1Date": "14.12.2026",
-  "secondary1Meta": "Erfahrt, wie Square Glade mit Meet the Locals neues Leben ins größte Outbound-Update bringt.",
+  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/70b36821deee6d4a8585b2bca9cfbaad34dc5f69-scaled.png",
+  "secondary1Title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
+  "secondary1Date": "28.12.2026",
+  "secondary1Meta": "Entdeckt, wie die frühe PlayStation-Ära moderne Spiele wie Queen's Domain und Derelikt bis heute prägt.",
   "secondary1Price": null,
-  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/8ad5453d1e476a9406ae7714dc75202e23193c9e.jpg",
-  "secondary2Title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
-  "secondary2Date": "17.12.2026",
-  "secondary2Meta": "Erfahrt, wie die PS5 Hitze, Kälte, Staub, Stürze, Vibrationen und statische Entladungen übersteht, bevor sie bei euch landet.",
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-PS1-Style-Games-Blog.jpg",
+  "secondary2Title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
+  "secondary2Date": "21.12.2026",
+  "secondary2Meta": "Entdeckt Tagah in Avatar Legends: The Fighting Game mit Patch 5.0. Exklusive WIP-Artworks zeigen seinen Weg vom Film zum Kämpfer.",
   "secondary2Price": null,
-  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image_.png",
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c6974df25ca53f7aca3e546b8115963daca811b0-scaled.jpg",
   "psplusLabel": "DEZEMBER 2026",
-  "psplusTitle": "Aktuelle-Spiele sind live",
-  "psplusText": "Verfügbar bis 30.11.",
+  "psplusTitle": "Dezember-Spiele sind live",
+  "psplusText": "Verfügbar bis 04.01.",
   "plusGames": [
     {
-      "title": "Dead Island 2",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
-      "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
-      "imageSource": "official-product"
+      "title": "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+      "imageSource": "official-catalog",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10009018"
     },
     {
-      "title": "Tomb Raider IV – VI Remastered",
-      "image": null,
-      "storeUrl": "https://store.playstation.com/product/EP1875-PPSA18151_00-TOMBRAIDER456225",
-      "imageSource": "unverified"
+      "title": "Dragon Ball Xenoverse 2",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+      "imageSource": "official-catalog",
+      "storeUrl": "https://store.playstation.com/de-de/concept/217012"
     },
     {
-      "title": "Monster Train 2",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
-      "storeUrl": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880",
-      "imageSource": "official-product"
+      "title": "Amnesia: The Bunker",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
+      "imageSource": "official-catalog",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007451"
     }
   ],
   "storeTitle": "Keine verifizierten Top-Deals",
@@ -47,7 +47,7 @@
   "deals": [],
   "releases": [],
   "quickItems": [
-    "PS Blog Spiel des Jahres 2026: Das sind die Gewinner"
+    "Aktuelle-Spiele sind live"
   ],
   "leavingTitle": "Kein aktives Angebotsende",
   "leavingText": "Der Radar wartet auf die nächste verifizierte PlayStation-Store-Aktion.",
@@ -65,61 +65,65 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 18.12.2026 · 9/9 Quellen · 1 Warnung(en)",
+  "radarCheck": "Stand 30.12.2026 · 9/9 Quellen · 4/7 Details",
   "sourceAlerts": [
     {
-      "title": "PS Blog Spiel des Jahres 2026: Das sind die Gewinner",
-      "url": "https://blog.de.playstation.com/2026/12/18/ps-blog-spiel-des-jahres-2026-das-sind-die-gewinner/",
+      "title": "Klassikerkatalog: 10 PS-Plus-Titel aus dem Jahr 2026, die einen erneuten Blick wert sind",
+      "url": "https://blog.de.playstation.com/2026/12/22/klassikerkatalog-10-ps-plus-titel-aus-dem-jahr-2026-die-einen-erneuten-blick-wert-sind/",
       "source": "PlayStation Blog DE",
       "category": "news"
     },
     {
-      "title": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
-      "url": "https://blog.de.playstation.com/2026/12/17/mega-man-dual-override-erscheint-am-23-april-2027-fuer-ps5/",
+      "title": "Das Dezember-Update für Marvel‘s Wolverine erscheint heute und bringt erweiterte Kampfoptionen, einen „Dauerhafter Tod“-Modus und mehr",
+      "url": "https://blog.de.playstation.com/2026/12/21/das-dezember-update-fuer-marvels-wolverine-erscheint-heute-und-bringt-erweiterte-kampfoptionen-einen-dauerhafter-tod-modus-und-mehr/",
+      "source": "PlayStation Blog DE",
+      "category": "release"
+    },
+    {
+      "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+      "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
       "type": "editorial"
     },
     {
-      "title": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
-      "url": "https://blog.de.playstation.com/2026/12/14/outbound-ein-blick-hinter-die-kulissen-des-updates-meet-the-locals-ab-sofort-auf-ps5-verfuegbar/",
+      "title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
+      "url": "https://blog.de.playstation.com/2026/12/28/wie-moderne-indie-games-die-fruehe-playstation-aera-einfangen/",
       "type": "editorial"
     },
     {
-      "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
-      "url": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
+      "title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
+      "url": "https://blog.de.playstation.com/2026/12/21/tagah-schliesst-sich-avatar-legends-the-fighting-game-auf-ps5-an/",
       "type": "editorial"
     }
   ],
   "editorial": [
     {
-      "title": "PS Blog Spiel des Jahres 2026: Das sind die Gewinner",
-      "url": "https://blog.de.playstation.com/2026/12/18/ps-blog-spiel-des-jahres-2026-das-sind-die-gewinner/",
-      "category": "news",
-      "score": 50
+      "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+      "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+      "category": "psplus",
+      "score": 85
     }
   ],
   "health": {
-    "status": "warning",
-    "checkedAt": "2026-12-18T13:57:40.910Z",
+    "status": "ok",
+    "checkedAt": "2026-12-30T22:25:40.852Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
-    "warnings": 1,
+    "warnings": 0,
     "storeDiscoveryMode": "no-active-campaign",
     "storeProductsVerified": 0,
     "storeDealsSelected": 0,
     "enrichedTitles": 4,
     "detailTitles": 7,
-    "automationNotes": 1,
+    "automationNotes": 0,
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-18T13:57:14.784Z"
+    "lastSuccessfulCheck": "2026-12-30T22:25:40.852Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-18T13:57:40.910Z",
-    "errors": [
-      "Automation: PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
-    ],
+    "checkedAt": "2026-12-30T22:25:40.852Z",
+    "errors": [],
     "sources": [
       {
         "name": "PlayStation Blog",
@@ -160,23 +164,26 @@
     ]
   },
   "gameDetails": {
-    "Mega Man: Dual Override erscheint am 23. April 2027 für PS5": {},
-    "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar": {},
-    "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird": {},
-    "Dead Island 2": {
-      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
-      "storeUrl": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
-      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
-      "title": "Dead Island 2"
+    "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2": {},
+    "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen": {},
+    "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an": {},
+    "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 04.01.",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10009018",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+      "title": "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition"
     },
-    "Tomb Raider IV – VI Remastered": {
-      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11."
+    "Dragon Ball Xenoverse 2": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 04.01.",
+      "storeUrl": "https://store.playstation.com/de-de/concept/217012",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+      "title": "Dragon Ball Xenoverse 2"
     },
-    "Monster Train 2": {
-      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 30.11.",
-      "storeUrl": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880",
-      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
-      "title": "Monster Train 2"
+    "Amnesia: The Bunker": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 04.01.",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007451",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
+      "title": "Amnesia: The Bunker"
     },
     "EA SPORTS FC 27": {
       "pageUrl": "https://www.playstation.com/de-de/games/ea-sports-fc/",
@@ -198,18 +205,18 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-18T13:57:25.295Z",
+    "checkedAt": "2026-12-30T22:25:30.909Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
     "warnings": []
   },
   "resolvedSources": {
-    "psPlusMonthly": "https://blog.de.playstation.com/2026/10/28/playstation-plus-monatliche-spiele-fuer-november-dead-island-2-mehr/",
+    "psPlusMonthly": "https://blog.de.playstation.com/2026/11/25/playstation-plus-monatliche-spiele-fuer-dezember-2026/",
     "psPlusStoreUrls": {
-      "Dead Island 2": "https://store.playstation.com/product/EP4062-PPSA09377_00-DI2MAINUSKPS5000",
-      "Tomb Raider IV – VI Remastered": "https://store.playstation.com/product/EP1875-PPSA18151_00-TOMBRAIDER456225",
-      "Monster Train 2": "https://store.playstation.com/product/EP8909-PPSA25758_00-0047300101977880"
+      "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition": "https://store.playstation.com/de-de/concept/10009018",
+      "Dragon Ball Xenoverse 2": "https://store.playstation.com/de-de/concept/217012",
+      "Amnesia: The Bunker": "https://store.playstation.com/de-de/concept/10007451"
     },
     "monthlyReleases": "https://blog.de.playstation.com/?p=204875",
     "releaseStoreUrls": {
@@ -251,15 +258,13 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-18T13:57:24.855Z",
+    "checkedAt": "2026-12-30T22:25:30.472Z",
     "month": "Dezember",
     "year": 2026,
-    "notes": [
-      "PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht."
-    ]
+    "notes": []
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-18T13:57:24.953Z",
+    "checkedAt": "2026-12-30T22:25:30.553Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -272,51 +277,44 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-18T13:57:29.475Z",
-    "verified": 2,
-    "missing": [
-      "Tomb Raider IV – VI Remastered"
-    ],
-    "warnings": [
-      "Dead Island 2: Produktidentitaet oder Cover nicht bestaetigt",
-      "Tomb Raider IV – VI Remastered: Produktidentitaet oder Cover nicht bestaetigt"
-    ]
+    "checkedAt": "2026-12-30T22:25:32.125Z",
+    "verified": 3,
+    "missing": [],
+    "warnings": []
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-18T13:57:22.942Z",
-    "date": "18.12.2026",
+    "checkedAt": "2026-12-30T22:25:26.802Z",
+    "date": "30.12.2026",
     "maxAgeDays": 21,
     "selected": [
       {
-        "title": "Mega Man: Dual Override erscheint am 23. April 2027 für PS5",
-        "date": "17.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/17/mega-man-dual-override-erscheint-am-23-april-2027-fuer-ps5/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/fc0bac550652def04cdfacd1e2ba2a3f15223627.jpg"
+        "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+        "date": "30.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/70b36821deee6d4a8585b2bca9cfbaad34dc5f69-scaled.png"
       },
       {
-        "title": "Outbound: Ein Blick hinter die Kulissen des Updates Meet the Locals, ab sofort auf PS5 verfügbar",
-        "date": "14.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/14/outbound-ein-blick-hinter-die-kulissen-des-updates-meet-the-locals-ab-sofort-auf-ps5-verfuegbar/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/8ad5453d1e476a9406ae7714dc75202e23193c9e.jpg"
+        "title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
+        "date": "28.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/28/wie-moderne-indie-games-die-fruehe-playstation-aera-einfangen/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-PS1-Style-Games-Blog.jpg"
       },
       {
-        "title": "Blick hinter die Kulissen: Wie die PS5-Konsole auf Qualität und Zuverlässigkeit getestet wird",
-        "date": "17.12.2026",
-        "url": "https://blog.de.playstation.com/2026/12/17/blick-hinter-die-kulissen-wie-die-ps5-auf-qualitaet-und-zuverlaessigkeit-getestet-wird/",
-        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image_.png"
+        "title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
+        "date": "21.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/21/tagah-schliesst-sich-avatar-legends-the-fighting-game-auf-ps5-an/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c6974df25ca53f7aca3e546b8115963daca811b0-scaled.jpg"
       }
     ]
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-18T13:57:29.865Z",
-    "berlinDate": "2026-12-18",
+    "checkedAt": "2026-12-30T22:25:32.485Z",
+    "berlinDate": "2026-12-30",
     "newPostsToday": 1,
     "staleRelativeCopyFixed": 0,
     "errors": [],
-    "warnings": [
-      "PS Plus: kein verifiziertes Produktcover für Tomb Raider IV – VI Remastered"
-    ]
+    "warnings": []
   }
 }
