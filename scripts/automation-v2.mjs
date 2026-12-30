@@ -1,3 +1,4 @@
+import { monthlyHeading, identifiedLineup } from './lib/monthly-games.mjs';
 import fs from 'node:fs/promises';
 import {readMonthlyEdition,monthlyCandidatePriority} from '../lib/ps-plus-monthly-selection.mjs';
 
@@ -159,15 +160,15 @@ function parsePsPlus(html, sourceUrl) {
   const games = [];
   for (const m of html.matchAll(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/gi)) {
     const raw = strip(m[1]);
-    const platformMatch = raw.match(/\|\s*((?:PS[45](?:\s*,\s*)?)+)\s*$/i);
-    if (!platformMatch) continue;
-    const title = raw.slice(0, raw.lastIndexOf('|')).trim();
-    if (!title || /letzte chance|playstation plus/i.test(title)) continue;
+    const entry = monthlyHeading(raw);
+    if (!entry) continue;
+    const section = html.slice(m.index, m.index + 12000);
+    const nextHeading = section.slice(m[0].length).search(/<h[2-4]\b/i);
+    const block = nextHeading < 0 ? section : section.slice(0, m[0].length + nextHeading);
     games.push({
-      title,
-      platform: platformMatch[1].replace(/\s*,\s*/g, ' · '),
+      ...entry,
       image: imageNear(html, m.index || 0),
-      storeUrl: storeUrlNear(html, m.index || 0)
+      storeUrl: storeUrlNear(block, 0)
     });
   }
 
@@ -298,6 +299,11 @@ try {
 }
 
 try {
+  let monthlyCatalog = [];
+  try {
+    const catalog = JSON.parse(await fs.readFile(new URL('../data/ps-plus-catalog.json', import.meta.url), 'utf8'));
+    if (Array.isArray(catalog.games)) monthlyCatalog = catalog.games;
+  } catch { notes.push('PS Plus: Katalog für die Store-Zuordnung nicht verfügbar.'); }
   const candidates = discoverArticle(feedPosts, 'plus');
   // Prefer independently announced current editions, then explicitly verified known sources.
   // A stale configured URL may never replace an already current issue.
@@ -307,6 +313,7 @@ try {
     try {
       const page = await get(url);
       const parsed = parsePsPlus(page.text, page.url);
+      parsed.games = identifiedLineup(parsed.games, radar.plusGames || [], monthlyCatalog);
       if (parsed.games.length < 3) continue;
       const rank = monthlyCandidatePriority(parsed.edition, parsed.window, today);
       if (rank < 0) continue;
@@ -337,6 +344,8 @@ try {
     setResolved('psPlusMonthly', selected.url);
     setResolved('psPlusStoreUrls', Object.fromEntries(parsed.games.filter((g) => g.storeUrl).map((g) => [g.title, g.storeUrl])));
   } else {
+    radar.psplusTitle = 'Zuletzt bestätigte Spiele';
+    radar.psplusText = 'Aktuelle Verfügbarkeit nicht bestätigt – offizielle Ankündigung prüfen.';
     notes.push('PS Plus: Keine explizit datierte, aktuell gültige Monatsausgabe bestätigt; unverifizierte Quellen überschreiben den letzten Stand nicht.');
   }
 } catch (e) {

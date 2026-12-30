@@ -1,3 +1,4 @@
+import { monthlyHeading } from './lib/monthly-games.mjs';
 import fs from 'node:fs/promises';
 
 const radarPath = new URL('../data/radar.json', import.meta.url);
@@ -213,8 +214,9 @@ function parsePsPlus(html) {
 
   for (const heading of headings) {
     const raw = strip(heading[1]);
-    const title = raw.replace(/\s*[|–-]\s*PS[45](?:\s*[/,]\s*PS[45])?.*$/i, '').trim();
-    if (!/\bPS[45]\b/i.test(raw)) continue;
+    const entry = monthlyHeading(raw);
+    if (!entry) continue;
+    const { title } = entry;
     if (new RegExp(`PlayStation Plus|monatliche Spiele|Spielekatalog|${monthPattern}`, 'i').test(title)) continue;
     if (title.length < 2 || title.length > 90) continue;
     games.push({ title, image: nearbyImage(html, heading.index ?? 0) });
@@ -236,23 +238,6 @@ function parsePsPlus(html) {
     } : null,
     label: month ? `${month[1].toUpperCase()} ${month[2]}` : null
   };
-}
-
-function applyPsPlus(parsed) {
-  if (!parsed?.games || parsed.games.length < 3) return false;
-  const oldImages = new Map((radar.plusGames || []).map((game) => [game.title.toLowerCase(), game.image]));
-  const usable = parsed.games.map((game) => ({
-    title: game.title,
-    image: game.image || oldImages.get(game.title.toLowerCase()) || null
-  })).filter((game) => game.image);
-  if (usable.length < 3) return false;
-
-  radar.plusGames = usable.slice(0, 4);
-  const prettyMonth = parsed.label ? parsed.label.split(' ')[0] : null;
-  radar.psplusTitle = `${prettyMonth ? prettyMonth[0] + prettyMonth.slice(1).toLowerCase() : 'Aktuelle'}-Spiele sind live`;
-  if (parsed.range) radar.psplusText = `Verfügbar bis ${String(parsed.range.toDay).padStart(2, '0')}.${monthNum(parsed.range.toMonth)}.`;
-  if (parsed.label) radar.psplusLabel = parsed.label;
-  return true;
 }
 
 function parseEA(html) {
@@ -342,11 +327,11 @@ try {
 try {
   const body = await get(sources.psPlusMonthly);
   const parsed = parsePsPlus(body.text);
-  const updated = applyPsPlus(parsed);
+  // Only automation-v2 may replace the lineup after edition and identity checks.
   checks.psPlusMonthly = {
     ok: true,
     bytes: body.text.length,
-    updated,
+    updated: false,
     parsed: { ...parsed, games: parsed.games.map((game) => ({ title: game.title, hasImage: Boolean(game.image) })) }
   };
 } catch (error) {
