@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T22:25:12.299Z",
+  "checkedAt": "2026-12-31T15:20:24.205Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
@@ -54,66 +54,11 @@
         "pubDate": "Fri, 18 Dec 2026 13:00:00 +0000"
       }
     ],
-    "newPosts": [
-      {
-        "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
-        "link": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
-        "pubDate": "Wed, 30 Dec 2026 17:54:12 +0000",
-        "category": "psplus"
-      },
-      {
-        "title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
-        "link": "https://blog.de.playstation.com/2026/12/28/wie-moderne-indie-games-die-fruehe-playstation-aera-einfangen/",
-        "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Klassikerkatalog: 10 PS-Plus-Titel aus dem Jahr 2026, die einen erneuten Blick wert sind",
-        "link": "https://blog.de.playstation.com/2026/12/22/klassikerkatalog-10-ps-plus-titel-aus-dem-jahr-2026-die-einen-erneuten-blick-wert-sind/",
-        "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
-        "link": "https://blog.de.playstation.com/2026/12/21/tagah-schliesst-sich-avatar-legends-the-fighting-game-auf-ps5-an/",
-        "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Das Dezember-Update für Marvel‘s Wolverine erscheint heute und bringt erweiterte Kampfoptionen, einen „Dauerhafter Tod“-Modus und mehr",
-        "link": "https://blog.de.playstation.com/2026/12/21/das-dezember-update-fuer-marvels-wolverine-erscheint-heute-und-bringt-erweiterte-kampfoptionen-einen-dauerhafter-tod-modus-und-mehr/",
-        "pubDate": "Mon, 21 Dec 2026 16:00:00 +0000",
-        "category": "release"
-      },
-      {
-        "title": "S.T.A.L.K.E.R. 2: Mods ab sofort auf PS5 installierbar",
-        "link": "https://blog.de.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-ab-sofort-auf-ps5-installierbar/",
-        "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
-        "category": "news"
-      },
-      {
-        "title": "PlayStation Store: Die Januar-Angebote starten am 21. Dezember",
-        "link": "https://blog.de.playstation.com/2026/12/21/playstation-store-die-januar-angebote-starten-am-21-dezember/",
-        "pubDate": "Mon, 21 Dec 2026 13:00:00 +0000",
-        "category": "store"
-      },
-      {
-        "title": "Final Fantasy X: Interview zum 25-jährigen Jubiläum",
-        "link": "https://blog.de.playstation.com/2026/12/21/final-fantasy-x-interview-zum-25-jaehrigen-jubilaeum/",
-        "pubDate": "Mon, 21 Dec 2026 12:15:53 +0000",
-        "category": "news"
-      },
-      {
-        "title": "Fate/Extra Record: Demo ab sofort für PS5 erhältlich",
-        "link": "https://blog.de.playstation.com/2026/12/18/fate-extra-record-demo-ab-sofort-fuer-ps5-erhaeltlich/",
-        "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
-        "category": "news"
-      }
-    ]
+    "newPosts": []
   },
   "monthlyReleases": {
     "ok": true,
-    "bytes": 206113,
+    "bytes": 205604,
     "schedule": [
       {
         "date": "03.09.",
@@ -164,7 +109,7 @@
   },
   "psPlusMonthly": {
     "ok": true,
-    "bytes": 177288,
+    "bytes": 176779,
     "updated": false,
     "parsed": {
       "games": [
@@ -185,7 +130,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-30T22:25:32.485Z",
+      "checkedAt": "2026-12-31T15:21:47.923Z",
       "parsed": 3,
       "accepted": [
         "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition",
@@ -202,7 +147,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 408117,
+    "bytes": 408110,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -215,7 +160,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173350,
+    "bytes": 173381,
     "updated": true,
     "parsed": {
       "price": "7,99 €",

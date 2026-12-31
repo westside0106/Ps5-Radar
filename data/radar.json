@@ -1,8 +1,8 @@
 {
-  "date": "30.12.2026",
-  "edition": "AUSGABE #079",
-  "newHeadline": "1 NEUE PLAYSTATION-MELDUNG",
-  "newCount": "30.12 · LIVE",
+  "date": "31.12.2026",
+  "edition": "AUSGABE #080",
+  "newHeadline": "RADAR-CHECK AKTUELL",
+  "newCount": "31.12 · LIVE",
   "leadTitle": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
   "leadDate": "30.12.2026",
   "leadMeta": "Kämpft gegen übernatürliche Krieger, kümmert euch um Geister, erkundet eine von Schneestürmen heimgesuchte Welt und zeigt eure Krallen mit den…",
@@ -46,9 +46,7 @@
   "storeEnd": null,
   "deals": [],
   "releases": [],
-  "quickItems": [
-    "Aktuelle-Spiele sind live"
-  ],
+  "quickItems": [],
   "leavingTitle": "Kein aktives Angebotsende",
   "leavingText": "Der Radar wartet auf die nächste verifizierte PlayStation-Store-Aktion.",
   "eaTitle": "FC™ 27 · 10h Trial ab 18.09.",
@@ -65,20 +63,8 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 30.12.2026 · 9/9 Quellen · 4/7 Details",
+  "radarCheck": "Stand 31.12.2026 · 9/9 Quellen · 4/7 Details",
   "sourceAlerts": [
-    {
-      "title": "Klassikerkatalog: 10 PS-Plus-Titel aus dem Jahr 2026, die einen erneuten Blick wert sind",
-      "url": "https://blog.de.playstation.com/2026/12/22/klassikerkatalog-10-ps-plus-titel-aus-dem-jahr-2026-die-einen-erneuten-blick-wert-sind/",
-      "source": "PlayStation Blog DE",
-      "category": "news"
-    },
-    {
-      "title": "Das Dezember-Update für Marvel‘s Wolverine erscheint heute und bringt erweiterte Kampfoptionen, einen „Dauerhafter Tod“-Modus und mehr",
-      "url": "https://blog.de.playstation.com/2026/12/21/das-dezember-update-fuer-marvels-wolverine-erscheint-heute-und-bringt-erweiterte-kampfoptionen-einen-dauerhafter-tod-modus-und-mehr/",
-      "source": "PlayStation Blog DE",
-      "category": "release"
-    },
     {
       "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
       "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
@@ -95,17 +81,10 @@
       "type": "editorial"
     }
   ],
-  "editorial": [
-    {
-      "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
-      "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
-      "category": "psplus",
-      "score": 85
-    }
-  ],
+  "editorial": [],
   "health": {
     "status": "ok",
-    "checkedAt": "2026-12-30T22:25:40.852Z",
+    "checkedAt": "2026-12-31T15:21:58.535Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
@@ -119,10 +98,10 @@
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-30T22:25:40.852Z"
+    "lastSuccessfulCheck": "2026-12-31T15:21:58.535Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-30T22:25:40.852Z",
+    "checkedAt": "2026-12-31T15:21:58.535Z",
     "errors": [],
     "sources": [
       {
@@ -205,7 +184,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-30T22:25:30.909Z",
+    "checkedAt": "2026-12-31T15:21:46.911Z",
     "titles": 7,
     "fetched": 1,
     "enriched": 4,
@@ -258,13 +237,13 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-30T22:25:30.472Z",
+    "checkedAt": "2026-12-31T15:21:46.434Z",
     "month": "Dezember",
     "year": 2026,
     "notes": []
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-30T22:25:30.553Z",
+    "checkedAt": "2026-12-31T15:21:46.528Z",
     "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
     "activeCampaign": false,
     "staticLinks": 0,
@@ -277,15 +256,15 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-30T22:25:32.125Z",
+    "checkedAt": "2026-12-31T15:21:47.555Z",
     "verified": 3,
     "missing": [],
     "warnings": []
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-30T22:25:26.802Z",
-    "date": "30.12.2026",
+    "checkedAt": "2026-12-31T15:21:14.137Z",
+    "date": "31.12.2026",
     "maxAgeDays": 21,
     "selected": [
       {
@@ -310,9 +289,9 @@
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-30T22:25:32.485Z",
-    "berlinDate": "2026-12-30",
-    "newPostsToday": 1,
+    "checkedAt": "2026-12-31T15:21:47.923Z",
+    "berlinDate": "2026-12-31",
+    "newPostsToday": 0,
     "staleRelativeCopyFixed": 0,
     "errors": [],
     "warnings": []
