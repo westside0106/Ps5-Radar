@@ -28,6 +28,7 @@ try {
   await page.goto(`${baseUrl}/radar`, { waitUntil: 'domcontentloaded' });
   await page.locator('.magazine').waitFor({ state: 'visible', timeout: 20000 });
   await page.addStyleTag({ content: `
+    .radar-global-navigation,
     .watchlist-dock,
     nextjs-portal,
     [data-next-badge-root],

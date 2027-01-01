@@ -114,19 +114,23 @@ for(const [engine,widths] of [[chromium,[320,375,390,430,768,1280]],[webkit,[320
    if(method==='PUT')return route.fulfill({json:{ok:true,checked:testCloudRules.length,created:0,matched:0}});
    return route.fulfill({json:{read:true}});
   });
+  // Use completed UTC days within the rolling history, even across a month boundary.
+  const historyAnchor=Date.now();
+  const historyDay=new Date(historyAnchor-86400000).toISOString().slice(0,10);
+  const outageDay=new Date(historyAnchor-2*86400000).toISOString().slice(0,10);
   await page.route('**/zentrale/api/source-history',async route=>{
    if(route.request().method()==='GET')return route.fulfill({json:{
     configured:true,
-    checks:[{source_id:'igdb',run_day:'2026-11-21',checked_at:'2026-11-21T03:34:00Z',
+    checks:[{source_id:'igdb',run_day:historyDay,checked_at:historyDay+'T03:34:00Z',
      status:'error',detail:'Twitch OAuth 403',
-     latest_checked_at:'2026-11-21T03:56:00Z',latest_status:'healthy',latest_detail:'OAuth OK'}],
-    transitions:[{id:1,source_id:'igdb',run_day:'2026-11-21',
-     previous_status:'error',status:'healthy',previous_checked_at:'2026-11-21T03:34:00Z',
-     checked_at:'2026-11-21T03:56:00Z',detail:'OAuth OK'}],
-    events:[{id:'rawg:outage:2026-11-20',source_id:'rawg',event:'outage',status:'error',detail:'Zwei problematische Prüfungen.',created_at:'2026-11-21T09:00:00Z',read_at:null}],
+     latest_checked_at:historyDay+'T03:56:00Z',latest_status:'healthy',latest_detail:'OAuth OK'}],
+    transitions:[{id:1,source_id:'igdb',run_day:historyDay,
+     previous_status:'error',status:'healthy',previous_checked_at:historyDay+'T03:34:00Z',
+     checked_at:historyDay+'T03:56:00Z',detail:'OAuth OK'}],
+    events:[{id:'rawg:outage:'+outageDay,source_id:'rawg',event:'outage',status:'error',detail:'Zwei problematische Prüfungen.',created_at:historyDay+'T09:00:00Z',read_at:null}],
     summary:[{source_id:'igdb',total:1,healthy:0,degraded:0,errors:1,
-     last:{checked_at:'2026-11-21T03:34:00Z',status:'error',
-      latest_checked_at:'2026-11-21T03:56:00Z',latest_status:'healthy'}}]
+     last:{checked_at:historyDay+'T03:34:00Z',status:'error',
+      latest_checked_at:historyDay+'T03:56:00Z',latest_status:'healthy'}}]
    }});
    if(route.request().method()==='PATCH')return route.fulfill({json:{ok:true,updated:true}});
    return route.fulfill({status:405});
@@ -253,6 +257,13 @@ for(const [engine,widths] of [[chromium,[320,375,390,430,768,1280]],[webkit,[320
    if(width<=430){
     const navCurrent=page.locator('.radar-global-links a[aria-current="page"]');
     await navCurrent.waitFor();
+    // The server-rendered current link is visible before hydration aligns the rail.
+    await page.waitForFunction(()=>{
+      const el=document.querySelector('.radar-global-links a[aria-current="page"]');
+      if(!el)return false;
+      const r=el.getBoundingClientRect(),n=el.parentElement.getBoundingClientRect();
+      return r.width>0&&r.left>=n.left-3&&r.right<=n.right+3;
+    },null,{timeout:3000});
     const navVisible=await navCurrent.evaluate(el=>{
       const r=el.getBoundingClientRect(),n=el.parentElement.getBoundingClientRect();
       return r.left>=n.left-3&&r.right<=n.right+3;
@@ -385,6 +396,8 @@ for(const [engine,widths] of [[chromium,[320,375,390,430,768,1280]],[webkit,[320
        assert.ok(await historyPanel.getByText('Zuletzt gespeichert',{exact:false}).count(),'Latest saved state missing');
        assert.equal(await historyPanel.locator('[role=listitem][data-state=error][data-latest-state=healthy][data-changed=true]').count(),1,
         'IGDB day should preserve first error and latest recovered state');
+       const recovered=historyPanel.getByRole('list',{name:/IGDB/}).locator('[data-changed=true]');
+       assert.ok((await recovered.getAttribute('aria-label')).startsWith(historyDay+' ·'),'Wrong UTC day for IGDB recovery');
        assert.equal(await historyPanel.locator('[aria-label="Gespeicherte Statuswechsel"] article').count(),1,
         'History must show recovered IGDB transition');
       await page.getByRole('button',{name:'Als gelesen markieren'}).click();

@@ -34,3 +34,8 @@
  .head h4{font-size:clamp(20px,6.1vw,24px)!important;letter-spacing:-.052em!important}
  .fileInput input{font-size:10px}
 }
+
+/* Keep intrinsic grid widths inside the card after an order import. */
+.root,.loaded,.entries,.chart {grid-template-columns:minmax(0,1fr)}
+.root>*,.loaded>*,.metrics>*,.classes>* {min-width:0;overflow-wrap:anywhere}
+@media(max-width:760px){.columns{grid-template-columns:minmax(0,1fr)}}
