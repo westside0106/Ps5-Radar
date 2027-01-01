@@ -1,3 +1,4 @@
+import {directOffer,readProduct} from './lib/direct-offer.mjs';
 import fs from 'node:fs/promises';
 
 const radarPath = new URL('../data/radar.json', import.meta.url);
@@ -101,6 +102,7 @@ try {
   radar.releases=future.map(({date,title})=>({date,title}));
 } catch(e) { fatal.push(`Releases: ${e.message}`); }
 
+const directCount=radar.storeDiscovery?.mode==='direct-products'?(radar.deals||[]).length:0;
 const storeEnd=radar.storeEnd?new Date(radar.storeEnd):null; const storeActive=Boolean(storeEnd&&!Number.isNaN(storeEnd.getTime())&&storeEnd.getTime()>now.getTime());
 if (!storeActive) {
   if ((radar.deals||[]).length) warnings.push('Store: abgelaufene oder fehlende Kampagne erkannt; Deals wurden entfernt');
@@ -111,11 +113,28 @@ if (!storeActive) {
   for (const deal of radar.deals||[]) {
     const url=urls[deal.title]||(sources.storeDeals||[]).find((x)=>x.title===deal.title)?.url;
     if (!url) { warnings.push(`Store ${deal.title}: keine Produktquelle aufgelöst`); continue; }
-    try { const html=await get(url); const parsed=parsePrimarySale(html,deal.title); valid.push({...deal,...parsed}); } catch(e) { warnings.push(`Store ${deal.title}: ${e.message}`); }
+    try { const direct=radar.storeDiscovery?.mode==='direct-products';
+      const html=direct?await readProduct(url):await get(url);
+      const parsed=parsePrimarySale(html,deal.title);
+      if(direct){
+        const offer=directOffer(html,{title:deal.title,url},Date.now());
+        if(!offer||offer.end!==radar.storeEnd||['price','oldPrice','discount'].some(k=>offer[k]!==parsed[k]||offer[k]!==deal[k]))throw Error('Produktangebot geändert');
+      }
+      valid.push({...deal,...parsed}); } catch(e) { warnings.push(`Store ${deal.title}: ${e.message}`); }
+  }
+  if(radar.storeDiscovery?.mode==='direct-products'){
+    if(valid.length<2){
+      warnings.push('Weniger als zwei erneut bestätigte Store-Angebote');
+      valid.length=0;
+      radar.storeEnd=null;
+      radar.leavingText='Keine bestätigte Angebotsfrist.';
+    }
+    radar.resolvedSources.storeDeals=Object.fromEntries(valid.map(row=>[row.title,urls[row.title]]));
+    radar.storeDiscovery.selected=valid.length;
   }
   radar.deals=valid;
-  radar.leavingTitle='Aktuelle Store-Aktion endet bald';
-  if (!valid.length) { radar.storeTitle='Keine verifizierten Top-Deals'; radar.storeText='Die aktive Store-Aktion wurde erkannt, aber aktuell konnte kein Deal sicher gegen eine Produktseite validiert werden.'; }
+  radar.leavingTitle=radar.storeEnd?'Aktuelle Store-Aktion endet bald':'Kein aktives Angebotsende';
+  if (!valid.length) { radar.storeTitle='Keine verifizierten Top-Deals'; radar.storeText=!radar.storeEnd?'Keine zwei bestätigten Produktangebote.':'Die aktive Store-Aktion wurde erkannt, aber aktuell konnte kein Deal sicher gegen eine Produktseite validiert werden.'; }
 }
 
 try {
@@ -130,4 +149,6 @@ radar.sourceCheck={...(radar.sourceCheck||{}),errors:[...fatal,...warnings]};
 await fs.writeFile(radarPath,JSON.stringify(radar,null,2)+'\n');
 if (fatal.length) { console.error(fatal.join('\n')); process.exit(1); }
 await writeValidatedArchive();
+// The workflow validates twice, once after price recording. Withdraw any lost signals.
+if(directCount>radar.deals.length)await import('./record-price-history.mjs');
 console.log(`Radar V2 validation passed; storeDeals=${radar.deals.length}; warnings=${warnings.length}.`);

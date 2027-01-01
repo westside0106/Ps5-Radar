@@ -25,7 +25,7 @@ async function get(url) {
       'user-agent':'Mozilla/5.0 PlayStation-Radar/2.0',
       'accept-language':'de-DE,de;q=0.9,en;q=0.7'
     },
-    redirect:'follow'
+    redirect:'follow', signal:AbortSignal.timeout(8000)
   });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return { text: await res.text(), url: res.url };
@@ -62,12 +62,13 @@ function localIso(year, month, day, hour, minute) {
   return `${year}-${String(month).padStart(2,'0')}-${String(day).padStart(2,'0')}T${String(hour).padStart(2,'0')}:${String(minute).padStart(2,'0')}:00${berlinOffset(year,month,day,hour)}`;
 }
 
-const page = await get(sources.storeCampaign);
+const page = await get(sources.storeCampaign).catch(()=>null);
+if(!page){console.warn('Campaign unavailable, checking individual products.');process.exit(0);}
 const text = strip(page.text);
 const monthRe = MONTHS.join('|');
 const re = new RegExp(`\\bvon\\b[^0-9]{0,40}(\\d{1,2})\\.\\s*(${monthRe})[^0-9]{0,50}(?:(\\d{1,2}):(\\d{2})\\s*Uhr)?[\\s\\S]{0,180}?\\bbis\\b[^0-9]{0,40}(\\d{1,2})\\.\\s*(${monthRe})[^0-9]{0,50}(?:(\\d{1,2}):(\\d{2})\\s*Uhr)?`, 'i');
 const match = text.match(re);
-if (!match) throw new Error('Configured Store campaign window could not be parsed.');
+if (!match) {console.warn('Campaign dates unavailable, checking individual products.');process.exit(0);}
 
 const startMonth = monthNumber(match[2]);
 const endMonth = monthNumber(match[6]);

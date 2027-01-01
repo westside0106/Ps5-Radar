@@ -100,6 +100,7 @@ function signalFor(game, deal, storeEnd, now, membership = null) {
   const base = {
     version: 1,
     activeDeal,
+    offerEndsAt: activeDeal ? new Date(endMs).toISOString() : null,
     subscriptionIncluded: Boolean(membership),
     subscriptionLabel: membership || null,
     confidence,

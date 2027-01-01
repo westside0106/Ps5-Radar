@@ -1,3 +1,4 @@
+import {directOffer,readProduct,productId} from './lib/direct-offer.mjs';
 import fs from 'node:fs/promises';
 
 const radarPath = new URL('../data/radar.json', import.meta.url);
@@ -140,15 +141,59 @@ async function pool(items, limit, worker) {
 }
 
 const telemetry = { checkedAt:new Date().toISOString(), collection:collectionUrl, activeCampaign:Boolean(campaignEnd && !Number.isNaN(campaignEnd.getTime()) && campaignEnd.getTime() > now.getTime()), staticLinks:0, browserLinks:0, links:0, fetched:0, verified:0, selected:0, mode:'not-run', warnings:[] };
-if (!telemetry.activeCampaign || !collectionUrl) {
-  telemetry.mode = !telemetry.activeCampaign ? 'no-active-campaign' : 'no-collection';
-  radar.storeDiscovery = telemetry;
-  await fs.writeFile(radarPath, JSON.stringify(radar,null,2)+'\n');
-  console.log(`Store discovery skipped: ${telemetry.mode}.`);
-  process.exit(0);
-}
-
-try {
+const repeatDirect = radar.storeDiscovery?.mode==='direct-products' && !radar.resolvedSources?.storeCampaign;
+if (!telemetry.activeCampaign || !collectionUrl || repeatDirect) {
+  if(repeatDirect)telemetry.activeCampaign=false;
+  const sources=JSON.parse(await fs.readFile(new URL('../data/sources.json',import.meta.url),'utf8'));
+  const seen=new Set();
+  const candidates=(sources.storeDeals||[]).filter(s=>{
+    const id=productId(s.url);
+    if(!id||seen.has(id))return false;
+    seen.add(id);
+    return true;
+  }).slice(0,12);
+  telemetry.links=candidates.length;
+  const results=await pool(candidates,3,async source=>{
+    const html=await readProduct(source.url);
+    telemetry.fetched++;
+    const offer=directOffer(html,source,Date.now());
+    const row=parseProduct(html,source.url);
+    if(!offer||!row||row.price!==offer.price||row.oldPrice!==offer.oldPrice||row.discount!==offer.discount)return null;
+    return {...row,title:source.title,end:offer.end};
+  });
+  const groups=new Map();
+  for(const row of results){
+    if(!row?.end)continue;
+    const group=groups.get(row.end)||[];
+    if(!group.some(x=>x.title.toLowerCase()===row.title.toLowerCase()))group.push(row);
+    groups.set(row.end,group);
+  }
+  const best=[...groups.values()].sort((a,b)=>b.length-a.length)[0]||[];
+  telemetry.verified=results.filter(x=>x?.end).length;
+  if(telemetry.fetched<candidates.length)telemetry.warnings.push('Einzelne Produktseiten waren nicht erreichbar.');
+  if(best.length>=2){
+    const rows=best.sort((a,b)=>b._score-a._score).slice(0,3);
+    radar.deals=rows.map(({sourceUrl,_score,end,...deal})=>deal);
+    radar.storeEnd=rows[0].end;
+    radar.storeTitle='Aktuelle Store-Top-Deals';
+    radar.storeText='Direkt auf den deutschen Produktseiten geprüfte Kaufangebote.';
+    radar.leavingTitle='Store-Angebote laufen aus';
+    radar.leavingText='Angebote gültig bis '+new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',dateStyle:'medium',timeStyle:'short'}).format(new Date(radar.storeEnd))+' Uhr.';
+    radar.resolvedSources={...radar.resolvedSources,storeDeals:Object.fromEntries(rows.map(x=>[x.title,x.sourceUrl]))};
+    delete radar.resolvedSources.storeCampaign;
+    delete radar.resolvedSources.storeCollection;
+    telemetry.mode='direct-products';
+    telemetry.selected=rows.length;
+    telemetry.collection=null;
+  }else{
+    telemetry.mode='insufficient-direct-products';
+    if(repeatDirect||!telemetry.activeCampaign){
+      radar.deals=[];
+      radar.storeEnd=null;
+      radar.resolvedSources={...radar.resolvedSources,storeDeals:{}};
+    }
+  }
+} else try {
   const collection = await get(collectionUrl);
   let links = productLinks(collection.text);
   telemetry.staticLinks = links.length;
