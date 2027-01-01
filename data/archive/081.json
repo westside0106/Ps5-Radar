@@ -101,16 +101,16 @@
   "editorial": [],
   "health": {
     "status": "ok",
-    "checkedAt": "2027-01-01T04:15:09.442Z",
+    "checkedAt": "2027-01-01T04:32:00.375Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
     "warnings": 0,
-    "lastSuccessfulCheck": "2027-01-01T04:14:39.414Z",
+    "lastSuccessfulCheck": "2027-01-01T04:31:18.860Z",
     "editorialFreshness": "ok"
   },
   "sourceCheck": {
-    "checkedAt": "2027-01-01T04:14:39.414Z",
+    "checkedAt": "2027-01-01T04:31:18.860Z",
     "errors": [],
     "sources": [
       {
@@ -231,7 +231,7 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2027-01-01T04:15:06.710Z",
+    "checkedAt": "2027-01-01T04:31:58.790Z",
     "titles": 9,
     "fetched": 3,
     "enriched": 6,
@@ -285,7 +285,7 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2027-01-01T04:15:05.920Z",
+    "checkedAt": "2027-01-01T04:31:52.052Z",
     "month": "Januar",
     "year": 2027,
     "notes": [],
@@ -299,7 +299,7 @@
     }
   },
   "storeDiscovery": {
-    "checkedAt": "2027-01-01T04:15:06.005Z",
+    "checkedAt": "2027-01-01T04:31:58.085Z",
     "collection": null,
     "activeCampaign": false,
     "staticLinks": 0,
@@ -312,14 +312,14 @@
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2027-01-01T04:15:09.115Z",
+    "checkedAt": "2027-01-01T04:32:00.104Z",
     "verified": 3,
     "missing": [],
     "warnings": []
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2027-01-01T04:15:05.201Z",
+    "checkedAt": "2027-01-01T04:31:45.008Z",
     "date": "01.01.2027",
     "maxAgeDays": 21,
     "selected": [
@@ -345,8 +345,8 @@
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-31T15:21:47.923Z",
-    "berlinDate": "2026-12-31",
+    "checkedAt": "2027-01-01T04:15:09.557Z",
+    "berlinDate": "2027-01-01",
     "newPostsToday": 0,
     "staleRelativeCopyFixed": 0,
     "errors": [],

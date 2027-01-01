@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T04:14:39.414Z",
+  "checkedAt": "2027-01-01T04:31:18.860Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
@@ -130,7 +130,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2027-01-01T04:15:09.557Z",
+      "checkedAt": "2027-01-01T04:32:00.535Z",
       "parsed": 3,
       "accepted": [
         "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition",
@@ -147,7 +147,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 408108,
+    "bytes": 407867,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -173,7 +173,7 @@
     {
       "title": "Hogwarts Legacy",
       "ok": true,
-      "updated": false,
+      "updated": true,
       "parsed": {
         "prices": [
           "74,99 €",
@@ -202,7 +202,7 @@
     {
       "title": "Red Dead Redemption",
       "ok": true,
-      "updated": false,
+      "updated": true,
       "parsed": {
         "prices": [
           "19,99 €",
