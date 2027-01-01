@@ -1,8 +1,8 @@
 {
-  "date": "31.12.2026",
-  "edition": "AUSGABE #080",
+  "date": "01.01.2027",
+  "edition": "AUSGABE #081",
   "newHeadline": "RADAR-CHECK AKTUELL",
-  "newCount": "31.12 · LIVE",
+  "newCount": "01.01 · LIVE",
   "leadTitle": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
   "leadDate": "30.12.2026",
   "leadMeta": "Kämpft gegen übernatürliche Krieger, kümmert euch um Geister, erkundet eine von Schneestürmen heimgesuchte Welt und zeigt eure Krallen mit den…",
@@ -41,14 +41,31 @@
       "storeUrl": "https://store.playstation.com/de-de/concept/10007451"
     }
   ],
-  "storeTitle": "Keine verifizierten Top-Deals",
-  "storeText": "Derzeit wurde keine aktive offizielle Store-Aktion mit sicher verifizierbaren Top-Deals erkannt.",
-  "storeEnd": null,
-  "deals": [],
+  "storeTitle": "Aktuelle Store-Top-Deals",
+  "storeText": "Direkt auf den deutschen Produktseiten geprüfte Kaufangebote.",
+  "storeEnd": "2027-01-08T23:59:00.000Z",
+  "deals": [
+    {
+      "title": "Hogwarts Legacy",
+      "platform": "PS5",
+      "price": "7,49 €",
+      "oldPrice": "74,99 €",
+      "discount": "-90 %",
+      "image": null
+    },
+    {
+      "title": "Red Dead Redemption",
+      "platform": "PS4 · PS5",
+      "price": "19,99 €",
+      "oldPrice": "49,99 €",
+      "discount": "-60 %",
+      "image": null
+    }
+  ],
   "releases": [],
   "quickItems": [],
-  "leavingTitle": "Kein aktives Angebotsende",
-  "leavingText": "Der Radar wartet auf die nächste verifizierte PlayStation-Store-Aktion.",
+  "leavingTitle": "Aktuelle Store-Aktion endet bald",
+  "leavingText": "Angebote gültig bis 09.01.2027, 00:59 Uhr.",
   "eaTitle": "FC™ 27 · 10h Trial ab 18.09.",
   "benefitsText": "EA Play: FC™ 27 · 10h Trial ab 18.09.; 10 % auf digitale EA-Käufe; Monatliche Mitgliederbelohnungen; The Play List.",
   "eaItems": [
@@ -63,7 +80,7 @@
     "PS Plus Extra",
     "PS Plus Premium"
   ],
-  "radarCheck": "Stand 31.12.2026 · 9/9 Quellen · 4/7 Details",
+  "radarCheck": "Stand 01.01.2027 · 9/9 Quellen · Store 2 geprüft · 6/9 Details",
   "sourceAlerts": [
     {
       "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
@@ -84,24 +101,24 @@
   "editorial": [],
   "health": {
     "status": "ok",
-    "checkedAt": "2026-12-31T15:21:58.535Z",
+    "checkedAt": "2027-01-01T04:15:18.317Z",
     "okSources": 9,
     "totalSources": 9,
     "failedSources": 0,
     "warnings": 0,
-    "storeDiscoveryMode": "no-active-campaign",
-    "storeProductsVerified": 0,
-    "storeDealsSelected": 0,
-    "enrichedTitles": 4,
-    "detailTitles": 7,
+    "storeDiscoveryMode": "direct-products",
+    "storeProductsVerified": 2,
+    "storeDealsSelected": 2,
+    "enrichedTitles": 6,
+    "detailTitles": 9,
     "automationNotes": 0,
     "editorialFreshness": "ok",
     "temporalSemantics": "ok",
     "catalogFreshness": "ok",
-    "lastSuccessfulCheck": "2026-12-31T15:21:58.535Z"
+    "lastSuccessfulCheck": "2027-01-01T04:15:18.317Z"
   },
   "sourceCheck": {
-    "checkedAt": "2026-12-31T15:21:58.535Z",
+    "checkedAt": "2027-01-01T04:15:18.317Z",
     "errors": [],
     "sources": [
       {
@@ -164,6 +181,44 @@
       "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
       "title": "Amnesia: The Bunker"
     },
+    "Hogwarts Legacy": {
+      "description": "Open-World-Action-RPG in der Zaubererwelt des 19. Jahrhunderts mit Erkundung, Zaubersprüchen, Tierwesen und Charakterentwicklung.",
+      "publisher": "WARNER BROS. INTERACTIVE",
+      "genre": "Open-World-Action-RPG",
+      "release": "9.2.2023",
+      "platform": "PS5",
+      "psPlusStatus": "Im PS Plus Extra-Spielekatalog",
+      "gallery": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/dR9KJAKDW2izPbptHQbh3rnj.png",
+        "https://gmedia.playstation.com/is/image/SIEPDC/hogwarts-legacy-hero-banner-desktop-01-en-24jan22",
+        "https://i.ytimg.com/vi_webp/NTnok1LvKUk/maxresdefault.webp",
+        "https://i.ytimg.com/vi_webp/2AZmuZNu5LA/maxresdefault.webp",
+        "https://gmedia.playstation.com/is/image/SIEPDC/hogwarts-legacy-screen-01-ps5-en-02oct20",
+        "https://gmedia.playstation.com/is/image/SIEPDC/hogwarts-legacy-screen-02-ps5-en-02oct20"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=1O6Qstncpnc",
+      "pageUrl": "https://www.playstation.com/de-de/games/hogwarts-legacy/",
+      "developer": "Avalanche Software",
+      "storeUrl": "https://store.playstation.com/de-de/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01/"
+    },
+    "Red Dead Redemption": {
+      "description": "Western-Open-World-Abenteuer um John Marston inklusive Undead Nightmare; die PS5-Version bietet unter anderem 60 FPS und höhere Bildqualität.",
+      "publisher": "Rockstar Games",
+      "release": "1.12.2025",
+      "platform": "PS4 · PS5",
+      "gallery": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202511/1414/84fc4c00ab4df9b0fa85c42f30e718bacd0273ca4bb9742f.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/3122/4a4c8caf534b020c8a4ac093c61d3715505d4feaea666cab.png",
+        "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-cover-01-en-9aug23",
+        "https://i.ytimg.com/vi_webp/Xu81znuI8tw/maxresdefault.webp",
+        "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-screenshot-04-en-24nov25",
+        "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-screenshot-06-en-24nov25"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=Xu81znuI8tw",
+      "pageUrl": "https://www.playstation.com/de-de/games/red-dead-redemption/",
+      "genre": "Open-World-Action-Adventure · Western",
+      "storeUrl": "https://store.playstation.com/de-de/product/EP1004-PPSA30523_00-REDEMPTION000001"
+    },
     "EA SPORTS FC 27": {
       "pageUrl": "https://www.playstation.com/de-de/games/ea-sports-fc/",
       "developer": "EA SPORTS",
@@ -184,10 +239,10 @@
     }
   },
   "enrichment": {
-    "checkedAt": "2026-12-31T15:21:46.911Z",
-    "titles": 7,
-    "fetched": 1,
-    "enriched": 4,
+    "checkedAt": "2027-01-01T04:15:06.710Z",
+    "titles": 9,
+    "fetched": 3,
+    "enriched": 6,
     "warnings": []
   },
   "resolvedSources": {
@@ -211,9 +266,10 @@
     },
     "eaPlay": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
     "ubisoftPlus": "https://store.playstation.com/de-de/product/EP0001-PPSA15773_00-UBISOFTPLUS1T01M",
-    "storeCampaign": "https://blog.de.playstation.com/2026/11/16/playstations-black-friday-angebote-2026-im-ueberblick/",
-    "storeCollection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
-    "storeDeals": {}
+    "storeDeals": {
+      "Hogwarts Legacy": "https://store.playstation.com/de-de/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01/",
+      "Red Dead Redemption": "https://store.playstation.com/de-de/product/EP1004-PPSA30523_00-REDEMPTION000001"
+    }
   },
   "eaPlay": {
     "title": "FC™ 27 · 10h Trial ab 18.09.",
@@ -237,34 +293,42 @@
   },
   "automationV2": {
     "version": 2,
-    "checkedAt": "2026-12-31T15:21:46.434Z",
-    "month": "Dezember",
-    "year": 2026,
-    "notes": []
+    "checkedAt": "2027-01-01T04:15:05.920Z",
+    "month": "Januar",
+    "year": 2027,
+    "notes": [],
+    "resolved": {
+      "storeDiscoveryMode": "direct-products",
+      "storeDiscoveryStaticLinks": 0,
+      "storeDiscoveryBrowserLinks": 0,
+      "storeDiscoveryLinks": 3,
+      "storeDiscoveryVerified": 2,
+      "storeDiscoverySelected": 2
+    }
   },
   "storeDiscovery": {
-    "checkedAt": "2026-12-31T15:21:46.528Z",
-    "collection": "https://store.playstation.com/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/c4544e4c-d2b8-11f1-b77a-beedeb078121",
+    "checkedAt": "2027-01-01T04:15:06.005Z",
+    "collection": null,
     "activeCampaign": false,
     "staticLinks": 0,
     "browserLinks": 0,
-    "links": 0,
-    "fetched": 0,
-    "verified": 0,
-    "selected": 0,
-    "mode": "no-active-campaign",
+    "links": 3,
+    "fetched": 3,
+    "verified": 2,
+    "selected": 2,
+    "mode": "direct-products",
     "warnings": []
   },
   "mediaValidation": {
-    "checkedAt": "2026-12-31T15:21:47.555Z",
+    "checkedAt": "2027-01-01T04:15:09.115Z",
     "verified": 3,
     "missing": [],
     "warnings": []
   },
   "editorialFreshness": {
     "status": "ok",
-    "checkedAt": "2026-12-31T15:21:14.137Z",
-    "date": "31.12.2026",
+    "checkedAt": "2027-01-01T04:15:05.201Z",
+    "date": "01.01.2027",
     "maxAgeDays": 21,
     "selected": [
       {
@@ -289,8 +353,8 @@
   },
   "temporalCheck": {
     "status": "ok",
-    "checkedAt": "2026-12-31T15:21:47.923Z",
-    "berlinDate": "2026-12-31",
+    "checkedAt": "2027-01-01T04:15:09.557Z",
+    "berlinDate": "2027-01-01",
     "newPostsToday": 0,
     "staleRelativeCopyFixed": 0,
     "errors": [],

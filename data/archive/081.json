@@ -1,0 +1,355 @@
+{
+  "date": "01.01.2027",
+  "edition": "AUSGABE #081",
+  "newHeadline": "RADAR-CHECK AKTUELL",
+  "newCount": "01.01 · LIVE",
+  "leadTitle": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+  "leadDate": "30.12.2026",
+  "leadMeta": "Kämpft gegen übernatürliche Krieger, kümmert euch um Geister, erkundet eine von Schneestürmen heimgesuchte Welt und zeigt eure Krallen mit den…",
+  "leadPrice": null,
+  "leadImage": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/70b36821deee6d4a8585b2bca9cfbaad34dc5f69-scaled.png",
+  "secondary1Title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
+  "secondary1Date": "28.12.2026",
+  "secondary1Meta": "Entdeckt, wie die frühe PlayStation-Ära moderne Spiele wie Queen's Domain und Derelikt bis heute prägt.",
+  "secondary1Price": null,
+  "secondary1Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-PS1-Style-Games-Blog.jpg",
+  "secondary2Title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
+  "secondary2Date": "21.12.2026",
+  "secondary2Meta": "Entdeckt Tagah in Avatar Legends: The Fighting Game mit Patch 5.0. Exklusive WIP-Artworks zeigen seinen Weg vom Film zum Kämpfer.",
+  "secondary2Price": null,
+  "secondary2Image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c6974df25ca53f7aca3e546b8115963daca811b0-scaled.jpg",
+  "psplusLabel": "DEZEMBER 2026",
+  "psplusTitle": "Dezember-Spiele sind live",
+  "psplusText": "Verfügbar bis 04.01.",
+  "plusGames": [
+    {
+      "title": "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+      "imageSource": "official-catalog",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10009018"
+    },
+    {
+      "title": "Dragon Ball Xenoverse 2",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+      "imageSource": "official-catalog",
+      "storeUrl": "https://store.playstation.com/de-de/concept/217012"
+    },
+    {
+      "title": "Amnesia: The Bunker",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
+      "imageSource": "official-catalog",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007451"
+    }
+  ],
+  "storeTitle": "Aktuelle Store-Top-Deals",
+  "storeText": "Direkt auf den deutschen Produktseiten geprüfte Kaufangebote.",
+  "storeEnd": "2027-01-08T23:59:00.000Z",
+  "deals": [
+    {
+      "title": "Hogwarts Legacy",
+      "platform": "PS5",
+      "price": "7,49 €",
+      "oldPrice": "74,99 €",
+      "discount": "-90 %",
+      "image": null
+    },
+    {
+      "title": "Red Dead Redemption",
+      "platform": "PS4 · PS5",
+      "price": "19,99 €",
+      "oldPrice": "49,99 €",
+      "discount": "-60 %",
+      "image": null
+    }
+  ],
+  "releases": [],
+  "quickItems": [],
+  "leavingTitle": "Aktuelle Store-Aktion endet bald",
+  "leavingText": "Angebote gültig bis 09.01.2027, 00:59 Uhr.",
+  "eaTitle": "FC™ 27 · 10h Trial ab 18.09.",
+  "benefitsText": "EA Play: FC™ 27 · 10h Trial ab 18.09.; 10 % auf digitale EA-Käufe; Monatliche Mitgliederbelohnungen; The Play List.",
+  "eaItems": [
+    "10 % auf digitale EA-Käufe",
+    "Monatliche Mitgliederbelohnungen",
+    "The Play List"
+  ],
+  "ubisoftTitle": "Ubisoft+ Classics",
+  "ubisoftText": "Auf PlayStation als Ubisoft+ Classics verfügbar · 7,99 €/Monat; zudem über PS Plus Extra/Premium.",
+  "ubisoftItems": [
+    "Ubisoft+ Classics",
+    "PS Plus Extra",
+    "PS Plus Premium"
+  ],
+  "radarCheck": "Stand 01.01.2027 · 9/9 Quellen erfolgreich geprüft",
+  "sourceAlerts": [
+    {
+      "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+      "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+      "type": "editorial"
+    },
+    {
+      "title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
+      "url": "https://blog.de.playstation.com/2026/12/28/wie-moderne-indie-games-die-fruehe-playstation-aera-einfangen/",
+      "type": "editorial"
+    },
+    {
+      "title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
+      "url": "https://blog.de.playstation.com/2026/12/21/tagah-schliesst-sich-avatar-legends-the-fighting-game-auf-ps5-an/",
+      "type": "editorial"
+    }
+  ],
+  "editorial": [],
+  "health": {
+    "status": "ok",
+    "checkedAt": "2027-01-01T04:15:09.442Z",
+    "okSources": 9,
+    "totalSources": 9,
+    "failedSources": 0,
+    "warnings": 0,
+    "lastSuccessfulCheck": "2027-01-01T04:14:39.414Z",
+    "editorialFreshness": "ok"
+  },
+  "sourceCheck": {
+    "checkedAt": "2027-01-01T04:14:39.414Z",
+    "errors": [],
+    "sources": [
+      {
+        "name": "PlayStation Blog",
+        "ok": true
+      },
+      {
+        "name": "Monats-Releases",
+        "ok": true
+      },
+      {
+        "name": "PS Plus monatlich",
+        "ok": true
+      },
+      {
+        "name": "PS Plus aktuell",
+        "ok": true
+      },
+      {
+        "name": "EA Play",
+        "ok": true
+      },
+      {
+        "name": "Ubisoft+",
+        "ok": true
+      },
+      {
+        "name": "Store: Hogwarts Legacy",
+        "ok": true
+      },
+      {
+        "name": "Store: Star Wars Outlaws",
+        "ok": true
+      },
+      {
+        "name": "Store: Red Dead Redemption",
+        "ok": true
+      }
+    ]
+  },
+  "gameDetails": {
+    "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2": {},
+    "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen": {},
+    "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an": {},
+    "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 04.01.",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10009018",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+      "title": "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition"
+    },
+    "Dragon Ball Xenoverse 2": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 04.01.",
+      "storeUrl": "https://store.playstation.com/de-de/concept/217012",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+      "title": "Dragon Ball Xenoverse 2"
+    },
+    "Amnesia: The Bunker": {
+      "psPlusStatus": "DEZEMBER 2026 · Verfügbar bis 04.01.",
+      "storeUrl": "https://store.playstation.com/de-de/concept/10007451",
+      "coverImage": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
+      "title": "Amnesia: The Bunker"
+    },
+    "Hogwarts Legacy": {
+      "description": "Open-World-Action-RPG in der Zaubererwelt des 19. Jahrhunderts mit Erkundung, Zaubersprüchen, Tierwesen und Charakterentwicklung.",
+      "publisher": "WARNER BROS. INTERACTIVE",
+      "genre": "Open-World-Action-RPG",
+      "release": "9.2.2023",
+      "platform": "PS5",
+      "psPlusStatus": "Im PS Plus Extra-Spielekatalog",
+      "gallery": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/dR9KJAKDW2izPbptHQbh3rnj.png",
+        "https://gmedia.playstation.com/is/image/SIEPDC/hogwarts-legacy-hero-banner-desktop-01-en-24jan22",
+        "https://i.ytimg.com/vi_webp/NTnok1LvKUk/maxresdefault.webp",
+        "https://i.ytimg.com/vi_webp/2AZmuZNu5LA/maxresdefault.webp",
+        "https://gmedia.playstation.com/is/image/SIEPDC/hogwarts-legacy-screen-01-ps5-en-02oct20",
+        "https://gmedia.playstation.com/is/image/SIEPDC/hogwarts-legacy-screen-02-ps5-en-02oct20"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=1O6Qstncpnc",
+      "pageUrl": "https://www.playstation.com/de-de/games/hogwarts-legacy/",
+      "developer": "Avalanche Software",
+      "storeUrl": "https://store.playstation.com/de-de/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01/"
+    },
+    "Red Dead Redemption": {
+      "description": "Western-Open-World-Abenteuer um John Marston inklusive Undead Nightmare; die PS5-Version bietet unter anderem 60 FPS und höhere Bildqualität.",
+      "publisher": "Rockstar Games",
+      "release": "1.12.2025",
+      "platform": "PS4 · PS5",
+      "gallery": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202511/1414/84fc4c00ab4df9b0fa85c42f30e718bacd0273ca4bb9742f.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202307/3122/4a4c8caf534b020c8a4ac093c61d3715505d4feaea666cab.png",
+        "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-cover-01-en-9aug23",
+        "https://i.ytimg.com/vi_webp/Xu81znuI8tw/maxresdefault.webp",
+        "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-screenshot-04-en-24nov25",
+        "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-screenshot-06-en-24nov25"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=Xu81znuI8tw",
+      "pageUrl": "https://www.playstation.com/de-de/games/red-dead-redemption/",
+      "genre": "Open-World-Action-Adventure · Western",
+      "storeUrl": "https://store.playstation.com/de-de/product/EP1004-PPSA30523_00-REDEMPTION000001"
+    },
+    "EA SPORTS FC 27": {
+      "pageUrl": "https://www.playstation.com/de-de/games/ea-sports-fc/",
+      "developer": "EA SPORTS",
+      "genre": "Sport · Fußball",
+      "description": "Fußballspiel mit Karriere, Football Ultimate Team, The Grounds und umfangreichen lizenzierten Vereinen, Spielern und Ligen.",
+      "publisher": "EA Swiss Sarl",
+      "release": "18.9.2026",
+      "platform": "PS4 · PS5",
+      "gallery": [
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2321/c7c534e1e9b24ccf7ff11c429948f31494ccce402b452647.png",
+        "https://image.api.playstation.com/vulcan/ap/rnd/202607/2322/78e0ba12f88a79c454b6b17d1638f2ae0b2943f1dbc98a17.png",
+        "https://gmedia.playstation.com/is/image/SIEPDC/EA-FC27-hero-desktop-01-en-16jul26",
+        "https://i.ytimg.com/vi_webp/xDfP2DVtNI8/maxresdefault.webp",
+        "https://i.ytimg.com/vi_webp/LoqWKZ1kjio/maxresdefault.webp",
+        "https://gmedia.playstation.com/is/image/SIEPDC/ea-sports-fc-25-screenshot-02-en-13jul26"
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=LoqWKZ1kjio"
+    }
+  },
+  "enrichment": {
+    "checkedAt": "2027-01-01T04:15:06.710Z",
+    "titles": 9,
+    "fetched": 3,
+    "enriched": 6,
+    "warnings": []
+  },
+  "resolvedSources": {
+    "psPlusMonthly": "https://blog.de.playstation.com/2026/11/25/playstation-plus-monatliche-spiele-fuer-dezember-2026/",
+    "psPlusStoreUrls": {
+      "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition": "https://store.playstation.com/de-de/concept/10009018",
+      "Dragon Ball Xenoverse 2": "https://store.playstation.com/de-de/concept/217012",
+      "Amnesia: The Bunker": "https://store.playstation.com/de-de/concept/10007451"
+    },
+    "monthlyReleases": "https://blog.de.playstation.com/?p=204875",
+    "releaseStoreUrls": {
+      "The Blood of Dawnwalker": "https://store.playstation.com/product/EP0700-PPSA28000_00-DAWNWALKER00GAME",
+      "Onimusha: Way of the Sword": "https://store.playstation.com/product/UP0102-PPSA27836_00-0000000000000001",
+      "NBA 2K27": "https://store.playstation.com/product/UP1001-PPSA35889_00-NBA2K27000000000",
+      "Mewgenics": "https://store.playstation.com/concept/10019219",
+      "Marvel’s Wolverine": "https://store.playstation.com/product/UP9000-PPSA03671_00-MARVELSWOLVERINE",
+      "Aniimo": "https://store.playstation.com/product/JB2238-PPSA35870_00-0588301512156043",
+      "Control Resonant": "https://store.playstation.com/product/EP5291-PPSA34547_00-0210080241603648",
+      "Silent Hill: Townfall": "https://store.playstation.com/product/JP0101-PPSA33286_00-TOWNFALLSIEJ0000",
+      "EA Sports FC 27": "https://store.playstation.com/product/UP0006-PPSA34015_00-27STANDARDBUNDLE"
+    },
+    "eaPlay": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
+    "ubisoftPlus": "https://store.playstation.com/de-de/product/EP0001-PPSA15773_00-UBISOFTPLUS1T01M",
+    "storeDeals": {
+      "Hogwarts Legacy": "https://store.playstation.com/de-de/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01/",
+      "Red Dead Redemption": "https://store.playstation.com/de-de/product/EP1004-PPSA30523_00-REDEMPTION000001"
+    }
+  },
+  "eaPlay": {
+    "title": "FC™ 27 · 10h Trial ab 18.09.",
+    "trial": null,
+    "items": [
+      "10 % auf digitale EA-Käufe",
+      "Monatliche Mitgliederbelohnungen",
+      "The Play List"
+    ],
+    "sourceUrl": "https://www.ea.com/de/games/ea-sports-fc/ea-play"
+  },
+  "ubisoftPlus": {
+    "title": "Ubisoft+ Classics",
+    "price": "7,99 €",
+    "items": [
+      "Ubisoft+ Classics",
+      "PS Plus Extra",
+      "PS Plus Premium"
+    ],
+    "sourceUrl": "https://store.playstation.com/de-de/product/EP0001-PPSA15773_00-UBISOFTPLUS1T01M"
+  },
+  "automationV2": {
+    "version": 2,
+    "checkedAt": "2027-01-01T04:15:05.920Z",
+    "month": "Januar",
+    "year": 2027,
+    "notes": [],
+    "resolved": {
+      "storeDiscoveryMode": "direct-products",
+      "storeDiscoveryStaticLinks": 0,
+      "storeDiscoveryBrowserLinks": 0,
+      "storeDiscoveryLinks": 3,
+      "storeDiscoveryVerified": 2,
+      "storeDiscoverySelected": 2
+    }
+  },
+  "storeDiscovery": {
+    "checkedAt": "2027-01-01T04:15:06.005Z",
+    "collection": null,
+    "activeCampaign": false,
+    "staticLinks": 0,
+    "browserLinks": 0,
+    "links": 3,
+    "fetched": 3,
+    "verified": 2,
+    "selected": 2,
+    "mode": "direct-products",
+    "warnings": []
+  },
+  "mediaValidation": {
+    "checkedAt": "2027-01-01T04:15:09.115Z",
+    "verified": 3,
+    "missing": [],
+    "warnings": []
+  },
+  "editorialFreshness": {
+    "status": "ok",
+    "checkedAt": "2027-01-01T04:15:05.201Z",
+    "date": "01.01.2027",
+    "maxAgeDays": 21,
+    "selected": [
+      {
+        "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+        "date": "30.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/30/playstation-plus-monatliche-spiele-fuer-januar-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/70b36821deee6d4a8585b2bca9cfbaad34dc5f69-scaled.png"
+      },
+      {
+        "title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
+        "date": "28.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/28/wie-moderne-indie-games-die-fruehe-playstation-aera-einfangen/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/Featured-Image-PS1-Style-Games-Blog.jpg"
+      },
+      {
+        "title": "Tagah schließt sich Avatar Legends: The Fighting Game auf PS5 an",
+        "date": "21.12.2026",
+        "url": "https://blog.de.playstation.com/2026/12/21/tagah-schliesst-sich-avatar-legends-the-fighting-game-auf-ps5-an/",
+        "image": "https://blog.de.playstation.com/tachyon/sites/13/2026/12/c6974df25ca53f7aca3e546b8115963daca811b0-scaled.jpg"
+      }
+    ]
+  },
+  "temporalCheck": {
+    "status": "ok",
+    "checkedAt": "2026-12-31T15:21:47.923Z",
+    "berlinDate": "2026-12-31",
+    "newPostsToday": 0,
+    "staleRelativeCopyFixed": 0,
+    "errors": [],
+    "warnings": []
+  }
+}

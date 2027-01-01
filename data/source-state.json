@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T15:20:24.205Z",
+  "checkedAt": "2027-01-01T04:14:39.414Z",
   "playstationBlog": {
     "ok": true,
     "posts": [
@@ -130,7 +130,7 @@
       "label": "DEZEMBER 2026"
     },
     "candidateAudit": {
-      "checkedAt": "2026-12-31T15:21:47.923Z",
+      "checkedAt": "2027-01-01T04:15:09.557Z",
       "parsed": 3,
       "accepted": [
         "Tony Hawk’s Pro Skater 3+4 – Cross-Gen Edition",
@@ -147,7 +147,7 @@
   "eaPlay": {
     "ok": true,
     "source": "https://www.ea.com/de/games/ea-sports-fc/ea-play",
-    "bytes": 408110,
+    "bytes": 408108,
     "updated": true,
     "parsed": {
       "trial": false,
@@ -160,7 +160,7 @@
   },
   "ubisoftPlus": {
     "ok": true,
-    "bytes": 173381,
+    "bytes": 173373,
     "updated": true,
     "parsed": {
       "price": "7,99 €",

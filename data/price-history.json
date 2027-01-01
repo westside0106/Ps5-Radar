@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:21:46.861Z",
+  "updatedAt": "2027-01-01T04:15:06.661Z",
   "games": {
     "Hogwarts Legacy": {
       "currency": "EUR",
@@ -15,6 +15,12 @@
           "price": 11.24,
           "oldPrice": 74.99,
           "discount": 85
+        },
+        {
+          "date": "2027-01-01",
+          "price": 7.49,
+          "oldPrice": 74.99,
+          "discount": 90
         }
       ],
       "title": "Hogwarts Legacy",
@@ -22,24 +28,25 @@
       "storeUrl": "https://store.playstation.com/de-de/product/EP1018-PPSA01603_00-HOGWARTSLEGACY01/",
       "signal": {
         "version": 1,
-        "activeDeal": false,
+        "activeDeal": true,
+        "offerEndsAt": "2027-01-08T23:59:00.000Z",
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
-        "confidence": "niedrig",
-        "measurements": 2,
-        "currentPrice": null,
-        "lastObservedPrice": 11.24,
-        "lastObservedDate": "2026-09-05",
-        "radarLow": 11.24,
+        "confidence": "mittel",
+        "measurements": 3,
+        "currentPrice": 7.49,
+        "lastObservedPrice": 7.49,
+        "lastObservedDate": "2027-01-01",
+        "radarLow": 7.49,
         "deltaFromLowPct": 0,
-        "discount": null,
-        "daysRemaining": null,
-        "code": "wait",
-        "label": "WARTEN",
-        "reason": "Kein aktuell verifizierter Store-Deal im Radar.",
-        "changedToday": false,
-        "previousCode": null,
-        "changedAt": null
+        "discount": 90,
+        "daysRemaining": 8,
+        "code": "buy",
+        "label": "KAUFEN",
+        "reason": "Aktuell am eigenen Radar-Tief und mit -90 % deutlich reduziert.",
+        "changedToday": true,
+        "previousCode": "wait",
+        "changedAt": "2027-01-01"
       },
       "signalHistory": [
         {
@@ -51,6 +58,16 @@
           "radarLow": 11.24,
           "discount": null,
           "confidence": "niedrig"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "buy",
+          "label": "KAUFEN",
+          "previousCode": "wait",
+          "currentPrice": 7.49,
+          "radarLow": 7.49,
+          "discount": 90,
+          "confidence": "mittel"
         }
       ],
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2716/ce2e7f5896365b4e35a192b1f7592b590fee98827644ddb4.png"
@@ -77,6 +94,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": true,
         "subscriptionLabel": "PS Plus Extra / Ubisoft+ Classics",
         "confidence": "niedrig",
@@ -123,6 +141,12 @@
           "price": 24.99,
           "oldPrice": 49.99,
           "discount": 50
+        },
+        {
+          "date": "2027-01-01",
+          "price": 19.99,
+          "oldPrice": 49.99,
+          "discount": 60
         }
       ],
       "title": "Red Dead Redemption",
@@ -130,24 +154,25 @@
       "storeUrl": "https://store.playstation.com/de-de/product/EP1004-PPSA30523_00-REDEMPTION000001",
       "signal": {
         "version": 1,
-        "activeDeal": false,
+        "activeDeal": true,
+        "offerEndsAt": "2027-01-08T23:59:00.000Z",
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
-        "confidence": "niedrig",
-        "measurements": 2,
-        "currentPrice": null,
-        "lastObservedPrice": 24.99,
-        "lastObservedDate": "2026-09-05",
-        "radarLow": 24.99,
+        "confidence": "mittel",
+        "measurements": 3,
+        "currentPrice": 19.99,
+        "lastObservedPrice": 19.99,
+        "lastObservedDate": "2027-01-01",
+        "radarLow": 19.99,
         "deltaFromLowPct": 0,
-        "discount": null,
-        "daysRemaining": null,
-        "code": "wait",
-        "label": "WARTEN",
-        "reason": "Kein aktuell verifizierter Store-Deal im Radar.",
-        "changedToday": false,
-        "previousCode": null,
-        "changedAt": null
+        "discount": 60,
+        "daysRemaining": 8,
+        "code": "buy",
+        "label": "KAUFEN",
+        "reason": "Aktuell am eigenen Radar-Tief und mit -60 % deutlich reduziert.",
+        "changedToday": true,
+        "previousCode": "wait",
+        "changedAt": "2027-01-01"
       },
       "signalHistory": [
         {
@@ -159,6 +184,16 @@
           "radarLow": 24.99,
           "discount": null,
           "confidence": "niedrig"
+        },
+        {
+          "date": "2027-01-01",
+          "code": "buy",
+          "label": "KAUFEN",
+          "previousCode": "wait",
+          "currentPrice": 19.99,
+          "radarLow": 19.99,
+          "discount": 60,
+          "confidence": "mittel"
         }
       ],
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/1414/84fc4c00ab4df9b0fa85c42f30e718bacd0273ca4bb9742f.png"
@@ -197,6 +232,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "mittel",
@@ -283,6 +319,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "mittel",
@@ -369,6 +406,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "mittel",
@@ -603,6 +641,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -855,6 +894,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1015,6 +1055,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1145,6 +1186,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": true,
         "subscriptionLabel": "PS Plus Extra",
         "confidence": "hoch",
@@ -1263,6 +1305,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1381,6 +1424,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1503,6 +1547,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1625,6 +1670,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1747,6 +1793,7 @@
       "signal": {
         "version": 1,
         "activeDeal": false,
+        "offerEndsAt": null,
         "subscriptionIncluded": false,
         "subscriptionLabel": null,
         "confidence": "hoch",
@@ -1770,15 +1817,15 @@
   },
   "summary": {
     "titles": 15,
-    "points": 146,
-    "archiveIssuesScanned": 80,
+    "points": 148,
+    "archiveIssuesScanned": 81,
     "signals": {
-      "buy": 0,
+      "buy": 2,
       "watch": 0,
-      "wait": 15
+      "wait": 13
     },
-    "changedSignals": 0,
-    "newBuySignals": 0
+    "changedSignals": 2,
+    "newBuySignals": 2
   },
   "method": {
     "signalVersion": 1,
